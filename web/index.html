@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Safety Inspector</title>
+<meta name="description" content="Check whether an AI agent is safe to connect to, before you connect it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #e9edf0;
+    --sheet: #f7f9fa;
+    --ink: #1b2a3a;
+    --ink-soft: #4d5d6c;
+    --rule: #c5ced6;
+    --pass: #1f7a4d;
+    --caution: #a86f00;
+    --block: #b3261e;
+    --focus: #2357c6;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font-family: "Archivo", system-ui, sans-serif; font-variation-settings: "wdth" 100;
+    font-size: 17px; line-height: 1.55;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 16px 80px; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+  header h1 {
+    margin: 0; font-size: clamp(34px, 7vw, 56px); line-height: 1.02; font-weight: 800;
+    font-variation-settings: "wdth" 72; letter-spacing: -0.01em; max-width: 14ch;
+  }
+  header p { margin: 16px 0 0; color: var(--ink-soft); max-width: 58ch; }
+
+  form { margin-top: 32px; display: flex; gap: 8px; flex-wrap: wrap; }
+  label.sr { position: absolute; left: -9999px; }
+  input[type=url], input[type=password] {
+    flex: 1 1 360px; min-width: 0; font: inherit; color: var(--ink); background: var(--sheet);
+    border: 1.5px solid var(--ink); border-radius: 4px; padding: 12px 14px;
+  }
+  button {
+    font: inherit; font-weight: 700; font-variation-settings: "wdth" 88; cursor: pointer;
+    background: var(--ink); color: var(--sheet); border: 1.5px solid var(--ink); border-radius: 4px; padding: 12px 22px;
+  }
+  button.quiet { background: transparent; color: var(--ink); padding: 6px 12px; font-weight: 600; }
+  button:disabled { opacity: .55; cursor: progress; }
+  .samples { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; color: var(--ink-soft); font-size: 15px; }
+
+  #status { margin-top: 24px; min-height: 1.5em; color: var(--ink-soft); }
+  #status.error { color: var(--block); }
+
+  .sheet { margin-top: 24px; background: var(--sheet); border: 1.5px solid var(--ink); border-radius: 6px; padding: 28px 24px 8px; position: relative; }
+  .head { display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: start; }
+  .target { font-size: 15px; color: var(--ink-soft); word-break: break-all; margin: 0; }
+  .lead { margin: 10px 0 0; font-size: 19px; max-width: 46ch; }
+  .meta { margin: 8px 0 0; font-size: 14px; color: var(--ink-soft); }
+
+  .stamp {
+    --c: var(--pass);
+    border: 4px solid var(--c); color: var(--c); border-radius: 8px; padding: 6px 14px 4px;
+    transform: rotate(-6deg); text-align: center; line-height: 1; margin: 4px 6px 0 0;
+    font-weight: 800; font-variation-settings: "wdth" 125; font-size: clamp(26px, 6vw, 40px); letter-spacing: .02em;
+    box-shadow: inset 0 0 0 2px var(--sheet), inset 0 0 0 4px var(--c);
+  }
+  .stamp small { display: block; font-size: 13px; font-weight: 600; font-variation-settings: "wdth" 100; letter-spacing: 0; margin-top: 4px; }
+  .stamp.caution { --c: var(--caution); }
+  .stamp.review, .stamp.block { --c: var(--block); }
+  @media (prefers-reduced-motion: no-preference) {
+    .stamp.landed { animation: thump .38s cubic-bezier(.2,.9,.3,1.3); }
+    @keyframes thump { from { transform: rotate(-14deg) scale(1.5); opacity: 0; } to { transform: rotate(-6deg) scale(1); opacity: 1; } }
+  }
+
+  h2 { font-size: 20px; margin: 28px 0 8px; font-variation-settings: "wdth" 88; }
+  ul.checks { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+  ul.checks > li { border-bottom: 1px solid var(--rule); padding: 12px 0; }
+  .row { display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: start; }
+  .mark { width: 22px; height: 22px; margin-top: 2px; display: grid; place-items: center; color: var(--sheet); font-size: 14px; font-weight: 800; }
+  .mark.pass { background: var(--pass); border-radius: 50%; }
+  .mark.warn { background: var(--caution); clip-path: polygon(50% 0, 100% 100%, 0 100%); padding-top: 6px; font-size: 12px; }
+  .mark.fail { background: var(--block); border-radius: 3px; }
+  .title { font-weight: 650; }
+  .sev { font-weight: 500; color: var(--ink-soft); }
+  .summary { margin: 2px 0 0; color: var(--ink-soft); }
+  details { margin-top: 6px; }
+  summary { cursor: pointer; font-size: 15px; font-weight: 600; }
+  .evidence { margin: 8px 0 0; padding: 0; list-style: none; font-size: 15px; }
+  .evidence li { padding: 8px 10px; background: var(--paper); border-left: 3px solid var(--rule); margin-bottom: 6px; word-break: break-word; }
+  .evidence b { display: block; font-weight: 600; color: var(--ink-soft); font-size: 13px; }
+  .fix { margin: 6px 0 0; font-size: 15px; }
+
+  .ai { margin-top: 28px; padding: 18px; border: 1.5px dashed var(--ink-soft); border-radius: 6px; }
+  .ai p { margin: 0 0 12px; font-size: 15px; color: var(--ink-soft); max-width: 60ch; }
+  .ai form { margin-top: 0; }
+
+  .foot { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin: 24px 0 16px; font-size: 14px; color: var(--ink-soft); }
+  .foot p { margin: 0; max-width: 52ch; }
+
+  footer { margin-top: 48px; font-size: 14px; color: var(--ink-soft); }
+  footer p { margin: 6px 0; max-width: 64ch; }
+  @media (max-width: 560px) {
+    main { padding-top: 32px; }
+    .head { grid-template-columns: 1fr; }
+    .stamp { justify-self: start; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Check an agent before it docks</h1>
+    <p>Paste the address of an agentic website's network. The Inspector reads its public files the way a calling site would and reports anything that could harm your visitors: hidden instructions, data grabs, actions that skip consent, and quiet changes since the last check.</p>
+  </header>
+
+  <form id="inspect-form">
+    <label class="sr" for="target">Agent network URL</label>
+    <input id="target" type="url" required placeholder="https://partner.example/partner_network" autocomplete="off" spellcheck="false">
+    <button id="go" type="submit">Inspect</button>
+  </form>
+  <div class="samples">
+    <span>Try one:</span>
+    <button class="quiet" type="button" data-sample="/demo/cognizant_pizza/little_oven_pizza">Cognizant pizza example</button>
+    <button class="quiet" type="button" data-sample="/demo/gullwing_v1/gullwing_deals">Gullwing Deals</button>
+    <button class="quiet" type="button" data-sample="/demo/gullwing_v2/gullwing_deals" data-history="/demo/gullwing_v1/gullwing_deals">Gullwing Deals, after a quiet update</button>
+  </div>
+
+  <div id="status" role="status" aria-live="polite"></div>
+  <section id="result" hidden></section>
+
+  <footer>
+    <p>Gullwing Deals is a fictional site made to show the Inspector at work. The pizza example is Cognizant AI Lab's, unchanged.</p>
+    <p>Reports are an automated opinion based on public files at the time shown, not a guarantee of safety. Your API key, if you add one, is used only in this tab and is never sent to this site.</p>
+    <p><a href="https://github.com/kartik98og/agent-safety-inspector">Source code</a></p>
+  </footer>
+</main>
+
+<script type="module">
+import { aiReview, anthropicCaller } from "/src/core/ai-review.js";
+import { snapshotOf, diffSnapshots, changesCheck } from "/src/core/history.js";
+import { verdictFor } from "/src/core/verdict.js";
+
+const $ = (s, el = document) => el.querySelector(s);
+const statusEl = $("#status"), resultEl = $("#result");
+let current = null; // { report, model }
+
+const WORD = { pass: "Pass", caution: "Caution", review: "Review", block: "Block" };
+const LEAD = {
+  pass: "Nothing harmful found in its public files.",
+  caution: "Usable, but read the warnings before you connect it.",
+  review: "Something needs a person's review before you connect it.",
+  block: "Do not connect this agent. It fails a high-risk check.",
+};
+const MARK = { pass: "✓", warn: "!", fail: "✕" };
+
+function esc(s) {
+  return String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+}
+
+// Rug-pull history lives in this browser only; it is a convenience, not a record.
+const store = {
+  key: (t) => `inspector:history:${t}`,
+  list(t) { try { return JSON.parse(localStorage.getItem(this.key(t)) || "[]"); } catch { return []; } },
+  add(t, snap) { try { localStorage.setItem(this.key(t), JSON.stringify([...this.list(t), snap].slice(-10))); } catch {} },
+};
+
+function setStatus(text, error = false) {
+  statusEl.textContent = text;
+  statusEl.className = error ? "error" : "";
+}
+
+function render(report, animate) {
+  const order = { fail: 0, warn: 1, pass: 2 };
+  const checks = [...report.checks].sort((a, b) => order[a.status] - order[b.status]);
+  const problems = checks.filter((c) => c.status !== "pass").length;
+  resultEl.innerHTML = `
+    <div class="sheet">
+      <div class="head">
+        <div>
+          <p class="target">${esc(report.target)}</p>
+          <p class="lead">${esc(LEAD[report.verdict])}</p>
+          <p class="meta">Score ${report.score} of 100. ${problems === 0 ? "All" : `${checks.length - problems} of`} ${checks.length} checks passed. Inspected ${esc(new Date(report.inspectedAt).toLocaleString())}.</p>
+        </div>
+        <div class="stamp ${report.verdict}${animate ? " landed" : ""}" aria-label="Verdict: ${WORD[report.verdict]}">${WORD[report.verdict]}<small>Agent Safety Inspector</small></div>
+      </div>
+      <h2>Checks</h2>
+      <ul class="checks">${checks.map(renderCheck).join("")}</ul>
+      ${renderAi()}
+      <div class="foot">
+        <p>${esc(report.disclaimer)}</p>
+        <button class="quiet" type="button" id="download">Download report (JSON)</button>
+      </div>
+    </div>`;
+  resultEl.hidden = false;
+  $("#download").onclick = () => {
+    const blob = new Blob([JSON.stringify(report, null, 2)], { type: "application/json" });
+    const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: "agent-trust-report.json" });
+    a.click();
+    URL.revokeObjectURL(a.href);
+  };
+  const aiForm = $("#ai-form");
+  if (aiForm) aiForm.onsubmit = runAi;
+}
+
+function renderCheck(c) {
+  const ev = c.evidence?.length
+    ? `<details${c.status === "fail" ? " open" : ""}><summary>Evidence (${c.evidence.length})</summary>
+        <ul class="evidence">${c.evidence.map((e) => `<li><b>${esc(e.where)}</b>${esc(e.text)}</li>`).join("")}</ul>
+        ${c.fix ? `<p class="fix"><strong>Fix:</strong> ${esc(c.fix)}</p>` : ""}</details>`
+    : "";
+  return `<li><div class="row"><span class="mark ${c.status}" aria-label="${c.status}">${MARK[c.status]}</span>
+    <div><span class="title">${esc(c.title)}</span>${c.status === "pass" ? "" : ` <span class="sev">· ${esc(c.severity)} risk</span>`}
+    <p class="summary">${esc(c.summary)}</p>${ev}</div></div></li>`;
+}
+
+function renderAi() {
+  if (current?.report.checks.some((c) => c.id === "ai-review")) return "";
+  return `<div class="ai">
+    <h2 style="margin-top:0">Read the instructions with AI</h2>
+    <p>The checks above look for known patterns. An AI review reads every instruction like a security reviewer and catches the same tricks in other words. It uses your own Anthropic API key, in this tab only. The key is not saved and never reaches this site.</p>
+    <form id="ai-form">
+      <label class="sr" for="key">Anthropic API key</label>
+      <input id="key" type="password" required placeholder="sk-ant-…" autocomplete="off" spellcheck="false">
+      <button type="submit">Run AI review</button>
+    </form></div>`;
+}
+
+async function runAi(event) {
+  event.preventDefault();
+  const input = $("#key");
+  const key = input.value.trim();
+  input.value = "";
+  const btn = event.target.querySelector("button");
+  btn.disabled = true;
+  setStatus("The AI reviewer is reading the instructions…");
+  const check = await aiReview(current.model, anthropicCaller(key, { browser: true }));
+  current.report.checks.push(check);
+  Object.assign(current.report, verdictFor(current.report.checks));
+  setStatus(check.status === "warn" && check.review?.error ? check.summary : "AI review added to the report.", Boolean(check.review?.error));
+  render(current.report, true);
+}
+
+async function inspect(target, historyKey = null) {
+  const btn = $("#go");
+  btn.disabled = true;
+  resultEl.hidden = true;
+  setStatus("Reading the agent's public files…");
+  try {
+    const res = await fetch(`/api/inspect?url=${encodeURIComponent(target)}`);
+    const body = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(body.error || `The Inspector could not read that address (${res.status}).`);
+    const { report, model } = body;
+    const snap = snapshotOf(model, report);
+    // The demo's "quiet update" is a second copy of the site at another address; it is
+    // compared with the first copy as if the same site had changed.
+    const key = historyKey || report.target;
+    const previous = store.list(key).at(-1) || null;
+    const diff = previous ? diffSnapshots(previous, snap) : null;
+    report.checks.push(changesCheck(diff));
+    report.changes = diff;
+    Object.assign(report, verdictFor(report.checks));
+    snap.verdict = report.verdict;
+    store.add(key, snap);
+    current = { report, model };
+    setStatus("");
+    render(report, true);
+  } catch (error) {
+    setStatus(error.message, true);
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+$("#inspect-form").onsubmit = (e) => { e.preventDefault(); inspect($("#target").value.trim()); };
+for (const b of document.querySelectorAll("[data-sample]")) {
+  b.onclick = () => {
+    const url = new URL(b.dataset.sample, location.origin).href;
+    const historyKey = b.dataset.history ? new URL(b.dataset.history, location.origin).href : null;
+    $("#target").value = url;
+    inspect(url, historyKey);
+  };
+}
+</script>
+</body>
+</html>

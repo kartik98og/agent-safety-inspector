@@ -1,0 +1,6 @@
+{
+  "rewrites": [{ "source": "/", "destination": "/web/index.html" }],
+  "headers": [
+    { "source": "/demo/(.*)", "headers": [{ "key": "Access-Control-Allow-Origin", "value": "*" }] }
+  ]
+}
