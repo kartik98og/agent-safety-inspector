@@ -1,0 +1,9 @@
+{
+  "note": "Public agents the Inspector checks every day. Add an agent by opening a pull request that adds a line here.",
+  "targets": [
+    { "name": "Little Oven Pizza (Cognizant example)", "source": "Cognizant agentic-web repo on GitHub", "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/marrow_point_pizza_agentified/little_oven_pizza" },
+    { "name": "Tidewhistle Guesthouse (Cognizant example)", "source": "Cognizant agentic-web repo on GitHub", "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/guesthouse_agentified/tidewhistle_guesthouse" },
+    { "name": "Marrow Point Harbor Tours (Cognizant example)", "source": "Cognizant agentic-web repo on GitHub", "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/harbor_tours_agentified/marrow_point_harbor_tours" },
+    { "name": "Agent Safety Inspector", "source": "This site", "url": "https://agent-safety-inspector.vercel.app/agent_safety_inspector" }
+  ]
+}

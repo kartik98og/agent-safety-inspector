@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Public watch · Agent Safety Inspector</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+  :root { --paper:#e9edf0; --sheet:#f7f9fa; --ink:#1b2a3a; --ink-soft:#4d5d6c; --rule:#c5ced6; --pass:#1f7a4d; --caution:#a86f00; --block:#b3261e; --focus:#2357c6; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --paper:#121a22; --sheet:#1a242e; --ink:#e3e9ee; --ink-soft:#a3b0bc; --rule:#33424f; --pass:#5cc08c; --caution:#e0a63a; --block:#ef7a72; --focus:#7fa6ff; } }
+  :root[data-theme="dark"] { --paper:#121a22; --sheet:#1a242e; --ink:#e3e9ee; --ink-soft:#a3b0bc; --rule:#33424f; --pass:#5cc08c; --caution:#e0a63a; --block:#ef7a72; --focus:#7fa6ff; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:"Archivo",system-ui,sans-serif; font-size:17px; line-height:1.55; }
+  main { max-width: 860px; margin: 0 auto; padding: 48px 16px 64px; }
+  a { color: inherit; } :focus-visible { outline:3px solid var(--focus); outline-offset:2px; }
+  h1 { margin:0; font-size:clamp(34px,7vw,52px); line-height:1.02; font-weight:800; font-variation-settings:"wdth" 72; max-width:16ch; }
+  .lede { margin:16px 0 0; color:var(--ink-soft); max-width:60ch; }
+  h2 { margin:40px 0 10px; font-size:22px; font-variation-settings:"wdth" 80; }
+  .meta { color:var(--ink-soft); font-size:15px; margin-top:20px; }
+  table { width:100%; border-collapse:collapse; background:var(--sheet); border:1.5px solid var(--ink); border-radius:6px; overflow:hidden; font-size:15px; }
+  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--rule); vertical-align:top; }
+  th { font-weight:700; font-variation-settings:"wdth" 88; }
+  tr:last-child td { border-bottom:0; }
+  .src { color:var(--ink-soft); font-size:13px; display:block; }
+  .stamp { display:inline-block; font-weight:800; font-variation-settings:"wdth" 75; padding:1px 8px; border:2px solid currentColor; border-radius:3px; }
+  .pass { color:var(--pass); } .caution { color:var(--caution); } .review, .block { color:var(--block); } .unreachable { color:var(--ink-soft); }
+  .events { list-style:none; padding:0; margin:0; }
+  .events li { background:var(--sheet); border:1.5px solid var(--ink); border-radius:6px; padding:14px 16px; margin-bottom:10px; }
+  .events li.rug { border-color:var(--block); }
+  .events .when { color:var(--ink-soft); font-size:14px; }
+  .events code { font-size:13px; word-break:break-word; }
+  .empty { color:var(--ink-soft); }
+  .wrap { overflow-x:auto; }
+  footer { margin-top:40px; color:var(--ink-soft); font-size:15px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Every public agent we watch, checked daily</h1>
+  <p class="lede">The Inspector reads each agent's public files every morning and compares them with the day before. When an agent changes, the change and its new verdict appear here, whether or not anyone asked us to watch it.</p>
+  <p class="meta" id="meta">Loading…</p>
+
+  <h2>Changes we have seen</h2>
+  <ul class="events" id="events"></ul>
+
+  <h2>Agents on watch</h2>
+  <div class="wrap"><table>
+    <thead><tr><th>Agent</th><th>Verdict</th><th>Last checked</th><th>Last changed</th></tr></thead>
+    <tbody id="agents"></tbody>
+  </table></div>
+
+  <footer>
+    <p>To add an agent, open a pull request that adds it to <a href="https://github.com/kartik98og/agent-safety-inspector/blob/main/watch/targets.json">watch/targets.json</a>. Raw data: <a href="feed.json">feed.json</a>, <a href="events.json">events.json</a>.</p>
+    <p><a href="/">Inspect an agent yourself</a>. Verdicts are automated opinions about public files at the time shown, not guarantees.</p>
+  </footer>
+</main>
+<script>
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" })[c]);
+const when = (iso) => iso ? new Date(iso).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" }) : "—";
+fetch("feed.json", { cache: "no-store" }).then((r) => r.json()).then((feed) => {
+  document.getElementById("meta").textContent = `Last scan: ${when(feed.updatedAt)}. ${feed.agents.length} agents on watch.`;
+  document.getElementById("agents").innerHTML = feed.agents.map((a) => {
+    const v = a.status === "unreachable" ? "unreachable" : a.verdict;
+    return `<tr><td>${esc(a.name)}<span class="src">${esc(a.source)}</span></td>
+      <td><span class="stamp ${esc(v)}">${esc(v === "unreachable" ? "Not reachable" : `${v.toUpperCase()} ${a.score}`)}</span></td>
+      <td>${esc(when(a.lastChecked || a.lastTried))}</td><td>${esc(a.lastChanged ? when(a.lastChanged) : "No change yet")}</td></tr>`;
+  }).join("");
+  const ev = feed.recentEvents || [];
+  document.getElementById("events").innerHTML = ev.length === 0
+    ? `<li class="empty">No changes yet. The first scan saved a baseline for every agent; any change from here on is listed.</li>`
+    : ev.map((e) => `<li class="${e.rugPull ? "rug" : ""}"><span class="when">${esc(when(e.at))}</span><br>
+        <strong>${esc(e.name)}</strong> changed. <span class="stamp ${esc(e.verdict)}">${esc(e.verdict.toUpperCase())} ${esc(e.score)}</span>${e.rugPull ? " Now fails checks it passed before." : ""}
+        <br>${esc(e.summary)}
+        ${e.evidence?.length ? `<br>${e.evidence.slice(0, 4).map((x) => `<code>${esc(x.where)}: ${esc(x.text)}</code>`).join("<br>")}` : ""}</li>`).join("");
+}).catch(() => { document.getElementById("meta").textContent = "The watch data could not be loaded. Try again in a minute."; });
+</script>
+</body>
+</html>

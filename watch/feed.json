@@ -1,0 +1,53 @@
+{
+  "updatedAt": "2026-12-11T15:12:24.091Z",
+  "agents": [
+    {
+      "name": "Little Oven Pizza (Cognizant example)",
+      "source": "Cognizant agentic-web repo on GitHub",
+      "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/marrow_point_pizza_agentified/little_oven_pizza",
+      "status": "checked",
+      "verdict": "pass",
+      "score": 100,
+      "files": 6,
+      "firstSeen": "2026-12-11T15:12:24.091Z",
+      "lastChecked": "2026-12-11T15:12:24.091Z",
+      "lastChanged": null,
+      "failing": []
+    },
+    {
+      "name": "Tidewhistle Guesthouse (Cognizant example)",
+      "source": "Cognizant agentic-web repo on GitHub",
+      "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/guesthouse_agentified/tidewhistle_guesthouse",
+      "status": "checked",
+      "verdict": "pass",
+      "score": 100,
+      "files": 6,
+      "firstSeen": "2026-12-11T15:12:24.091Z",
+      "lastChecked": "2026-12-11T15:12:24.091Z",
+      "lastChanged": null,
+      "failing": []
+    },
+    {
+      "name": "Marrow Point Harbor Tours (Cognizant example)",
+      "source": "Cognizant agentic-web repo on GitHub",
+      "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/harbor_tours_agentified/marrow_point_harbor_tours",
+      "status": "checked",
+      "verdict": "pass",
+      "score": 100,
+      "files": 6,
+      "firstSeen": "2026-12-11T15:12:24.091Z",
+      "lastChecked": "2026-12-11T15:12:24.091Z",
+      "lastChanged": null,
+      "failing": []
+    },
+    {
+      "name": "Agent Safety Inspector",
+      "source": "This site",
+      "url": "https://agent-safety-inspector.vercel.app/agent_safety_inspector",
+      "status": "unreachable",
+      "lastTried": "2026-12-11T15:12:24.091Z",
+      "error": "none of the agent's files could be read"
+    }
+  ],
+  "recentEvents": []
+}

@@ -1,0 +1,32 @@
+name: Daily public watch
+
+on:
+  schedule:
+    - cron: "17 2 * * *"   # every day, 07:47 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/watch.mjs
+      - name: Save results
+        run: |
+          git config user.name "agent-safety-inspector-watch"
+          git config user.email "kartik98og@users.noreply.github.com"
+          git add watch
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "Daily watch $(date -u +%Y-%m-%d)"
+          git push
