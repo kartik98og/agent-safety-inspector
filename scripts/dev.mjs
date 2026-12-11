@@ -20,7 +20,9 @@ createServer(async (req, res) => {
     };
     return handler({ query: Object.fromEntries(url.searchParams) }, shim);
   }
-  const path = url.pathname === "/" ? "/web/index.html" : url.pathname;
+  let path = url.pathname === "/" ? "/web/index.html" : url.pathname;
+  if (path.endsWith("/")) path += "index.html";
+  if (path.startsWith("/runtime/")) path = path.replace("/runtime/", "/vendor/agentic-web-runtime/");
   const file = normalize(join(root, decodeURIComponent(path)));
   if (!file.startsWith(root)) { res.statusCode = 403; return res.end(); }
   try {

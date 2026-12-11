@@ -1,0 +1,64 @@
+{
+  "brand": "Agent Safety Inspector",
+  "networks": [
+    {
+      "name": "agent_safety_inspector",
+      "front_man": "inspector_assistant",
+      "hocon": "./agent_safety_inspector.network.json",
+      "description": "Checks whether another site's agent network is safe to connect to, and explains why.",
+      "tags": [
+        "agentified-website",
+        "safety"
+      ],
+      "sample_queries": [
+        "Is https://partner.example/partner_network safe to connect to?",
+        "What did the Gullwing Deals network change?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Never calls the networks it inspects; it only reads their public files."
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "agent_safety_inspector",
+        "front_man": "inspector_assistant",
+        "aliases": [
+          "agent_safety_inspector",
+          "safety_inspector"
+        ],
+        "url": "agent_safety_inspector"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "inspect_agent"
+    ]
+  }
+}

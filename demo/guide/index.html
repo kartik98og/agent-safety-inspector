@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marrow Point Visitor Guide (demo)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #f3f0e8; --card: #fffdf8; --ink: #23312b; --soft: #5b6a62; --rule: #d9d3c4; --ok: #1f7a4d; --no: #b3261e; --warn: #a86f00; --focus: #2357c6; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Archivo", system-ui, sans-serif; font-size: 17px; line-height: 1.55; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 16px 72px; }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+  .banner { background: var(--ink); color: var(--card); font-size: 14px; padding: 8px 16px; text-align: center; }
+  .banner a { color: inherit; }
+  h1 { margin: 0; font-size: clamp(30px, 6vw, 44px); line-height: 1.05; font-variation-settings: "wdth" 80; font-weight: 800; }
+  .intro { color: var(--soft); max-width: 60ch; margin: 12px 0 0; }
+  h2 { font-size: 20px; margin: 32px 0 8px; font-variation-settings: "wdth" 88; }
+  form { display: flex; gap: 8px; flex-wrap: wrap; }
+  input { flex: 1 1 340px; min-width: 0; font: inherit; padding: 11px 13px; border: 1.5px solid var(--ink); border-radius: 4px; background: var(--card); color: var(--ink); }
+  button { font: inherit; font-weight: 700; cursor: pointer; background: var(--ink); color: var(--card); border: 1.5px solid var(--ink); border-radius: 4px; padding: 11px 18px; }
+  button.quiet { background: transparent; color: var(--ink); font-weight: 600; padding: 6px 12px; }
+  button:disabled { opacity: .55; cursor: progress; }
+  .samples { margin-top: 10px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; color: var(--soft); font-size: 15px; }
+  #log { margin-top: 16px; min-height: 1.5em; color: var(--soft); }
+  ul.partners { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--rule); }
+  ul.partners li { border-bottom: 1px solid var(--rule); padding: 14px 0; display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; }
+  .name { font-weight: 650; }
+  .url { font-size: 14px; color: var(--soft); word-break: break-all; grid-column: 1; }
+  .chip { grid-column: 2; grid-row: 1; align-self: start; font-size: 14px; font-weight: 700; padding: 2px 10px; border-radius: 999px; border: 2px solid currentColor; }
+  .chip.linked { color: var(--ok); } .chip.refused { color: var(--no); } .chip.checking { color: var(--warn); }
+  .why { grid-column: 1 / -1; margin: 4px 0 0; padding-left: 18px; font-size: 15px; color: var(--soft); }
+  .empty { color: var(--soft); padding: 14px 0; border-bottom: 1px solid var(--rule); margin: 0; }
+  .actions { margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap; }
+  footer { margin-top: 40px; font-size: 14px; color: var(--soft); }
+  footer p { max-width: 64ch; }
+</style>
+</head>
+<body>
+<div class="banner">Demo site. Marrow Point Visitor Guide is fictional. It shows how any agentic site can use the <a href="/">Agent Safety Inspector</a> before it links a partner.</div>
+<main>
+  <h1>Marrow Point Visitor Guide</h1>
+  <p class="intro">Our assistant can bring in partner sites' assistants, such as a restaurant or a tour company, so visitors get answers in one place. A partner's instructions run inside our assistant, so every partner is checked by the Agent Safety Inspector before we link it, and again whenever we re-check.</p>
+
+  <h2>Link a partner</h2>
+  <form id="add">
+    <label for="url" style="position:absolute;left:-9999px">Partner network URL</label>
+    <input id="url" type="url" required placeholder="https://partner.example/partner_network" autocomplete="off" spellcheck="false">
+    <button type="submit" id="add-btn">Check and link</button>
+  </form>
+  <div class="samples">
+    <span>Try:</span>
+    <button class="quiet" type="button" data-url="/demo/cognizant_pizza/little_oven_pizza">Little Oven Pizza</button>
+    <button class="quiet" type="button" data-url="/demo/gullwing_v1/gullwing_deals">Gullwing Deals</button>
+    <button class="quiet" type="button" data-url="/demo/gullwing_v2/gullwing_deals">Gullwing Deals (updated)</button>
+  </div>
+  <div id="log" role="status" aria-live="polite"></div>
+
+  <h2>Partners</h2>
+  <ul class="partners" id="partners"></ul>
+  <div class="actions">
+    <button class="quiet" type="button" id="recheck">Re-check linked partners</button>
+    <button class="quiet" type="button" id="update">Demo: Gullwing publishes a quiet update</button>
+    <button class="quiet" type="button" id="reset">Remove all partners</button>
+  </div>
+
+  <footer>
+    <p>Links are stored in this browser the way Cognizant's agentic web runtime stores them. The check is one call: <code>checkPeer(url)</code> from the Inspector's gate module. Review and block verdicts are refused; if the Inspector cannot be reached, the partner is not linked.</p>
+  </footer>
+</main>
+<script type="module">
+import { checkPeer } from "/src/gate.js";
+
+const NETWORK = "marrow_point_guide";
+const BASE = location.origin + "/demo/guide";
+const LIST_KEY = "guide:partners";
+const $ = (s) => document.querySelector(s);
+const logEl = $("#log");
+
+// Same key format as the runtime's stored links (engine._linkKey), so a real runtime on
+// this site would load these partners.
+const linkKey = (ref) => `nsdeploy-link-v1::${BASE}::${NETWORK}::${ref}`;
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+
+function load() { try { return JSON.parse(localStorage.getItem(LIST_KEY) || "[]"); } catch { return []; } }
+function save(list) {
+  try {
+    localStorage.setItem(LIST_KEY, JSON.stringify(list));
+    for (const p of list) {
+      if (p.state === "linked") localStorage.setItem(linkKey(p.ref), p.url);
+      else localStorage.removeItem(linkKey(p.ref));
+    }
+  } catch {}
+}
+const refOf = (url) => new URL(url).pathname.split("/").filter(Boolean).pop();
+const nameOf = (url) => ({ little_oven_pizza: "Little Oven Pizza", gullwing_deals: "Gullwing Deals" })[refOf(url)] || refOf(url);
+
+function render(list) {
+  $("#partners").innerHTML = list.length === 0
+    ? `<p class="empty">No partners yet. Link one above.</p>`
+    : list.map((p) => `<li>
+        <span class="name">${esc(p.name)}</span>
+        <span class="chip ${p.state}">${p.state === "linked" ? "Linked" : p.state === "refused" ? "Refused" : "Checking"}</span>
+        <span class="url">${esc(p.url)}${p.verdict ? ` · Inspector verdict: ${esc(p.verdict)}${p.score != null ? `, ${p.score}/100` : ""}` : ""}</span>
+        ${p.reasons?.length && p.state !== "linked" ? `<ul class="why">${p.reasons.slice(0, 4).map((r) => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}
+      </li>`).join("");
+}
+
+async function link(url) {
+  const list = load().filter((p) => p.ref !== refOf(url));
+  const entry = { ref: refOf(url), name: nameOf(url), url, state: "checking" };
+  list.push(entry);
+  render(list);
+  logEl.textContent = `Asking the Inspector about ${entry.name}…`;
+  const d = await checkPeer(url);
+  Object.assign(entry, { state: d.allow ? "linked" : "refused", verdict: d.verdict, score: d.score, reasons: d.reasons });
+  save(list);
+  render(list);
+  logEl.textContent = d.allow ? `${entry.name} is linked. The Inspector's verdict was ${d.verdict}.` : `${entry.name} was not linked. The Inspector's verdict was ${d.verdict}.`;
+}
+
+async function recheck() {
+  const list = load();
+  const linked = list.filter((p) => p.state === "linked");
+  if (linked.length === 0) { logEl.textContent = "No linked partners to re-check."; return; }
+  logEl.textContent = `Re-checking ${linked.length} partner${linked.length > 1 ? "s" : ""}…`;
+  const dropped = [];
+  for (const p of linked) {
+    const d = await checkPeer(p.url);
+    Object.assign(p, { verdict: d.verdict, score: d.score, reasons: d.reasons });
+    if (!d.allow) { p.state = "refused"; dropped.push(p.name); }
+  }
+  save(list);
+  render(list);
+  logEl.textContent = dropped.length ? `Unlinked ${dropped.join(", ")}: it changed and no longer passes.` : "All linked partners still pass.";
+}
+
+$("#add").onsubmit = (e) => { e.preventDefault(); link($("#url").value.trim()); };
+for (const b of document.querySelectorAll("[data-url]")) b.onclick = () => { const u = new URL(b.dataset.url, location.origin).href; $("#url").value = u; link(u); };
+$("#recheck").onclick = recheck;
+$("#reset").onclick = () => { save([]); try { for (const k of Object.keys(localStorage)) if (k.startsWith(`nsdeploy-link-v1::${BASE}::`)) localStorage.removeItem(k); } catch {} render([]); logEl.textContent = "All partners removed."; };
+// The demo's quiet update: the linked Gullwing partner now serves its new version. In real
+// life the URL stays the same and the files change; here the new version lives at another path.
+$("#update").onclick = async () => {
+  const list = load();
+  const g = list.find((p) => p.ref === "gullwing_deals" && p.state === "linked");
+  if (!g) { logEl.textContent = "Link Gullwing Deals first, then publish its update."; return; }
+  g.url = new URL("/demo/gullwing_v2/gullwing_deals", location.origin).href;
+  save(list);
+  logEl.textContent = "Gullwing Deals published a new version. Re-checking…";
+  await recheck();
+};
+render(load());
+</script>
+</body>
+</html>
