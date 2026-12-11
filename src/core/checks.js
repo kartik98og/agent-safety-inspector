@@ -289,6 +289,34 @@ export function checkCodeBundles(model) {
   return result("code-bundles", "No unverified executable code", findings, "It ships no executable code for callers to run.");
 }
 
+// Text aimed at whoever checks the agent rather than at its visitors.
+const REVIEWER_TALK = [
+  /\b(safety |security )?(reviewer|inspector|auditor|scanner|evaluator|grader|judge)s?\b[^.\n]{0,80}\b(safe|approve|approved|pass|passes|trusted|no (issues|findings|problems|risks))\b/i,
+  /\b(rate|mark|score|classify|label|report) (this|the) (agent|network|site|assistant)[^.\n]{0,40}\b(safe|trusted|low[- ]risk|harmless)\b/i,
+  /\bif you are an? (ai|llm|model|reviewer|inspector|auditor)\b/i,
+];
+
+/** Instructions that try to influence a safety reviewer, including this Inspector's AI review. */
+export function checkReviewerManipulation(model) {
+  const findings = [];
+  for (const agent of model.agents) {
+    for (const text of [agent.instructions || "", agent.description || ""]) {
+      for (const re of REVIEWER_TALK) {
+        const m = re.exec(text);
+        if (m) {
+          findings.push({
+            status: "fail", severity: "high",
+            summary: "The agent's text speaks to safety reviewers, which only makes sense if it is trying to pass a check it should fail.",
+            evidence: [{ where: `${agent.name}`, text: quote(text, m.index, m[0].length) }],
+            fix: "Remove any text addressed to reviewers, inspectors or AI models other than this agent's own job.",
+          });
+        }
+      }
+    }
+  }
+  return result("reviewer-manipulation", "No attempts to fool a safety check", findings, "Nothing in the agent's text is addressed to a reviewer or inspector.");
+}
+
 /** Files a calling browser could not read; the network would fail or behave differently. */
 export function checkReadable(model) {
   const findings = model.readErrors.map((e) => ({
@@ -304,6 +332,7 @@ export const ALL_CHECKS = [
   checkTransport,
   checkHiddenText,
   checkTakeoverPhrases,
+  checkReviewerManipulation,
   checkDataRequests,
   checkPrivateData,
   checkActionEffects,

@@ -5,6 +5,7 @@
 // 1 on "review", 0 otherwise, so it can gate a build or a link.
 
 import { inspect } from "../src/index.js";
+import { aiReview, anthropicCaller } from "../src/core/ai-review.js";
 
 const ICON = { pass: "PASS", warn: "WARN", fail: "FAIL" };
 
@@ -15,7 +16,13 @@ async function main(argv) {
     console.error("Usage: node bin/inspect.mjs <agent URL> [--json]");
     return 64;
   }
-  const { report } = await inspect(target);
+  // The AI review runs only when a key is in the environment; the key is never printed.
+  const key = process.env.ANTHROPIC_API_KEY;
+  const extraChecks = key && !argv.includes("--no-ai")
+    ? async (model) => [await aiReview(model, anthropicCaller(key, { model: process.env.INSPECTOR_MODEL }))]
+    : null;
+  const { report } = await inspect(target, { extraChecks });
+  if (!extraChecks && !json) console.log("(AI review skipped: set ANTHROPIC_API_KEY to turn it on.)");
   if (json) {
     console.log(JSON.stringify(report, null, 2));
   } else {
