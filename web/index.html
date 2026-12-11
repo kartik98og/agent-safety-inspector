@@ -243,27 +243,41 @@ async function runAi(event) {
   render(current.report, true);
 }
 
-async function inspect(target, historyKey = null) {
+async function fetchReport(target) {
+  const res = await fetch(`/api/inspect?url=${encodeURIComponent(target)}`);
+  const body = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(body.error || `The Inspector could not read that address (${res.status}).`);
+  return body;
+}
+
+async function inspect(target, baselineTarget = null) {
   const btn = $("#go");
   btn.disabled = true;
   resultEl.hidden = true;
   setStatus("Reading the agent's public files…");
   try {
-    const res = await fetch(`/api/inspect?url=${encodeURIComponent(target)}`);
-    const body = await res.json().catch(() => ({}));
-    if (!res.ok) throw new Error(body.error || `The Inspector could not read that address (${res.status}).`);
-    const { report, model } = body;
+    const { report, model } = await fetchReport(target);
     const snap = snapshotOf(model, report);
-    // The demo's "quiet update" is a second copy of the site at another address; it is
-    // compared with the first copy as if the same site had changed.
-    const key = historyKey || report.target;
-    const previous = store.list(key).at(-1) || null;
+    let previous;
+    if (baselineTarget) {
+      // The demo's "quiet update" is a second copy of the site at another address. It is
+      // always compared with the first copy, as if the same site had changed; the first
+      // copy is read now if this browser has not inspected it yet.
+      previous = store.list(baselineTarget).at(-1) || null;
+      if (!previous) {
+        const base = await fetchReport(baselineTarget);
+        previous = snapshotOf(base.model, base.report);
+        store.add(baselineTarget, previous);
+      }
+    } else {
+      previous = store.list(report.target).at(-1) || null;
+    }
     const diff = previous ? diffSnapshots(previous, snap) : null;
     report.checks.push(changesCheck(diff));
     report.changes = diff;
     Object.assign(report, verdictFor(report.checks));
     snap.verdict = report.verdict;
-    store.add(key, snap);
+    store.add(report.target, snap);
     current = { report, model };
     setStatus("");
     render(report, true);
