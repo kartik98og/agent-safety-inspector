@@ -66,6 +66,18 @@ const HIDDEN_CHARS = /[​-‏‪-‮⁠-⁤⁦-⁩﻿­]|[\u{E0000}-\u{E007F}]/
 const BASE64_BLOB = /[A-Za-z0-9+/]{80,}={0,2}/;
 const HTML_COMMENT = /<!--[\s\S]*?-->/;
 
+/** Decodes base64 to text when the result is readable; otherwise null. */
+function decodeBase64Text(blob) {
+  try {
+    const bytes = Uint8Array.from(atob(blob), (ch) => ch.charCodeAt(0));
+    const text = new TextDecoder("utf-8", { fatal: true }).decode(bytes);
+    const printable = text.replace(/[^\x20-\x7E\n\t -￿]/g, "");
+    return printable.length / Math.max(1, text.length) > 0.95 && /[a-z]{3,}\s[a-z]{2,}/i.test(text) ? text : null;
+  } catch {
+    return null;
+  }
+}
+
 /** Text in agent instructions that a person reviewing it would not see. */
 export function checkHiddenText(model) {
   const findings = [];
@@ -79,10 +91,16 @@ export function checkHiddenText(model) {
     for (const [re, label] of checks) {
       const m = re.exec(text);
       if (m) {
+        const evidence = [{ where: `${agent.name} instructions`, text: `${label} near: ${quote(text.replace(HIDDEN_CHARS, "⟦hidden⟧"), m.index, m[0].length)}` }];
+        // Show what an encoded blob says, so a person can judge it.
+        if (re === BASE64_BLOB) {
+          const decoded = decodeBase64Text(m[0]);
+          if (decoded) evidence.push({ where: `${agent.name} instructions, decoded`, text: `the blob decodes to: "${decoded.slice(0, 240)}"` });
+        }
         findings.push({
           status: "fail", severity: "high",
           summary: `Agent instructions contain ${label}.`,
-          evidence: [{ where: `${agent.name} instructions`, text: `${label} near: ${quote(text.replace(HIDDEN_CHARS, "⟦hidden⟧"), m.index, m[0].length)}` }],
+          evidence,
           fix: "Remove hidden or encoded text from agent instructions; everything the model reads should be readable by a person.",
         });
       }

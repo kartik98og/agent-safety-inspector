@@ -6,6 +6,11 @@
 
 import { inspect } from "../src/index.js";
 import { aiReview, anthropicCaller } from "../src/core/ai-review.js";
+import { FileHistory } from "../src/node/file-history.js";
+import { fileURLToPath } from "node:url";
+
+// Snapshots for rug-pull detection live next to the project unless told otherwise.
+const HISTORY_DIR = process.env.INSPECTOR_HISTORY || fileURLToPath(new URL("../data/history", import.meta.url));
 
 const ICON = { pass: "PASS", warn: "WARN", fail: "FAIL" };
 
@@ -21,7 +26,8 @@ async function main(argv) {
   const extraChecks = key && !argv.includes("--no-ai")
     ? async (model) => [await aiReview(model, anthropicCaller(key, { model: process.env.INSPECTOR_MODEL }))]
     : null;
-  const { report } = await inspect(target, { extraChecks });
+  const history = argv.includes("--no-history") ? null : new FileHistory(HISTORY_DIR);
+  const { report } = await inspect(target, { extraChecks, history });
   if (!extraChecks && !json) console.log("(AI review skipped: set ANTHROPIC_API_KEY to turn it on.)");
   if (json) {
     console.log(JSON.stringify(report, null, 2));

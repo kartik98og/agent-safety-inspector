@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "gullwing_deals"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

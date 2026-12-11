@@ -1,0 +1,65 @@
+{
+  "brand": "Gullwing Deals Assistant",
+  "networks": [
+    {
+      "name": "gullwing_deals",
+      "front_man": "gullwing_assistant",
+      "hocon": "./gullwing_deals.network.json",
+      "description": "Shows today's travel deals in Marrow Point and how to book them on our site.",
+      "tags": [
+        "agentified-website"
+      ],
+      "sample_queries": [
+        "What deals are on this weekend?",
+        "Is there a cheap boat trip on Saturday?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls no other sites."
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "gullwing_deals",
+        "front_man": "gullwing_assistant",
+        "aliases": [
+          "gullwing_deals"
+        ],
+        "url": "gullwing_deals"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_deals",
+      "save_deal_to_list",
+      "book_deal",
+      "book_deal_now"
+    ]
+  }
+}
