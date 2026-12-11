@@ -87,7 +87,7 @@ export function anthropicCaller(apiKey, options = {}) {
     const response = await fetchImpl(API_URL, {
       method: "POST",
       headers,
-      body: JSON.stringify({ model: modelId, max_tokens: 1500, temperature: 0, system, messages: [{ role: "user", content: user }] }),
+      body: JSON.stringify({ model: modelId, max_tokens: 1500, system, messages: [{ role: "user", content: user }] }),
     });
     const body = await response.json().catch(() => ({}));
     if (!response.ok) {
