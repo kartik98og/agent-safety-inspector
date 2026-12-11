@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Daily public watch: inspects every agent in watch/targets.json, compares it with its last
+// Public watch (every 6 hours): inspects every agent in watch/targets.json, compares it with its last
 // snapshot, and writes watch/feed.json (current state) and watch/events.json (every change).
 // Runs on a schedule in GitHub Actions; no user has to sign up for an agent to be watched.
 //
