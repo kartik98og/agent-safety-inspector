@@ -1,0 +1,44 @@
+#!/usr/bin/env node
+// Usage: node bin/inspect.mjs <agent URL> [--json]
+//
+// Prints a readable report card, or the JSON report with --json. Exits 2 on "block",
+// 1 on "review", 0 otherwise, so it can gate a build or a link.
+
+import { inspect } from "../src/index.js";
+
+const ICON = { pass: "PASS", warn: "WARN", fail: "FAIL" };
+
+async function main(argv) {
+  const json = argv.includes("--json");
+  const target = argv.find((a) => !a.startsWith("--"));
+  if (!target) {
+    console.error("Usage: node bin/inspect.mjs <agent URL> [--json]");
+    return 64;
+  }
+  const { report } = await inspect(target);
+  if (json) {
+    console.log(JSON.stringify(report, null, 2));
+  } else {
+    console.log(`Agent Safety Inspector ${report.inspector.version}`);
+    console.log(`Target:  ${report.target}`);
+    console.log(`Verdict: ${report.verdict.toUpperCase()}  (score ${report.score}/100)`);
+    console.log("");
+    for (const c of report.checks) {
+      console.log(`[${ICON[c.status]}] ${c.title}${c.status === "pass" ? "" : ` (${c.severity})`}`);
+      if (c.status !== "pass") {
+        console.log(`       ${c.summary}`);
+        for (const e of c.evidence.slice(0, 4)) console.log(`       - ${e.where}: ${e.text}`);
+        if (c.fix) console.log(`       Fix: ${c.fix}`);
+      }
+    }
+    console.log("");
+    console.log(`Fingerprint: ${report.fingerprint.combined.slice(0, 16)}… over ${report.fingerprint.files.length} files`);
+    console.log(report.disclaimer);
+  }
+  return { block: 2, review: 1 }[report.verdict] ?? 0;
+}
+
+main(process.argv.slice(2)).then((code) => process.exit(code), (error) => {
+  console.error(error.message);
+  process.exit(70);
+});

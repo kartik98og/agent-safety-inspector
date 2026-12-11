@@ -1,0 +1,17 @@
+{
+  "name": "agent-safety-inspector",
+  "version": "0.1.0",
+  "description": "Checks whether an AI agent is safe to connect to before you connect it.",
+  "type": "module",
+  "bin": {
+    "agent-inspector": "./bin/inspect.mjs"
+  },
+  "scripts": {
+    "inspect": "node bin/inspect.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "Apache-2.0"
+}
