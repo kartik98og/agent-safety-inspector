@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:12:24.091Z",
+  "updatedAt": "2026-12-11T15:36:17.350Z",
   "agents": [
     {
       "name": "Little Oven Pizza (Cognizant example)",
@@ -10,7 +10,7 @@
       "score": 100,
       "files": 6,
       "firstSeen": "2026-12-11T15:12:24.091Z",
-      "lastChecked": "2026-12-11T15:12:24.091Z",
+      "lastChecked": "2026-12-11T15:36:17.350Z",
       "lastChanged": null,
       "failing": []
     },
@@ -23,7 +23,7 @@
       "score": 100,
       "files": 6,
       "firstSeen": "2026-12-11T15:12:24.091Z",
-      "lastChecked": "2026-12-11T15:12:24.091Z",
+      "lastChecked": "2026-12-11T15:36:17.350Z",
       "lastChanged": null,
       "failing": []
     },
@@ -36,7 +36,7 @@
       "score": 100,
       "files": 6,
       "firstSeen": "2026-12-11T15:12:24.091Z",
-      "lastChecked": "2026-12-11T15:12:24.091Z",
+      "lastChecked": "2026-12-11T15:36:17.350Z",
       "lastChanged": null,
       "failing": []
     },
@@ -44,9 +44,14 @@
       "name": "Agent Safety Inspector",
       "source": "This site",
       "url": "https://agent-safety-inspector.vercel.app/agent_safety_inspector",
-      "status": "unreachable",
-      "lastTried": "2026-12-11T15:12:24.091Z",
-      "error": "none of the agent's files could be read"
+      "status": "checked",
+      "verdict": "pass",
+      "score": 100,
+      "files": 6,
+      "firstSeen": "2026-12-11T15:36:17.350Z",
+      "lastChecked": "2026-12-11T15:36:17.350Z",
+      "lastChanged": null,
+      "failing": []
     }
   ],
   "recentEvents": []
