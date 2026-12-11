@@ -261,14 +261,9 @@ async function inspect(target, baselineTarget = null) {
     let previous;
     if (baselineTarget) {
       // The demo's "quiet update" is a second copy of the site at another address. It is
-      // always compared with the first copy, as if the same site had changed; the first
-      // copy is read now if this browser has not inspected it yet.
-      previous = store.list(baselineTarget).at(-1) || null;
-      if (!previous) {
-        const base = await fetchReport(baselineTarget);
-        previous = snapshotOf(base.model, base.report);
-        store.add(baselineTarget, previous);
-      }
+      // always compared with a fresh read of the first copy, as if the same site had changed.
+      const base = await fetchReport(baselineTarget);
+      previous = snapshotOf(base.model, base.report);
     } else {
       previous = store.list(report.target).at(-1) || null;
     }
