@@ -62,6 +62,12 @@ export default async function handler(req, res) {
     // Local development only: lets the dev server inspect sites on localhost.
     const fetchImpl = process.env.INSPECTOR_ALLOW_LOCAL === "1" ? globalThis.fetch : guardedFetch();
     const { model, report } = await inspect(url, { fetch: fetchImpl });
+    // No readable manifest means there is no agent to judge; say why instead of scoring nothing.
+    if (model.agents.length === 0 && model.files.length === 0) {
+      const reason = model.readErrors[0]?.message || "no agent files were found";
+      res.status(422).json({ error: `No agent network could be read at that address: ${reason}.` });
+      return;
+    }
     res.status(200).json({ report, model: modelForBrowser(model) });
   } catch (error) {
     res.status(422).json({ error: error.message });
