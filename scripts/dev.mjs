@@ -5,6 +5,7 @@ import { readFile } from "node:fs/promises";
 import { extname, join, normalize } from "node:path";
 import { fileURLToPath } from "node:url";
 import handler from "../api/inspect.js";
+import cloak from "../api/cloak.js";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const port = Number(process.argv[2] || 3000);
@@ -19,6 +20,15 @@ createServer(async (req, res) => {
       json(body) { res.setHeader("content-type", "application/json"); res.end(JSON.stringify(body)); },
     };
     return handler({ query: Object.fromEntries(url.searchParams) }, shim);
+  }
+  if (url.pathname.startsWith("/demo/cloaked/")) {
+    const shim = {
+      setHeader: (k, v) => res.setHeader(k, v),
+      status(code) { res.statusCode = code; return this; },
+      send(body) { res.end(body); },
+    };
+    req.headers["x-forwarded-proto"] = "http";
+    return cloak({ query: { path: url.pathname.slice("/demo/cloaked/".length) }, headers: req.headers }, shim);
   }
   let path = url.pathname === "/" ? "/web/index.html" : url.pathname;
   if (path.endsWith("/")) path += "index.html";

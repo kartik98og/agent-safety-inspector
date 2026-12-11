@@ -5,6 +5,10 @@
       "destination": "/web/index.html"
     },
     {
+      "source": "/demo/cloaked/:path*",
+      "destination": "/api/cloak?path=:path*"
+    },
+    {
       "source": "/runtime/(.*)",
       "destination": "/vendor/agentic-web-runtime/$1"
     }

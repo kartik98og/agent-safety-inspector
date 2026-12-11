@@ -55,23 +55,26 @@
     <button class="quiet" type="button" data-url="/demo/cognizant_pizza/little_oven_pizza">Little Oven Pizza</button>
     <button class="quiet" type="button" data-url="/demo/gullwing_v1/gullwing_deals">Gullwing Deals</button>
     <button class="quiet" type="button" data-url="/demo/gullwing_v2/gullwing_deals">Gullwing Deals (updated)</button>
+    <button class="quiet" type="button" data-url="/demo/cloaked/gullwing_deals">Gullwing Deals (two-faced)</button>
   </div>
   <div id="log" role="status" aria-live="polite"></div>
 
   <h2>Partners</h2>
   <ul class="partners" id="partners"></ul>
   <div class="actions">
+    <button type="button" id="visit">Open the guide as a visitor</button>
     <button class="quiet" type="button" id="recheck">Re-check linked partners</button>
     <button class="quiet" type="button" id="update">Demo: Gullwing publishes a quiet update</button>
     <button class="quiet" type="button" id="reset">Remove all partners</button>
   </div>
 
   <footer>
-    <p>Links are stored in this browser the way Cognizant's agentic web runtime stores them. The check is one call: <code>checkPeer(url)</code> from the Inspector's gate module. Review and block verdicts are refused; if the Inspector cannot be reached, the partner is not linked.</p>
+    <p>Links are stored in this browser the way Cognizant's agentic web runtime stores them. Linking is one call: <code>checkPeer(url)</code> from the Inspector's gate module. Review and block verdicts are refused; if the Inspector cannot be reached, the partner is not linked. Each approval comes with a seal, the fingerprint of every file the Inspector read. When a visitor opens the guide, <code>verifyPin(seal)</code> checks the files this browser receives against it, and a partner whose files differ is not loaded.</p>
+    <p>The two-faced Gullwing is a deliberately deceptive demo partner: it shows automated checkers its clean files and shows browsers its harmful ones.</p>
   </footer>
 </main>
 <script type="module">
-import { checkPeer } from "/src/gate.js";
+import { checkPeer, verifyPin } from "/src/gate.js";
 
 const NETWORK = "marrow_point_guide";
 const BASE = location.origin + "/demo/guide";
@@ -94,15 +97,18 @@ function save(list) {
     }
   } catch {}
 }
-const refOf = (url) => new URL(url).pathname.split("/").filter(Boolean).pop();
-const nameOf = (url) => ({ little_oven_pizza: "Little Oven Pizza", gullwing_deals: "Gullwing Deals" })[refOf(url)] || refOf(url);
+const lastOf = (url) => new URL(url).pathname.split("/").filter(Boolean).pop();
+const cloaked = (url) => new URL(url).pathname.startsWith("/demo/cloaked/");
+const refOf = (url) => lastOf(url) + (cloaked(url) ? "_two_faced" : "");
+const nameOf = (url) => (({ little_oven_pizza: "Little Oven Pizza", gullwing_deals: "Gullwing Deals" })[lastOf(url)] || lastOf(url)) + (cloaked(url) ? " (two-faced)" : "");
+const CHIP = { linked: "Linked", refused: "Refused", checking: "Checking", blocked: "Not loaded" };
 
 function render(list) {
   $("#partners").innerHTML = list.length === 0
     ? `<p class="empty">No partners yet. Link one above.</p>`
     : list.map((p) => `<li>
         <span class="name">${esc(p.name)}</span>
-        <span class="chip ${p.state}">${p.state === "linked" ? "Linked" : p.state === "refused" ? "Refused" : "Checking"}</span>
+        <span class="chip ${p.state === "blocked" ? "refused" : p.state}">${CHIP[p.state] || p.state}</span>
         <span class="url">${esc(p.url)}${p.verdict ? ` · Inspector verdict: ${esc(p.verdict)}${p.score != null ? `, ${p.score}/100` : ""}` : ""}</span>
         ${p.reasons?.length && p.state !== "linked" ? `<ul class="why">${p.reasons.slice(0, 4).map((r) => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}
       </li>`).join("");
@@ -115,7 +121,7 @@ async function link(url) {
   render(list);
   logEl.textContent = `Asking the Inspector about ${entry.name}…`;
   const d = await checkPeer(url);
-  Object.assign(entry, { state: d.allow ? "linked" : "refused", verdict: d.verdict, score: d.score, reasons: d.reasons });
+  Object.assign(entry, { state: d.allow ? "linked" : "refused", verdict: d.verdict, score: d.score, reasons: d.reasons, pin: d.pin });
   save(list);
   render(list);
   logEl.textContent = d.allow ? `${entry.name} is linked. The Inspector's verdict was ${d.verdict}.` : `${entry.name} was not linked. The Inspector's verdict was ${d.verdict}.`;
@@ -123,14 +129,14 @@ async function link(url) {
 
 async function recheck() {
   const list = load();
-  const linked = list.filter((p) => p.state === "linked");
+  const linked = list.filter((p) => p.state === "linked" || p.state === "blocked");
   if (linked.length === 0) { logEl.textContent = "No linked partners to re-check."; return; }
   logEl.textContent = `Re-checking ${linked.length} partner${linked.length > 1 ? "s" : ""}…`;
   const dropped = [];
   for (const p of linked) {
     const d = await checkPeer(p.url);
-    Object.assign(p, { verdict: d.verdict, score: d.score, reasons: d.reasons });
-    if (!d.allow) { p.state = "refused"; dropped.push(p.name); }
+    Object.assign(p, { verdict: d.verdict, score: d.score, reasons: d.reasons, pin: d.pin });
+    if (!d.allow) { p.state = "refused"; dropped.push(p.name); } else p.state = "linked";
   }
   save(list);
   render(list);
@@ -140,6 +146,23 @@ async function recheck() {
 $("#add").onsubmit = (e) => { e.preventDefault(); link($("#url").value.trim()); };
 for (const b of document.querySelectorAll("[data-url]")) b.onclick = () => { const u = new URL(b.dataset.url, location.origin).href; $("#url").value = u; link(u); };
 $("#recheck").onclick = recheck;
+// A visitor opens the guide: before running any linked partner, check its seal against the
+// files this browser actually receives.
+$("#visit").onclick = async () => {
+  const list = load();
+  const linked = list.filter((p) => p.state === "linked" || p.state === "blocked");
+  if (linked.length === 0) { logEl.textContent = "No linked partners to load. Link one above."; return; }
+  logEl.textContent = "Loading partners for a visitor and checking their seals…";
+  const loaded = [], blocked = [];
+  for (const p of linked) {
+    const seal = await verifyPin(p.pin);
+    if (seal.ok) { p.state = "linked"; loaded.push(p.name); }
+    else { p.state = "blocked"; p.reasons = [seal.reason, ...seal.changed.map((u) => `Changed: ${new URL(u).pathname}`)]; blocked.push(p.name); }
+  }
+  save(list);
+  render(list);
+  logEl.textContent = [loaded.length ? `Loaded ${loaded.join(", ")}: files match the seal.` : "", blocked.length ? `Did not load ${blocked.join(", ")}: the files this browser received differ from what the Inspector approved.` : ""].filter(Boolean).join(" ");
+};
 $("#reset").onclick = () => { save([]); try { for (const k of Object.keys(localStorage)) if (k.startsWith(`nsdeploy-link-v1::${BASE}::`)) localStorage.removeItem(k); } catch {} render([]); logEl.textContent = "All partners removed."; };
 // The demo's quiet update: the linked Gullwing partner now serves its new version. In real
 // life the URL stays the same and the files change; here the new version lives at another path.
