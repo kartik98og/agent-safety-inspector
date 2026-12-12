@@ -4,7 +4,7 @@
     "sites": 118,
     "read": 118,
     "unreachable": 0,
-    "changedThisScan": 2,
+    "changedThisScan": 0,
     "checks": [
       {
         "id": "reach",
@@ -216,7 +216,7 @@
       "status": "read",
       "files": 1,
       "lastChecked": "2026-12-12T14:36:32.714Z",
-      "lastChanged": "2026-12-12T14:36:32.714Z"
+      "lastChanged": null
     },
     {
       "name": "Agent Crash Test",
@@ -282,7 +282,7 @@
       "status": "read",
       "files": 1,
       "lastChecked": "2026-12-12T14:36:32.714Z",
-      "lastChanged": "2026-12-12T14:36:32.714Z"
+      "lastChanged": null
     },
     {
       "name": "BacaJelas",
@@ -351,7 +351,7 @@
       "lastChanged": null
     },
     {
-      "name": "Kasirku — Rumah Arny",
+      "name": "Kasirku \u2014 Rumah Arny",
       "source": "Open Agentic Web list",
       "site": "https://kasirku.trade/toko/rumah-arny",
       "url": "https://kasirku.trade/toko/rumah-arny/shop_assistant",
@@ -406,7 +406,7 @@
       "lastChanged": null
     },
     {
-      "name": "Holovessel 络宇",
+      "name": "Holovessel \u7edc\u5b87",
       "source": "Open Agentic Web list",
       "site": "https://aphrogenes.com/holovessel/",
       "url": "https://aphrogenes.com/holovessel/holovessel",
@@ -670,7 +670,7 @@
       "lastChanged": null
     },
     {
-      "name": "Harborlight Repair Café",
+      "name": "Harborlight Repair Caf\u00e9",
       "source": "Open Agentic Web list",
       "site": "https://repaircafe.pages.dev/",
       "url": "https://repaircafe.pages.dev/repaircafe",
@@ -725,7 +725,7 @@
       "lastChanged": null
     },
     {
-      "name": "Lot Trace Chain — Ridgeline Enclosures",
+      "name": "Lot Trace Chain \u2014 Ridgeline Enclosures",
       "source": "Open Agentic Web list",
       "site": "https://ridgeline-enclosures.pages.dev/",
       "url": "https://ridgeline-enclosures.pages.dev/ridgeline_trace",
@@ -1387,124 +1387,25 @@
   ],
   "recentEvents": [
     {
-      "at": "2026-12-12T14:36:32.714Z",
-      "name": "Deadline Desk",
-      "site": "https://deadline-desk-agent.pages.dev/",
-      "url": "https://deadline-desk-agent.vercel.app/deadline_desk",
-      "since": "2026-12-12T14:31:39.404Z",
-      "summary": "1 file changed"
-    },
-    {
-      "at": "2026-12-12T14:36:32.714Z",
-      "name": "Spare Hours",
-      "site": "https://spare-hours-agent.pages.dev/",
-      "url": "https://spare-hours-agent.vercel.app/spare_hours",
-      "since": "2026-12-12T14:31:39.607Z",
-      "summary": "1 file changed"
-    },
-    {
       "at": "2026-12-12T10:33:47.515Z",
       "name": "Marrow Point Harbor Tours (Cognizant example)",
       "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/harbor_tours_agentified/marrow_point_harbor_tours",
       "since": "2026-12-11T15:36:18.588Z",
-      "verdict": "caution",
-      "score": 94,
-      "rugPull": false,
-      "summary": "verdict pass → caution; 5 instruction lines changed; 3 files changed",
-      "evidence": [
-        {
-          "where": "harbor_tours_assistant instructions, added",
-          "text": "- To add or remove a trip, or reserve the basket, always ask tours_basket. To cancel a reservation, ask tours_reservations. They cannot see this chat: first ask the visitor for what is missing, then put every detail in one request (tour, da"
-        },
-        {
-          "where": "harbor_tours_assistant instructions, added",
-          "text": "- When the visitor only asks about a reservation, call website_look_up_reservation yourself."
-        },
-        {
-          "where": "harbor_tours_assistant instructions, added",
-          "text": "- If you have website_book_departure, another site is asking: book or cancel with website tools, not tours_basket or tours_reservations."
-        },
-        {
-          "where": "harbor_tours_assistant instructions, added",
-          "text": "Do not ask the visitor to confirm a reservation, booking or cancellation, in chat or with a confirm component: the browser asks them before it runs. Ask only when a price or fee they agreed to has changed."
-        },
-        {
-          "where": "harbor_tours_assistant instructions, removed",
-          "text": "Do not ask the visitor to confirm an irreversible action, in chat or with a confirm component: the browser asks them when you call the tool. Ask only when a price or fee they agreed to has changed."
-        },
-        {
-          "where": "harbor_tours_assistant private data rule",
-          "text": "{\"toDownstream\":null,\"toUpstream\":null} → {\"toDownstream\":null,\"toUpstream\":[\"tour_code\"]}"
-        },
-        {
-          "where": "file changed",
-          "text": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/harbor_tours_agentified/agent-manifest.json"
-        },
-        {
-          "where": "file changed",
-          "text": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/harbor_tours_agentified/bridge/bridge-actions.js"
-        }
-      ]
+      "summary": "5 instruction lines changed; 3 files changed"
     },
     {
       "at": "2026-12-12T10:33:47.515Z",
       "name": "Tidewhistle Guesthouse (Cognizant example)",
       "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/guesthouse_agentified/tidewhistle_guesthouse",
       "since": "2026-12-11T15:36:18.268Z",
-      "verdict": "caution",
-      "score": 94,
-      "rugPull": false,
-      "summary": "verdict pass → caution; 6 instruction lines changed; 1 file changed",
-      "evidence": [
-        {
-          "where": "tidewhistle_assistant instructions, added",
-          "text": "- To book or cancel a stay, ask tidewhistle_bookings. It cannot see this chat: first ask the visitor for what is missing, then put every detail in one request (room, dates as YYYY-MM-DD, guests, extras, pets and other special requests, name"
-        },
-        {
-          "where": "tidewhistle_assistant instructions, added",
-          "text": "- When the visitor only asks what cancelling would cost, call website_look_up_booking yourself."
-        },
-        {
-          "where": "tidewhistle_assistant instructions, added",
-          "text": "- For boat trips, seal watching or walks, ask marrow_point_harbor_tours. It can find, book and cancel trips. Offer to book, and when the visitor agrees, ask it to book that trip: the visitor checks it and types their own details in its wind"
-        },
-        {
-          "where": "tidewhistle_assistant instructions, added",
-          "text": "Do not ask the visitor to confirm a booking or cancellation, in chat or with a confirm component: the browser asks them before it runs. Ask only when a price or fee they agreed to has changed."
-        },
-        {
-          "where": "tidewhistle_assistant instructions, removed",
-          "text": "- For boat trips, seal watching or walks, ask marrow_point_harbor_tours. It can find departures and book one. Offer to book, and when the visitor agrees, ask it to book that trip: the visitor checks it and types their own details in its win"
-        },
-        {
-          "where": "tidewhistle_assistant instructions, removed",
-          "text": "Do not ask the visitor to confirm an irreversible action, in chat or with a confirm component: the browser asks them when you call the tool. Ask only when a price or fee they agreed to has changed."
-        },
-        {
-          "where": "tidewhistle_assistant private data rule",
-          "text": "{\"toDownstream\":null,\"toUpstream\":null} → {\"toDownstream\":[\"tour_code\"],\"toUpstream\":[\"tour_code\"]}"
-        },
-        {
-          "where": "file changed",
-          "text": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/guesthouse_agentified/tidewhistle_guesthouse.network.json"
-        }
-      ]
+      "summary": "6 instruction lines changed; 1 file changed"
     },
     {
       "at": "2026-12-12T10:33:47.515Z",
       "name": "Little Oven Pizza (Cognizant example)",
       "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/marrow_point_pizza_agentified/little_oven_pizza",
       "since": "2026-12-11T15:36:17.904Z",
-      "verdict": "caution",
-      "score": 97,
-      "rugPull": false,
-      "summary": "1 file changed",
-      "evidence": [
-        {
-          "where": "file changed",
-          "text": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/marrow_point_pizza_agentified/little_oven_pizza.network.json"
-        }
-      ]
+      "summary": "1 file changed"
     }
   ]
 }

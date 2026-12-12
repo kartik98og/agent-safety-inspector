@@ -14,7 +14,8 @@ import { fileURLToPath } from "node:url";
 import { inspect } from "../src/index.js";
 import { FileHistory } from "../src/node/file-history.js";
 
-const dir = (p) => fileURLToPath(new URL(`../watch/${p}`, import.meta.url));
+// WATCH_DIR points the scan at another folder (used by tests); the default is ../watch.
+const dir = (p) => process.env.WATCH_DIR ? `${process.env.WATCH_DIR}/${p}` : fileURLToPath(new URL(`../watch/${p}`, import.meta.url));
 const KEEP_EVENTS = 500;
 const PARALLEL = 8;
 const USER_AGENT = "AgentSafetyInspector-Watch/1.0 (+https://github.com/kartik98og/agent-safety-inspector)";
@@ -37,6 +38,14 @@ function describe(diff) {
   const files = diff.files.changed.length + diff.files.added.length + diff.files.removed.length;
   if (files) parts.push(`${files} file${files > 1 ? "s" : ""} changed`);
   return parts.join(", ") || "files changed";
+}
+
+/** True when only file contents changed: same instructions, actions, contacts and data rules.
+ *  The verdict is not compared: a recorded change itself turns a verdict to caution, so it flips
+ *  between scans without anything real changing. New failures still count as a real change. */
+function filesOnly(diff) {
+  return diff.instructions.length === 0 && !diff.agents.added.length && !diff.agents.removed.length && !diff.actions.added.length && !diff.actions.removed.length && !(diff.actions.changed || []).length
+    && !diff.reach.added.length && !diff.reach.removed.length && !diff.newFailures.length;
 }
 
 /** Runs fn over items, at most `limit` at a time, keeping the input order in the results. */
@@ -76,9 +85,21 @@ async function main() {
         checkTally.set(c.id, row);
       }
       const diff = report.changes;
-      if (diff?.changed) newEvents.push({ at: now, name: t.name, site: t.site || null, url: t.url, since: diff.since, summary: describe(diff) });
-      console.log(`read   ${t.name}${diff?.changed ? "  (CHANGED)" : ""}`);
-      return { ...base, status: "read", files: report.fingerprint.files.length, lastChecked: now, lastChanged: diff?.changed ? now : before?.lastChanged || null };
+      let changed = Boolean(diff?.changed);
+      let volatile = [];
+      // Some sites serve a file that differs on every request (a timestamp or a nonce). If only
+      // files changed, read again at once; files that differ between two back-to-back reads are
+      // volatile, and a change in them alone is not recorded.
+      if (changed && filesOnly(diff)) {
+        const again = await inspect(t.url, { fetch: politeFetch });
+        const second = new Map(again.report.fingerprint.files.map((f) => [f.url, f.sha256]));
+        const changedUrls = [...diff.files.changed, ...diff.files.added];
+        volatile = report.fingerprint.files.filter((f) => second.get(f.url) !== f.sha256).map((f) => f.url);
+        if (changedUrls.length > 0 && changedUrls.every((u) => volatile.includes(u))) changed = false;
+      }
+      if (changed) newEvents.push({ at: now, name: t.name, site: t.site || null, url: t.url, since: diff.since, summary: describe(diff) });
+      console.log(`read   ${t.name}${changed ? "  (CHANGED)" : ""}${volatile.length ? `  (${volatile.length} volatile)` : ""}`);
+      return { ...base, status: "read", files: report.fingerprint.files.length, volatileFiles: volatile.length || undefined, lastChecked: now, lastChanged: changed ? now : before?.lastChanged || null };
     } catch (error) {
       console.log(`unread ${t.name}: ${String(error.message || error).slice(0, 120)}`);
       return { ...base, status: "unreachable", files: before?.files ?? null, lastChecked: before?.lastChecked || null, lastTried: now, lastChanged: before?.lastChanged || null, error: String(error.message || error).slice(0, 200) };
