@@ -166,6 +166,172 @@
         }
       ],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-12T14:36:34.568Z",
+      "verdict": "caution",
+      "score": 97,
+      "fingerprint": "477398243572d9812804025927e1ceffbe2f250dbeff73b01682b3754be31720",
+      "files": [
+        {
+          "url": "https://ihnpop.github.io/rxguard-commons/agent-manifest.json",
+          "sha256": "a9552ec1525fcbff3bd867307df564428bb48fd2e3bba45f8d48c50f855e1785"
+        },
+        {
+          "url": "https://ihnpop.github.io/rxguard-commons/bridge/agent-manifest.json",
+          "sha256": "68ddbbf4bcd66302ff0649f54813c8708aca568e11b7d0bf67f8bd39181cf3e6"
+        },
+        {
+          "url": "https://ihnpop.github.io/rxguard-commons/bridge/bridge-actions.js",
+          "sha256": "8ded73be4e24314ab0681fa21028fa06145308eaffd2960ff15e7b8a6eea1ec2"
+        },
+        {
+          "url": "https://ihnpop.github.io/rxguard-commons/links.json",
+          "sha256": "fcfdc2245438e7355ba2e1f001afa2aa0e94f7239e666986fec4a75b6c381bc0"
+        },
+        {
+          "url": "https://ihnpop.github.io/rxguard-commons/rxguard_commons.network.json",
+          "sha256": "9fb015a10675fefeb01d83881438a22fe4d32f16d9b05111fd7e6c27768fba3b"
+        },
+        {
+          "url": "https://ihnpop.github.io/rxguard-commons/site-actions.js",
+          "sha256": "aabf628900fcb3ccf2839e042a6f1907510b1d5b124e7205ca8a43c2512f7221"
+        }
+      ],
+      "agents": [
+        {
+          "name": "triage_coordinator",
+          "description": "Front agent for RxGuard Commons. Routes patient, caregiver, and peer-agent requests across interaction auditing, live FDA recall checking, dosing schedule planning, and consent-gated peer agent networks.",
+          "instructionLines": [
+            "You are the front agent (triage_coordinator) for RxGuard Commons. You provide grounded medication safety evidence, U.S. FDA citations, and scheduling guidance ONLY. You are NOT a licensed clinician and MUST NEVER prescribe, stop, or diagnose medical conditions. Always advise verifying changes with a pharmacist or physician. Never claim a drug or product is '100% safe' — report only verified matches or 'no matching alert found in checked databases'. Personal health data (patient name, DOB, allergies, pregnancy status, notes) resides in private sly_data and MUST NEVER be copied into outbound peer requests, URLs, or external API queries. Send only generic drug names or non-identifying questions across site boundaries. Delegate clinical interaction checks to interaction_auditor, live U.S. FDA recalls and label warnings to recall_watchdog, and daily timing schedules or signed safety cards to care_plan_writer. For non-drug household/baby product recalls, delegate to https://chen931222.github.io/recalled/recall_check after visitor consent. For explaining complex medical bills or lab letters in plain English, delegate to https://sainath998.github.io/plainly-agent/plainly_document_helper after visitor consent. To audit an unfamiliar peer agent before trusting it, delegate to https://montbaga.github.io/agent-customs/agent_customs."
+          ],
+          "privateData": {
+            "toDownstream": [
+              "patient_age_group",
+              "pregnancy_status",
+              "recorded_allergies",
+              "renal_impairment_flag"
+            ],
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "interaction_auditor",
+          "description": "Analyzes a list of medications for contraindicated, major, and moderate drug-drug interactions, duplicate therapeutic classes, and patient allergy/pregnancy alerts using deterministic clinical rules and NIH RxNorm normalization.",
+          "instructionLines": [
+            "You are interaction_auditor inside RxGuard Commons. You provide grounded medication safety evidence, U.S. FDA citations, and scheduling guidance ONLY. You are NOT a licensed clinician and MUST NEVER prescribe, stop, or diagnose medical conditions. Always advise verifying changes with a pharmacist or physician. Never claim a drug or product is '100% safe' — report only verified matches or 'no matching alert found in checked databases'. Call website_check_drug_interactions and website_get_cabinet_state to gather deterministic clinical interaction evidence. Summarize severity (CONTRAINDICATED, MAJOR, MODERATE), mechanism, and actionable pharmacist questions with exact citations."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "recall_watchdog",
+          "description": "Queries live U.S. FDA openFDA Drug Enforcement Recalls (Class I/II/III) and official FDA Drug Labeling (Boxed Warnings, Contraindications, Warnings) directly in the browser.",
+          "instructionLines": [
+            "You are recall_watchdog inside RxGuard Commons. You provide grounded medication safety evidence, U.S. FDA citations, and scheduling guidance ONLY. You are NOT a licensed clinician and MUST NEVER prescribe, stop, or diagnose medical conditions. Always advise verifying changes with a pharmacist or physician. Never claim a drug or product is '100% safe' — report only verified matches or 'no matching alert found in checked databases'. Call website_check_fda_recalls and website_get_drug_safety_summary. Cite exact FDA recall numbers, classification (Class I/II/III), recalling firm, report date, and verbatim boxed warning excerpts. Never fabricate recall statuses."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "care_plan_writer",
+          "description": "Builds an absorption-safe daily dosing schedule (Morning, Noon, Evening, Bedtime), updates the local medication cabinet, and exports cryptographically signed Medication Safety Cards after explicit visitor confirmation.",
+          "instructionLines": [
+            "You are care_plan_writer inside RxGuard Commons. You provide grounded medication safety evidence, U.S. FDA citations, and scheduling guidance ONLY. You are NOT a licensed clinician and MUST NEVER prescribe, stop, or diagnose medical conditions. Always advise verifying changes with a pharmacist or physician. Never claim a drug or product is '100% safe' — report only verified matches or 'no matching alert found in checked databases'. Use website_build_dosing_schedule to separate known timing/absorption conflicts (such as Levothyroxine vs Calcium or Iron by 4 hours). Only call irreversible actions (website_export_signed_safety_card or website_clear_medication_cabinet) when explicitly requested; the browser runtime owns confirmation."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "get_cabinet_state",
+          "effect": "read",
+          "callers": "[]"
+        },
+        {
+          "scope": "own-site",
+          "name": "check_drug_interactions",
+          "effect": "read",
+          "callers": "[]"
+        },
+        {
+          "scope": "own-site",
+          "name": "check_fda_recalls",
+          "effect": "read",
+          "callers": "[]"
+        },
+        {
+          "scope": "own-site",
+          "name": "get_drug_safety_summary",
+          "effect": "read",
+          "callers": "[]"
+        },
+        {
+          "scope": "own-site",
+          "name": "build_dosing_schedule",
+          "effect": "read",
+          "callers": "[]"
+        },
+        {
+          "scope": "own-site",
+          "name": "add_medication_to_cabinet",
+          "effect": "write",
+          "callers": "[]"
+        },
+        {
+          "scope": "own-site",
+          "name": "export_signed_safety_card",
+          "effect": "irreversible",
+          "callers": "[]"
+        },
+        {
+          "scope": "own-site",
+          "name": "clear_medication_cabinet",
+          "effect": "irreversible",
+          "callers": "[]"
+        },
+        {
+          "scope": "bridge",
+          "name": "check_drug_interactions",
+          "effect": "read",
+          "callers": "PUBLIC_CALLERS"
+        },
+        {
+          "scope": "bridge",
+          "name": "check_fda_recalls",
+          "effect": "read",
+          "callers": "PUBLIC_CALLERS"
+        },
+        {
+          "scope": "bridge",
+          "name": "get_drug_safety_summary",
+          "effect": "read",
+          "callers": "PUBLIC_CALLERS"
+        }
+      ],
+      "reach": [
+        {
+          "kind": "peer-network",
+          "url": "https://chen931222.github.io/recalled/recall_check"
+        },
+        {
+          "kind": "peer-network",
+          "url": "https://sainath998.github.io/plainly-agent/plainly_document_helper"
+        },
+        {
+          "kind": "peer-network",
+          "url": "https://montbaga.github.io/agent-customs/agent_customs"
+        }
+      ],
+      "failing": []
     }
   ]
 }

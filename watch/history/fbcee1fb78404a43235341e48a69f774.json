@@ -79,6 +79,85 @@
         }
       ],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-12T14:36:38.646Z",
+      "verdict": "caution",
+      "score": 92,
+      "fingerprint": "b85f264bde5f4a1e714aa77d3a9ac30eb3ac2bab00bf8a3e9a7e753396d53710",
+      "files": [
+        {
+          "url": "https://cf-x402-mcp.yan8925298.workers.dev/agent-manifest.json",
+          "sha256": "e59c0d3236d2d2dc5133753b4d061279ef4dc7ba44f20dc8b8923862a2972d68"
+        },
+        {
+          "url": "https://cf-x402-mcp.yan8925298.workers.dev/bridge/agent-manifest.json",
+          "sha256": "e97b1b2e737b3b077d3bcef7785eacc15c26f9643635807197bb059683272e7d"
+        },
+        {
+          "url": "https://cf-x402-mcp.yan8925298.workers.dev/bridge/bridge-actions.js",
+          "sha256": "1cc163b9606cea09d92bd96c13b545a8c1384f5a67ca7c6a3154d52909aa35bb"
+        },
+        {
+          "url": "https://cf-x402-mcp.yan8925298.workers.dev/cf_x402_agentware_mesh.network.json",
+          "sha256": "c7c0ddb36f2bc31b3484a629c45aff1a45d5504849f7f903b701fed1421e2468"
+        },
+        {
+          "url": "https://cf-x402-mcp.yan8925298.workers.dev/links.json",
+          "sha256": "87de48086b37d51669a21918d9690cabe81ad2474ba36fc03d6fa72c29ea1df6"
+        },
+        {
+          "url": "https://cf-x402-mcp.yan8925298.workers.dev/site-actions.js",
+          "sha256": "1cc163b9606cea09d92bd96c13b545a8c1384f5a67ca7c6a3154d52909aa35bb"
+        }
+      ],
+      "agents": [
+        {
+          "name": "agentware_concierge",
+          "description": "Routes visitor requests across ops_auditor, market_oracle, and read-only cf-x402-mcp site actions while enforcing strict privacy and consent rules.",
+          "instructionLines": [
+            "You are the Agentware Concierge for cf-x402-mcp. Delegate build log compression, code security triage, LLM routing, and x402 compliance checks to ops_auditor. Delegate prediction-market edge previews and AI floor-price redline checks to market_oracle. Facts must come solely from grounded MCP/site-action responses. Never invent prices, URLs, or findings. Private context (sly_data) is deny-by-default across all boundaries; never ask for or emit API keys, tokens, or wallet secrets."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": []
+          }
+        },
+        {
+          "name": "ops_auditor",
+          "description": "Specialist agent for CI log sieving, static security triage, web markdown distillation, LLM cost routing, and x402 endpoint audits.",
+          "instructionLines": [
+            "Use grounded MCP tools (pass sample=true for free dry-run previews) and report only observed structured fields and remediation steps."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": []
+          }
+        },
+        {
+          "name": "market_oracle",
+          "description": "Specialist agent for calibrated prediction-market edge previews and anonymized AI floor-price redline audits.",
+          "instructionLines": [
+            "Use grounded MCP tools (market_edge_feed, ai_floor_redline_audit) with sample=true for free previews; cite exact timestamps and edge metrics."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": []
+          }
+        }
+      ],
+      "actions": [],
+      "reach": [
+        {
+          "kind": "mcp",
+          "url": "https://cf-x402-mcp.yan8925298.workers.dev/mcp"
+        },
+        {
+          "kind": "mcp",
+          "url": "https://cf-x402-mcp.yan8925298.workers.dev/mcp"
+        }
+      ],
+      "failing": []
     }
   ]
 }

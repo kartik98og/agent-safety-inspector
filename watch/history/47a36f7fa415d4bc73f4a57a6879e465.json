@@ -106,6 +106,112 @@
       ],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-12T14:36:33.410Z",
+      "verdict": "caution",
+      "score": 92,
+      "fingerprint": "53d64e9ae9673e203afa48dc1db80870a4635b79ef1d711f68566e6fba172845",
+      "files": [
+        {
+          "url": "https://cocvn157.github.io/nanda-seal/agent-manifest.json",
+          "sha256": "e94f5c814824952f3899fc1c9982ca2e4cf82b71570e7c9adba22730588e54d5"
+        },
+        {
+          "url": "https://cocvn157.github.io/nanda-seal/bridge/agent-manifest.json",
+          "sha256": "9ba72ac1ae0a594542d993f5521f8459e68d48eddcbfc7210a73eb2a71f8bf24"
+        },
+        {
+          "url": "https://cocvn157.github.io/nanda-seal/bridge/bridge-actions.js",
+          "sha256": "c48425897f8ce9126e9c02c746564ab90740ffd6d28a10e30e7bfafd7cbf71d2"
+        },
+        {
+          "url": "https://cocvn157.github.io/nanda-seal/links.json",
+          "sha256": "675d98a32abc262ac6f44ee2733532b381d261c6f61cb2ff944af62b2655f5dc"
+        },
+        {
+          "url": "https://cocvn157.github.io/nanda-seal/nanda_seal_verifier.network.json",
+          "sha256": "2ca7cba3c85cfd3a505a57bec0592ac46286fddc56b31a346f46160762bf255c"
+        },
+        {
+          "url": "https://cocvn157.github.io/nanda-seal/trust-actions.js",
+          "sha256": "022dd46c426f73b7411fa73547e5d6d349da91a03ccb5642df23d0519e01d584"
+        }
+      ],
+      "agents": [
+        {
+          "name": "trust_coordinator",
+          "description": "Front-desk coordinator for cryptographic AgentFacts verification, spec conformance auditing, and tamper simulations.",
+          "instructionLines": [
+            "Route cryptographic signature and tamper checks to crypto_attestation_verifier, MVP Profile 0.3 schema checks to spec_conformance_auditor, and peer-origin safety checks to peer_boundary_inspector. Use website_verify_self_seal, website_inspect_remote_site, website_simulate_tamper_attack, or website_get_embed_snippet when registered. Return concise, verifiable findings."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "crypto_attestation_verifier",
+          "description": "Verifies ECDSA P-256 Web Crypto signatures, JWK fingerprints, TTL expiry, and canonical SHA-256 hashes of agent-manifest.json and .network.json.",
+          "instructionLines": [
+            "Use local Web Crypto verification results from website_verify_self_seal, website_simulate_tamper_attack, or website_inspect_remote_site to confirm whether the live manifest and network digests match the signed AgentFacts claims."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "spec_conformance_auditor",
+          "description": "Checks Open Agentic Web MVP Profile 0.3 conformance: manifest fields, resolved data-only JSON, BYOK router, execution limits, actions.bridge, and static prompt safety.",
+          "instructionLines": [
+            "Report the exact conformance score (0-100) and highlight any failed MVP Profile 0.3 checks (including missing actions.bridge) with actionable remediation steps."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "peer_boundary_inspector",
+          "description": "Inspects peer_policy, allowed_peers, and CORS trust boundaries to ensure linked sites cannot silently exfiltrate user BYOK credentials.",
+          "instructionLines": [
+            "Verify that peer_policy mode is explicit, deny_origins and allowed_peers match signed claims, and no agent instructions attempt to forward user router keys."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "verify_self_seal",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "inspect_remote_site",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "simulate_tamper_attack",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "get_embed_snippet",
+          "effect": "read",
+          "callers": "[]"
+        }
+      ],
+      "reach": [],
+      "failing": []
     }
   ]
 }

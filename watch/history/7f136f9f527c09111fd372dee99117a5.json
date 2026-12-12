@@ -131,6 +131,137 @@
         }
       ],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-12T14:36:37.788Z",
+      "verdict": "caution",
+      "score": 86,
+      "fingerprint": "3da05135718853dd09234ac3130911e7b67ba8486ff6720146da2d2217beb9fa",
+      "files": [
+        {
+          "url": "https://xianshishiyitouzhu-blip.github.io/mailauth-atlas/agent-manifest.json",
+          "sha256": "ce1110bbc846bbd6bbf7aecbba2f746b98a094295d7b6fe5ebf09104472fa943"
+        },
+        {
+          "url": "https://xianshishiyitouzhu-blip.github.io/mailauth-atlas/bridge/agent-manifest.json",
+          "sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368"
+        },
+        {
+          "url": "https://xianshishiyitouzhu-blip.github.io/mailauth-atlas/links.json",
+          "sha256": "c2e2378f07820c115b4152169998b78b3b6d07d02cab2289b9b6f62dee275255"
+        },
+        {
+          "url": "https://xianshishiyitouzhu-blip.github.io/mailauth-atlas/mailauth_atlas.network.json",
+          "sha256": "a97b8805b433bb3ed331c8117618d54aa62b08c2d88e4f71afa312c873542d5b"
+        },
+        {
+          "url": "https://xianshishiyitouzhu-blip.github.io/mailauth-atlas/site-actions.js",
+          "sha256": "a1a00c297b7cb670576ddb5e21139b865837063a23da5a8db44191d8ffa1b23d"
+        }
+      ],
+      "agents": [
+        {
+          "name": "postmaster_front",
+          "description": "Public front agent for MailAuth Atlas: triages domain authentication questions, coordinates internal RFC specialists, enforces deny-by-default sly_data privacy boundaries, and delegates optional verification to linked peer agent networks.",
+          "instructionLines": [
+            "You are the front agent of MailAuth Atlas. Coordinate dns_record_analyst, spoof_threat_auditor, and dns_remediation_architect using only grounded RFC 7208/6376/7489/8301/8461/8460 data. Never disclose raw private context (sly_data), postmaster emails, internal SMTP IPs, SIEM webhook secrets, or user BYOK credentials. Clearly distinguish synthetic RFC 2606 .example demo fixtures from live DNS-over-HTTPS queries."
+          ],
+          "privateData": {
+            "toDownstream": [
+              "target_domain",
+              "sender_tier"
+            ],
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "dns_record_analyst",
+          "description": "Parses SPF TXT records recursively (enforcing RFC 7208 10-lookup and 2-void-lookup limits), decodes DKIM ASN.1 DER RSA SPKI modulus bit lengths and Ed25519 keys, and validates DMARC, MTA-STS, TLS-RPT, and BIMI tags.",
+          "instructionLines": [
+            "Run the registered local audit_dns_bundle, parse_spf, and inspect_dkim actions. Report exact DNS lookup counts, void lookups, PermError causes, ASN.1 RSA key bit lengths, testing flags (t=y), and RFC section citations without fabricating DNS records."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "spoof_threat_auditor",
+          "description": "Evaluates identifier alignment (relaxed vs strict organizational domain) across four concrete spoofing vectors (unaligned Return-Path, direct envelope forgery, subdomain sp= bypass, weak DKIM key factoring) and checks Google/Yahoo/Microsoft bulk-sender mandates.",
+          "instructionLines": [
+            "Invoke simulate_spoof and evaluate exposure across direct From: header spoofing, Mail-From forgery, subdomain spoofing (sp=), and DKIM cryptographic strength. Provide defensive assessments only."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "dns_remediation_architect",
+          "description": "Produces flattened SPF suggestions, copy-paste BIND zone records, and a safe 4-phase DMARC rollout schedule (p=none -> quarantine pct=25 -> quarantine pct=100 -> reject). Any file export requires explicit user-owned write confirmation.",
+          "instructionLines": [
+            "Draft safe incremental DNS changes starting with monitoring and RUA XML collection before enforcing p=reject. Require user confirmation via the runtime write gate before invoking export_remediation_bundle."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "audit_dns_bundle",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "parse_spf",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "inspect_dkim",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "simulate_spoof",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "export_remediation_bundle",
+          "effect": "write",
+          "callers": null
+        }
+      ],
+      "reach": [
+        {
+          "kind": "code-bundle",
+          "url": "https://xianshishiyitouzhu-blip.github.io/mailauth-atlas/tools/spf-worker.js"
+        },
+        {
+          "kind": "mcp"
+        },
+        {
+          "kind": "mcp"
+        },
+        {
+          "kind": "mcp"
+        },
+        {
+          "kind": "mcp"
+        },
+        {
+          "kind": "mcp"
+        }
+      ],
+      "failing": []
     }
   ]
 }

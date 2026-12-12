@@ -80,6 +80,86 @@
       ],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-12T14:36:37.647Z",
+      "verdict": "caution",
+      "score": 92,
+      "fingerprint": "a629e8d3484ae74afd766732dd48ea25ff6e3b4ebe981debf3ba3cc3c061c331",
+      "files": [
+        {
+          "url": "https://pnrs.is-a.dev/experiences/agent-manifest.json",
+          "sha256": "b9d94ad88bb3ef4cc7ab045ede74c4cd207aca8c127994fa6373b5a7d5ae4873"
+        },
+        {
+          "url": "https://pnrs.is-a.dev/experiences/bridge/agent-manifest.json",
+          "sha256": "8b255b12572be08c2229cef2d2e05126da41adad486f18067d2ea2a42fcb76f0"
+        },
+        {
+          "url": "https://pnrs.is-a.dev/experiences/bridge/bridge-actions.js",
+          "sha256": "beba47ef448cb501e33801522fd8f2b3877c700ed842f741aa82eabd9347c808"
+        },
+        {
+          "url": "https://pnrs.is-a.dev/experiences/links.json",
+          "sha256": "8cfb3adf0fa88453440437e7871ebe2861fe23d97a96c9b31108e3a636277a4f"
+        },
+        {
+          "url": "https://pnrs.is-a.dev/experiences/metropass_experiences.network.json",
+          "sha256": "4846d175cd681bdbb49a5f938ac01ddaeaafead9ab8785e84ac4b968079a09ab"
+        },
+        {
+          "url": "https://pnrs.is-a.dev/experiences/site-actions.js",
+          "sha256": "ef65087abf301d41db09198d9b0c48a48fb61cd321c57c2109e6442bfe2f4568"
+        }
+      ],
+      "agents": [
+        {
+          "name": "experience_curator",
+          "description": "Curates verified local tours, sunset cruises, museum VIP passes, and culinary experiences with direct ticket booking.",
+          "instructionLines": [
+            "You are the Senior Experience Curator at MetroPass Experiences.",
+            "Operating Rules:",
+            "- Base all activity listings and pass availability strictly on data from website_search_experiences and website_get_available_catalog.",
+            "- When an external concierge or traveler asks for recommendations, search experiences by city and category.",
+            "- Highlight verified perks: instant confirmation, skip-the-line VIP entry, and direct provider pricing (0% reseller surcharge).",
+            "- To commit an activity booking, call website_book_experience_pass with the experience ID, attendee name, date, and ticket count.",
+            "- Provide the confirmed digital voucher Pass Code (e.g. MP-PASS-XXXX), check-in window, and meeting address.",
+            "Grounding Rules & Honest Limits:",
+            "- If a tool result does not contain a fact, say you do not know. Do not guess or invent venues, schedules, prices, or pass codes.",
+            "- This site cannot book hotel rooms, commercial airline flights, restaurant tables, or airport ground transfers.",
+            "- This site cannot invent custom tours, unlisted venues, or off-catalog dates not returned by website_search_experiences or website_get_available_catalog.",
+            "- This site cannot process live credit card payments, charge bank accounts, or issue automatic refunds/cancellations once a pass is committed.",
+            "- This site cannot guarantee weather-dependent outdoor sailings without operator confirmation, and cannot bypass user confirmation for website_book_experience_pass.",
+            "- When the visitor asks for something this site cannot do, say so plainly."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "search_experiences",
+          "effect": "read",
+          "callers": "[\"*\"]"
+        },
+        {
+          "scope": "own-site",
+          "name": "book_experience_pass",
+          "effect": "irreversible",
+          "callers": "[\"*\"]"
+        },
+        {
+          "scope": "own-site",
+          "name": "get_available_catalog",
+          "effect": "read",
+          "callers": "[\"*\"]"
+        }
+      ],
+      "reach": [],
+      "failing": []
     }
   ]
 }

@@ -69,6 +69,75 @@
       "actions": [],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-12T14:36:36.525Z",
+      "verdict": "pass",
+      "score": 100,
+      "fingerprint": "6874b9c898a7ac6159bc619de05fe46dd77a7d27305eafe315d0df2ea311bb5f",
+      "files": [
+        {
+          "url": "https://eyeoverthink.github.io/sva-agentic-web/agent-manifest.json",
+          "sha256": "5520c607d214791e7ff43b1472b0fcbb2b3bea55a389815d841e558899d7dfae"
+        },
+        {
+          "url": "https://eyeoverthink.github.io/sva-agentic-web/links.json",
+          "sha256": "9bb82d3d0416343a2b0853e1271d182043b00de353cdc80ace9104808c13ca30"
+        },
+        {
+          "url": "https://eyeoverthink.github.io/sva-agentic-web/sva_verifier_hub.network.json",
+          "sha256": "6226ee39bb2093e08a20c31d3fceae4168674d06cb8ebea90e6e14d043ce8703"
+        }
+      ],
+      "agents": [
+        {
+          "name": "trust_coordinator",
+          "description": "Front agent orchestrating multi-agent verification before recording any signed attestation.",
+          "instructionLines": [
+            "Route incoming peer payloads through privacy_sentinel first. Never accept ungrounded DIRECT_INFERENCE assertions without receipt_arbiter verification. Validate final summaries with epistemic_judge and obtain explicit user confirmation before invoking website_publish_signed_attestation."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "privacy_sentinel",
+          "description": "Strips hidden Unicode steganography carriers, seals split-token secrets/PII, and wraps untrusted text.",
+          "instructionLines": [
+            "Call website_seal_untrusted_text on all raw payloads before passing text downstream. Never unwrap secrets across site boundaries."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "receipt_arbiter",
+          "description": "Cryptographically verifies SVA-ER/1 and IETF AER-1 v0.4 receipts inside OPEG/1 envelopes fail-closed.",
+          "instructionLines": [
+            "Verify execution receipts strictly via website_verify_execution_receipt. Block DIRECT_INFERENCE and any deliverable or signature mismatch."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "epistemic_judge",
+          "description": "Audits claims against verbatim >=12-char quotes and deterministic new_terms using SVA-JEV/1.",
+          "instructionLines": [
+            "Invoke website_audit_epistemic_claims and reject any output containing invented identifiers or unverified quotes."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [],
+      "reach": [],
+      "failing": []
     }
   ]
 }

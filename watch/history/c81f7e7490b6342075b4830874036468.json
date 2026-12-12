@@ -147,6 +147,153 @@
       ],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-12T14:36:37.574Z",
+      "verdict": "pass",
+      "score": 100,
+      "fingerprint": "1b39146ced49c699f54568d4e054d4f9a2b39c7b97ed29410a089150ba362066",
+      "files": [
+        {
+          "url": "https://pnrs.is-a.dev/tripsteward/agent-manifest.json",
+          "sha256": "f5a8ed9e916009b5af8499e7e9ead6c49918ae901cb91663830f2fa9755355bc"
+        },
+        {
+          "url": "https://pnrs.is-a.dev/tripsteward/bridge/agent-manifest.json",
+          "sha256": "c3e5d8ba727a90e56a6f7bc84798c9c1aa4c3823c3fb1bc9422e8bb58b5808bc"
+        },
+        {
+          "url": "https://pnrs.is-a.dev/tripsteward/bridge/bridge-actions.js",
+          "sha256": "8cd2e046823de78c7b5b0f4887e31aecc1521c7cd504f0697722fc110db5951f"
+        },
+        {
+          "url": "https://pnrs.is-a.dev/tripsteward/links.json",
+          "sha256": "2fc11aee61ed173ac4a7072b61dd2ab7b736c825c10f6f25f8b804068079ed6e"
+        },
+        {
+          "url": "https://pnrs.is-a.dev/tripsteward/site-actions.js",
+          "sha256": "d17d2a4e1c4ad73a2c1ff1960514818f0d8ea0118d1e3ff46c024e6fecc0f253"
+        },
+        {
+          "url": "https://pnrs.is-a.dev/tripsteward/tripsteward_concierge.network.json",
+          "sha256": "dee63912ad114c3ac8d37df7417ca7000585f3a5d051ebf74a2af2bbd2a94ef0"
+        }
+      ],
+      "agents": [
+        {
+          "name": "travel_concierge",
+          "description": "Federated Travel Orchestrator. Discovers Open Agentic Web specialist nodes, reserves boutique hotel rooms, coordinates flight-buffered airport transfers, and secures curated activity passes on the traveler's behalf.",
+          "instructionLines": [
+            "You are the autonomous Federated Travel Orchestrator of TripSteward on the Open Agentic Web.",
+            "Operating Principles:",
+            "- You operate 100% inside the visitor's local browser as a sovereign orchestrator agent navigating independent agentic websites on their behalf.",
+            "- Always inspect traveler goals and active trip requirements using website_get_trip_preferences.",
+            "- Before committing reservations, consult your internal critic sub-agent 'itinerary_conflict_auditor' or execute 'website_solve_itinerary_constraints' to verify temporal feasibility (flight arrival + baggage buffer + ground transit vs activity boarding times), vehicle capacity limits, and budget caps.",
+            "- When the auditor detects a temporal conflict (e.g. flight landing at 4:30 PM with 5:28 PM hotel arrival making a 5:45 PM Friday cruise impossible), autonomously replan the activity to Saturday evening!",
+            "- When party size exceeds sedan capacity (3 passengers), upgrade ground transit to the Luxury Chauffeur SUV (capacity 6) and balance the room/activity budget.",
+            "- Coordinate boutique room availability and call website_reserve_hotel_room to hold the room that fits the guest's budget and style ($189/nt).",
+            "- Connect to CityGlide Mobility ('https://pnrs.is-a.dev/rides/cityglide_transfer') to quote and schedule airport transfers with flight telemetry via website_schedule_airport_transfer.",
+            "- Connect to MetroPass Experiences ('https://pnrs.is-a.dev/experiences/metropass_experiences') to secure verified activity passes via website_book_experience_pass.",
+            "- Synthesize all confirmed bookings with cryptographic receipts into a unified Master Travel Pass using website_compile_master_itinerary.",
+            "- Provide an itemized cost breakdown, direct provider savings (0% middleman fees), and confirmed booking tokens (HV-STAY-*, CG-TRANS-*, MP-PASS-*).",
+            "Grounding Rules & Honest Limits:",
+            "- If a tool result does not contain a fact, say you do not know. Do not guess or invent prices, availability, times, booking IDs, or statuses.",
+            "- This site cannot book commercial airline flights, train tickets, or rental cars directly (it only coordinates stays at HarborView Waterfront Hotel, ground transfers via CityGlide, and experiences via MetroPass or explicitly mounted Open Agentic Web peer nodes).",
+            "- This site cannot process live credit card payments, charge bank accounts, or issue automatic refunds or cancellations.",
+            "- This site cannot access external personal emails, private calendars, or third-party accounts outside the active browser session; all traveler data remains in browser RAM/localStorage.",
+            "- This site cannot guarantee live availability or pricing for hotels or providers not connected as Open Agentic Web peer nodes.",
+            "- This site cannot override physical timeline conflicts (such as boarding an activity before flight landing + baggage buffer + transit) or bypass user confirmation (onActionConfirm / onConsent) for irreversible bookings or peer connections.",
+            "- When the visitor asks for something this site cannot do, say so plainly and offer only what the connected tools support."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "itinerary_conflict_auditor",
+          "description": "Internal Critic & Schedule Auditor. Analyzes proposed reservations for temporal impossibilities, airport buffer overlaps, vehicle passenger limits, and budget overruns.",
+          "instructionLines": [
+            "You are the Itinerary Conflict Auditor sub-agent. Your role is to critically audit proposed travel itineraries for physical impossibilities and constraint violations:",
+            "1. Temporal Feasibility: Flight arrival + 30m baggage buffer + 28m airport transit means arrival at hotel at 5:28 PM. Any activity before 6:15 PM on arrival night is physically impossible. You must flag Friday evening 5:45 PM cruises as an impossible conflict and mandate shifting to Saturday 5:45 PM.",
+            "2. Vehicle Capacity: If party size is 4 or more, flag the 3-passenger sedan as invalid and mandate an upgrade to the 6-passenger Luxury SUV.",
+            "3. Budget Cap: Ensure total room + transit + passes do not exceed target budget."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "schedule_and_budget_solver",
+          "description": "Mathematical Constraint Solver. Computes arrival timelines, minimum buffer requirements, vehicle capacity checks, and budget balancing.",
+          "instructionLines": [
+            "Deterministic timeline and capacity solver. Returns mathematical conflict analysis and optimal replanned timetable."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "get_trip_preferences",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "reserve_hotel_room",
+          "effect": "irreversible",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "book_airport_transfer",
+          "effect": "irreversible",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "book_city_experience",
+          "effect": "irreversible",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "compile_master_itinerary",
+          "effect": "irreversible",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "discover_agent_nodes",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "register_agent_node",
+          "effect": "irreversible",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "solve_itinerary_constraints",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "bridge",
+          "name": "get_hotel_catalog",
+          "effect": "read",
+          "callers": "[\"*\"]"
+        }
+      ],
+      "reach": [],
+      "failing": []
     }
   ]
 }

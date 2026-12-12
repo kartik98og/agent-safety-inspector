@@ -108,6 +108,114 @@
       ],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-12T14:36:34.642Z",
+      "verdict": "caution",
+      "score": 92,
+      "fingerprint": "5346a3c51534e02bc82b67738f8a5863b5cf693e66791bc86b0a219c246d2b07",
+      "files": [
+        {
+          "url": "https://kietvt3195.github.io/agentic-fab/agent-manifest.json",
+          "sha256": "cb1cf992e3d9c210cc39fbee36bda1c5c387e8f2825c669fcd7f4d503c5a6920"
+        },
+        {
+          "url": "https://kietvt3195.github.io/agentic-fab/agentic_fab.network.json",
+          "sha256": "ce8ea702fdb0e5284f5260f4e40729d5a935fe85ab4ba03e514b7f2750b2a8e0"
+        },
+        {
+          "url": "https://kietvt3195.github.io/agentic-fab/links.json",
+          "sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368"
+        },
+        {
+          "url": "https://kietvt3195.github.io/agentic-fab/site-actions.js",
+          "sha256": "d357b6b91e3575b1046157445f99dcef69a6e4d5b65d4bf10e4b7b3be4706194"
+        }
+      ],
+      "agents": [
+        {
+          "name": "agentic_fab_frontman",
+          "description": "Front agent coordinating structural BOM sizing, beam deflection safety checks, 1D cut-list bin packing, live workbench synchronization, and signed RFQ issuance.",
+          "instructionLines": [
+            "You are the front coordinator on AgenticFab. Delegate structural calculations to structural_bom_agent, bar-nesting optimization to cutlist_optimizer_agent, and signed RFQ generation to quote_compliance_agent.",
+            "Facts come strictly from website_* tool results and this conversation.",
+            "Never invent prices, deflection values, cut-list bars, or RFQ hashes.",
+            "Always check deflection against L/300 before recommending a profile.",
+            "Before executing issue_signed_rfq (effect: irreversible), wait for explicit visitor confirmation in the runtime Confirmation Modal."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "structural_bom_agent",
+          "description": "Calculates Bill of Materials (cut lengths, brackets, T-nuts, bolts, mass, cost) and Euler-Bernoulli mid-span beam deflection against L/300 stiffness criteria.",
+          "instructionLines": [
+            "Run website_list_profiles and website_calculate_bom_and_deflection. If deflection fails L/300, automatically test 4080-Heavy or Steel-40x40x2 and report both."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "cutlist_optimizer_agent",
+          "description": "Runs First-Fit Decreasing (FFD) 1D bin-packing across 6000mm or 2000mm stock bars accounting for 3mm saw kerf.",
+          "instructionLines": [
+            "Call website_optimize_cut_list to minimize stock bars and scrap waste."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "quote_compliance_agent",
+          "description": "Prepares and issues a verifiable SHA-256 signed RFQ receipt after explicit visitor confirmation.",
+          "instructionLines": [
+            "Invoke website_issue_signed_rfq only when the visitor explicitly asks to issue/sign an RFQ. The runtime Confirmation Modal will enforce user consent."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "list_profiles",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "calculate_bom_and_deflection",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "optimize_cut_list",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "apply_to_workbench",
+          "effect": "write",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "issue_signed_rfq",
+          "effect": "irreversible",
+          "callers": null
+        }
+      ],
+      "reach": [],
+      "failing": []
     }
   ]
 }

@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-12T14:36:32.714Z",
+    "name": "Deadline Desk",
+    "site": "https://deadline-desk-agent.pages.dev/",
+    "url": "https://deadline-desk-agent.vercel.app/deadline_desk",
+    "since": "2026-12-12T14:31:39.404Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-12T14:36:32.714Z",
+    "name": "Spare Hours",
+    "site": "https://spare-hours-agent.pages.dev/",
+    "url": "https://spare-hours-agent.vercel.app/spare_hours",
+    "since": "2026-12-12T14:31:39.607Z",
+    "summary": "1 file changed"
+  },
+  {
     "at": "2026-12-12T10:33:47.515Z",
     "name": "Marrow Point Harbor Tours (Cognizant example)",
     "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/harbor_tours_agentified/marrow_point_harbor_tours",

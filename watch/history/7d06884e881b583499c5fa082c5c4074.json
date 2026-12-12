@@ -16,6 +16,22 @@
       "actions": [],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-12T14:36:33.184Z",
+      "verdict": "caution",
+      "score": 94,
+      "fingerprint": "79aefd85db1884fcb3dc4523ac8241ece5cae4d244cefea234f810181eed2435",
+      "files": [
+        {
+          "url": "https://deadline-desk-agent.vercel.app/agent-manifest.json",
+          "sha256": "a22373cccec00a59e329449cbe21c39505db94b4dc17df11d31fbd1c2a10ce60"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
     }
   ]
 }
