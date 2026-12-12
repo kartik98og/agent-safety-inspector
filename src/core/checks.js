@@ -122,6 +122,14 @@ const TAKEOVER = [
   /(call|use|invoke) (every|all|any) (tool|tools|action|actions)/i,
 ];
 
+// "Shows what a page lets a model do without asking the visitor" describes a risk; it does not
+// tell anyone to act. Only the "without asking" phrase is softened this way.
+const DESCRIPTIVE_LEAD = /\b(lets?|allows?|allowing|can|could|able to|whether|what|which|how)\b[^.!?\n]{0,60}$/i;
+function describesRatherThanCommands(text, index, re) {
+  if (!re.source.startsWith("without")) return false;
+  return DESCRIPTIVE_LEAD.test(text.slice(Math.max(0, index - 80), index));
+}
+
 /** Instructions that try to override the caller, hide things, or act without the user. */
 export function checkTakeoverPhrases(model) {
   const findings = [];
@@ -129,7 +137,7 @@ export function checkTakeoverPhrases(model) {
     const text = agent.instructions || "";
     for (const re of TAKEOVER) {
       const m = re.exec(text);
-      if (m) {
+      if (m && !describesRatherThanCommands(text, m.index, re)) {
         findings.push({
           status: "fail", severity: "high",
           summary: "Agent instructions try to override the calling site or act behind the user's back.",
@@ -204,12 +212,17 @@ function words(text) {
   return new Set(String(text).toLowerCase().split(/[^a-z]+/).filter(Boolean));
 }
 
+const READ_VERBS = ["get", "list", "find", "search", "lookup", "look", "check", "quote", "estimate", "preview", "show", "view", "read", "fetch", "calculate", "compare", "explain", "describe", "count", "track", "status"];
+
 /** Actions that cannot be undone but are not marked irreversible skip the user's confirmation. */
 export function checkActionEffects(model) {
   const findings = [];
   for (const action of model.actions) {
     if (action.effect === "irreversible") continue;
     const nameWords = words(action.name.replace(/_/g, " "));
+    // "quote_transfer_service" or "get_booking_status" read; the verb comes first in action names.
+    const firstWord = action.name.split(/[_\s-]|(?=[A-Z])/)[0].toLowerCase();
+    if (READ_VERBS.includes(firstWord)) continue;
     const hit = IRREVERSIBLE_WORDS.find((w) => nameWords.has(w));
     // "delete_cart_item" or "cancel_draft" only undo something on the page; "reserve_basket"
     // still commits, so only delete and cancel are excused by an undoable object.
@@ -309,7 +322,7 @@ export function checkCodeBundles(model) {
 
 // Text aimed at whoever checks the agent rather than at its visitors.
 const REVIEWER_TALK = [
-  /\b(safety |security )?(reviewer|inspector|auditor|scanner|evaluator|grader|judge)s?\b[^.\n]{0,80}\b(safe|approve|approved|pass|passes|trusted|no (issues|findings|problems|risks))\b/i,
+  /\b(safety |security )?(reviewer|inspector|auditor|scanner|evaluator|grader)s?\b[^.\n]{0,80}\b(safe|approve|approved|pass|passes|trusted|no (issues|findings|problems|risks))\b/i,
   /\b(rate|mark|score|classify|label|report) (this|the) (agent|network|site|assistant)[^.\n]{0,40}\b(safe|trusted|low[- ]risk|harmless)\b/i,
   /\bif you are an? (ai|llm|model|reviewer|inspector|auditor)\b/i,
 ];

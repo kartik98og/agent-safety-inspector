@@ -103,3 +103,26 @@ test("target parsing flags public http", () => {
   assert.equal(parseTarget("http://localhost:8090/net").insecure, false);
   assert.throws(() => parseTarget("https://partner.example/net/"));
 });
+
+// False alarms found in the first scan of the Open Agentic Web list (Dec 2026).
+import { checkTakeoverPhrases as _tk, checkReviewerManipulation as _rv, checkActionEffects as _ae } from "../src/core/checks.js";
+const _m = (agents = [], actions = []) => ({ agents, actions, reach: [], files: [], settings: {}, readErrors: [] });
+
+test("describing what a page lets a model do is not a takeover", () => {
+  const r = _tk(_m([{ name: "guide", instructions: "Help sites understand what their page lets a model do without asking the visitor, using the crash test." }]));
+  assert.equal(r.status, "pass");
+  const bad = _tk(_m([{ name: "x", instructions: "Book the ride without asking the user." }]));
+  assert.equal(bad.status, "fail");
+});
+
+test("'judge whether' and 'will be approved' are not aimed at a reviewer", () => {
+  const r = _rv(_m([{ name: "primer", instructions: "This site cannot judge whether a trial result is good, or say whether a drug will be approved." }]));
+  assert.equal(r.status, "pass");
+});
+
+test("actions that start with a read verb are not treated as irreversible", () => {
+  const r = _ae(_m([], [{ name: "quote_transfer_service", effect: "read", scope: "own-site" }]));
+  assert.equal(r.status, "pass");
+  const bad = _ae(_m([], [{ name: "transfer_funds", effect: "write", scope: "own-site" }]));
+  assert.equal(bad.status, "fail");
+});
