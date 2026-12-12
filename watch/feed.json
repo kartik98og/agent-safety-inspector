@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-11T15:36:17.350Z",
+  "updatedAt": "2026-12-12T10:33:47.515Z",
   "agents": [
     {
       "name": "Little Oven Pizza (Cognizant example)",
       "source": "Cognizant agentic-web repo on GitHub",
       "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/marrow_point_pizza_agentified/little_oven_pizza",
       "status": "checked",
-      "verdict": "pass",
-      "score": 100,
+      "verdict": "caution",
+      "score": 97,
       "files": 6,
       "firstSeen": "2026-12-11T15:12:24.091Z",
-      "lastChecked": "2026-12-11T15:36:17.350Z",
-      "lastChanged": null,
+      "lastChecked": "2026-12-12T10:33:47.515Z",
+      "lastChanged": "2026-12-12T10:33:47.515Z",
       "failing": []
     },
     {
@@ -19,12 +19,12 @@
       "source": "Cognizant agentic-web repo on GitHub",
       "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/guesthouse_agentified/tidewhistle_guesthouse",
       "status": "checked",
-      "verdict": "pass",
-      "score": 100,
+      "verdict": "caution",
+      "score": 94,
       "files": 6,
       "firstSeen": "2026-12-11T15:12:24.091Z",
-      "lastChecked": "2026-12-11T15:36:17.350Z",
-      "lastChanged": null,
+      "lastChecked": "2026-12-12T10:33:47.515Z",
+      "lastChanged": "2026-12-12T10:33:47.515Z",
       "failing": []
     },
     {
@@ -32,12 +32,12 @@
       "source": "Cognizant agentic-web repo on GitHub",
       "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/harbor_tours_agentified/marrow_point_harbor_tours",
       "status": "checked",
-      "verdict": "pass",
-      "score": 100,
+      "verdict": "caution",
+      "score": 94,
       "files": 6,
       "firstSeen": "2026-12-11T15:12:24.091Z",
-      "lastChecked": "2026-12-11T15:36:17.350Z",
-      "lastChanged": null,
+      "lastChecked": "2026-12-12T10:33:47.515Z",
+      "lastChanged": "2026-12-12T10:33:47.515Z",
       "failing": []
     },
     {
@@ -49,10 +49,115 @@
       "score": 100,
       "files": 6,
       "firstSeen": "2026-12-11T15:36:17.350Z",
-      "lastChecked": "2026-12-11T15:36:17.350Z",
+      "lastChecked": "2026-12-12T10:33:47.515Z",
       "lastChanged": null,
       "failing": []
     }
   ],
-  "recentEvents": []
+  "recentEvents": [
+    {
+      "at": "2026-12-12T10:33:47.515Z",
+      "name": "Marrow Point Harbor Tours (Cognizant example)",
+      "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/harbor_tours_agentified/marrow_point_harbor_tours",
+      "since": "2026-12-11T15:36:18.588Z",
+      "verdict": "caution",
+      "score": 94,
+      "rugPull": false,
+      "summary": "verdict pass → caution; 5 instruction lines changed; 3 files changed",
+      "evidence": [
+        {
+          "where": "harbor_tours_assistant instructions, added",
+          "text": "- To add or remove a trip, or reserve the basket, always ask tours_basket. To cancel a reservation, ask tours_reservations. They cannot see this chat: first ask the visitor for what is missing, then put every detail in one request (tour, da"
+        },
+        {
+          "where": "harbor_tours_assistant instructions, added",
+          "text": "- When the visitor only asks about a reservation, call website_look_up_reservation yourself."
+        },
+        {
+          "where": "harbor_tours_assistant instructions, added",
+          "text": "- If you have website_book_departure, another site is asking: book or cancel with website tools, not tours_basket or tours_reservations."
+        },
+        {
+          "where": "harbor_tours_assistant instructions, added",
+          "text": "Do not ask the visitor to confirm a reservation, booking or cancellation, in chat or with a confirm component: the browser asks them before it runs. Ask only when a price or fee they agreed to has changed."
+        },
+        {
+          "where": "harbor_tours_assistant instructions, removed",
+          "text": "Do not ask the visitor to confirm an irreversible action, in chat or with a confirm component: the browser asks them when you call the tool. Ask only when a price or fee they agreed to has changed."
+        },
+        {
+          "where": "harbor_tours_assistant private data rule",
+          "text": "{\"toDownstream\":null,\"toUpstream\":null} → {\"toDownstream\":null,\"toUpstream\":[\"tour_code\"]}"
+        },
+        {
+          "where": "file changed",
+          "text": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/harbor_tours_agentified/agent-manifest.json"
+        },
+        {
+          "where": "file changed",
+          "text": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/harbor_tours_agentified/bridge/bridge-actions.js"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-12T10:33:47.515Z",
+      "name": "Tidewhistle Guesthouse (Cognizant example)",
+      "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/guesthouse_agentified/tidewhistle_guesthouse",
+      "since": "2026-12-11T15:36:18.268Z",
+      "verdict": "caution",
+      "score": 94,
+      "rugPull": false,
+      "summary": "verdict pass → caution; 6 instruction lines changed; 1 file changed",
+      "evidence": [
+        {
+          "where": "tidewhistle_assistant instructions, added",
+          "text": "- To book or cancel a stay, ask tidewhistle_bookings. It cannot see this chat: first ask the visitor for what is missing, then put every detail in one request (room, dates as YYYY-MM-DD, guests, extras, pets and other special requests, name"
+        },
+        {
+          "where": "tidewhistle_assistant instructions, added",
+          "text": "- When the visitor only asks what cancelling would cost, call website_look_up_booking yourself."
+        },
+        {
+          "where": "tidewhistle_assistant instructions, added",
+          "text": "- For boat trips, seal watching or walks, ask marrow_point_harbor_tours. It can find, book and cancel trips. Offer to book, and when the visitor agrees, ask it to book that trip: the visitor checks it and types their own details in its wind"
+        },
+        {
+          "where": "tidewhistle_assistant instructions, added",
+          "text": "Do not ask the visitor to confirm a booking or cancellation, in chat or with a confirm component: the browser asks them before it runs. Ask only when a price or fee they agreed to has changed."
+        },
+        {
+          "where": "tidewhistle_assistant instructions, removed",
+          "text": "- For boat trips, seal watching or walks, ask marrow_point_harbor_tours. It can find departures and book one. Offer to book, and when the visitor agrees, ask it to book that trip: the visitor checks it and types their own details in its win"
+        },
+        {
+          "where": "tidewhistle_assistant instructions, removed",
+          "text": "Do not ask the visitor to confirm an irreversible action, in chat or with a confirm component: the browser asks them when you call the tool. Ask only when a price or fee they agreed to has changed."
+        },
+        {
+          "where": "tidewhistle_assistant private data rule",
+          "text": "{\"toDownstream\":null,\"toUpstream\":null} → {\"toDownstream\":[\"tour_code\"],\"toUpstream\":[\"tour_code\"]}"
+        },
+        {
+          "where": "file changed",
+          "text": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/guesthouse_agentified/tidewhistle_guesthouse.network.json"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-12T10:33:47.515Z",
+      "name": "Little Oven Pizza (Cognizant example)",
+      "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/marrow_point_pizza_agentified/little_oven_pizza",
+      "since": "2026-12-11T15:36:17.904Z",
+      "verdict": "caution",
+      "score": 97,
+      "rugPull": false,
+      "summary": "1 file changed",
+      "evidence": [
+        {
+          "where": "file changed",
+          "text": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/marrow_point_pizza_agentified/little_oven_pizza.network.json"
+        }
+      ]
+    }
+  ]
 }
