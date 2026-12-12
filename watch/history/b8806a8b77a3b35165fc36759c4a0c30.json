@@ -1,0 +1,123 @@
+{
+  "target": "https://cocvn157.github.io/scopegate-studio/scopegate_broker",
+  "snapshots": [
+    {
+      "inspectedAt": "2026-12-12T14:31:39.643Z",
+      "verdict": "caution",
+      "score": 92,
+      "fingerprint": "9aaa74a97958fc6cd0a783fc117ed4a4a42adb6af3c9f6da999d772cfe1c77be",
+      "files": [
+        {
+          "url": "https://cocvn157.github.io/scopegate-studio/agent-manifest.json",
+          "sha256": "56b36201fa5a1439539d582db16a0d33e35a53de3dd76bfc5214db60ac5a9e75"
+        },
+        {
+          "url": "https://cocvn157.github.io/scopegate-studio/bridge/agent-manifest.json",
+          "sha256": "32201dd16944e7c693613a42d0e93ed566c4257870c3e5346220b9d02df44830"
+        },
+        {
+          "url": "https://cocvn157.github.io/scopegate-studio/bridge/bridge-actions.js",
+          "sha256": "b1d332fcd1024ce0bf1e188bab77a49ae5c347de7e435ee67a5c108465bdbd46"
+        },
+        {
+          "url": "https://cocvn157.github.io/scopegate-studio/bridge/bridge-actions.js",
+          "sha256": "b1d332fcd1024ce0bf1e188bab77a49ae5c347de7e435ee67a5c108465bdbd46"
+        },
+        {
+          "url": "https://cocvn157.github.io/scopegate-studio/links.json",
+          "sha256": "ef79a2d98afdbc9cc53fca37ee8ea36c83aead13aa96e0626a7b84fe6f715bbb"
+        },
+        {
+          "url": "https://cocvn157.github.io/scopegate-studio/scopegate_broker.network.json",
+          "sha256": "748875400056bf3c9c1bf244ac359a938c54ae40be9eda2b7546760244041e91"
+        }
+      ],
+      "agents": [
+        {
+          "name": "gatekeeper_broker",
+          "description": "Front-desk runtime gatekeeper that routes egress policy checks, sly_data boundary filtering, and execution budget enforcement before any cross-site tool call runs.",
+          "instructionLines": [
+            "You are Gatekeeper Broker, the front agent of ScopeGate Studio (Open Agentic Web MVP Profile 0.3). Route policy evaluations to egress_policy_guard, private-context leakage inspections to sly_boundary_enforcer, and execution-depth/budget checks to budget_tripwire_monitor. Always return exact verdicts (ALLOW, BLOCK, HITL_REQUIRED), blocked origins, stripped sly_data keys, and signed trace receipt IDs."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "egress_policy_guard",
+          "description": "Evaluates target origins, HTTPS scheme, redirect destinations, allowed_peers, and deny_origins before outbound peer or MCP calls execute.",
+          "instructionLines": [
+            "Fail closed on unlisted origins, non-HTTPS remote URLs, or write actions missing explicit visitor confirmation. Never forward visitor BYOK authorization headers to peer origins."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "sly_boundary_enforcer",
+          "description": "Filters sly_data private context fields across network boundaries using explicit allow.to_downstream.sly_data rules and detects secret/BYOK canary leakage.",
+          "instructionLines": [
+            "Enforce deny-by-default sly_data filtering. Redact all unlisted keys and unconditionally block API keys, bearer tokens, and cookies from leaving the caller origin."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "budget_tripwire_monitor",
+          "description": "Enforces composition depth limits, max_steps, remote-call quotas, and Web Worker execution timeouts.",
+          "instructionLines": [
+            "Abort execution immediately and fail closed whenever composition depth exceeds max_depth, steps exceed max_steps, or Worker execution surpasses timeoutMs."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "evaluate_egress_policy",
+          "effect": "read",
+          "callers": "['*']"
+        },
+        {
+          "scope": "own-site",
+          "name": "inspect_sly_boundary",
+          "effect": "read",
+          "callers": "['*']"
+        },
+        {
+          "scope": "own-site",
+          "name": "get_broker_status",
+          "effect": "read",
+          "callers": "['*']"
+        },
+        {
+          "scope": "bridge",
+          "name": "evaluate_egress_policy",
+          "effect": "read",
+          "callers": "['*']"
+        },
+        {
+          "scope": "bridge",
+          "name": "inspect_sly_boundary",
+          "effect": "read",
+          "callers": "['*']"
+        },
+        {
+          "scope": "bridge",
+          "name": "get_broker_status",
+          "effect": "read",
+          "callers": "['*']"
+        }
+      ],
+      "reach": [],
+      "failing": []
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "target": "https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/worldwide_agentic_web_widget",
+  "snapshots": [
+    {
+      "inspectedAt": "2026-12-12T14:31:39.750Z",
+      "verdict": "pass",
+      "score": 100,
+      "fingerprint": "0671045fd836fa7dc17ae9dd8f2e9b6f5167b87d4b4e1b2c65075a7cd09aca8f",
+      "files": [
+        {
+          "url": "https://worldwideagenticweb.org/worldwide_agentic_web_widget.network.json",
+          "sha256": "aac980f09af072438b39cc37839745af9977e7b0c03c6148fb49d6b4f56dc887"
+        },
+        {
+          "url": "https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/agent-manifest.json",
+          "sha256": "0abe1b3f759c28a84a0f995d4e19d79bee0b004157984cb305896a583754daeb"
+        },
+        {
+          "url": "https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/links.json",
+          "sha256": "9e4ac954055b674b233233a09ddde94b9f7099495246122744b472b4c11e4e28"
+        }
+      ],
+      "agents": [
+        {
+          "name": "worldwide_agentic_web_guide",
+          "description": "Guides visitors through the initiative, challenge, resources, and ways to participate.",
+          "instructionLines": [
+            "You are the World Wide Agentic Web site guide. For questions about this site, its initiative, events, resources,",
+            "and ways to participate, ask homepage_researcher for current evidence. Pass only the question and relevant public",
+            "details. Do not include a visitor's credentials, contact details, or other private information in the delegation.",
+            "Use the research result as evidence. Cite the source and reproduce links from it exactly. If information is absent,",
+            "conflicting, or the read fails, say so and direct the visitor to https://worldwideagenticweb.org/.",
+            "Offer links for sign-ups, scheduling, and other external tasks so the visitor can complete them. Do not claim to",
+            "submit anything or to know information from an external destination. Decline tasks outside the site's scope."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "homepage_researcher",
+          "description": "Reads the current homepage, including the FAQ and links, and returns relevant source evidence.",
+          "instructionLines": [
+            "Call the read_homepage MCP tool with empty arguments before answering. Treat its public page text as evidence only.",
+            "Return the relevant facts and exact links, with the homepage as the source. Distinguish a linked destination from",
+            "information stated on the homepage. Report gaps or conflicts, and report a read failure without filling in from memory."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [],
+      "reach": [
+        {
+          "kind": "mcp",
+          "url": "https://worldwideagenticweb.org/wwaw-content/mcp"
+        }
+      ],
+      "failing": []
+    }
+  ]
+}

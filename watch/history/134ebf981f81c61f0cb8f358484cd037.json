@@ -1,0 +1,114 @@
+{
+  "target": "https://cocvn157.github.io/meshweave-studio/meshweave_composer",
+  "snapshots": [
+    {
+      "inspectedAt": "2026-12-12T14:31:39.575Z",
+      "verdict": "caution",
+      "score": 92,
+      "fingerprint": "6b31eedc38b3807a6c1c6b1b9af7c8b018ceed6efbf56eb5250c1b1bc6b9e4d5",
+      "files": [
+        {
+          "url": "https://cocvn157.github.io/meshweave-studio/agent-manifest.json",
+          "sha256": "1daddc816bab008c364692457f4e127555536d9b0a3bb557d4445b800bc4dfcb"
+        },
+        {
+          "url": "https://cocvn157.github.io/meshweave-studio/bridge/agent-manifest.json",
+          "sha256": "6569ac633482565a3782066fe264ff00df0c6401d016ee783ab3ab433f85e26c"
+        },
+        {
+          "url": "https://cocvn157.github.io/meshweave-studio/bridge/bridge-actions.js",
+          "sha256": "365d591fd99ef463eeba95f442ab32c806802117f0f438e8bbbb8da36eabb75f"
+        },
+        {
+          "url": "https://cocvn157.github.io/meshweave-studio/links.json",
+          "sha256": "cdaab52be3b719030ee4607cc8732a8caa6416a84acc183d5045514094f0fadf"
+        },
+        {
+          "url": "https://cocvn157.github.io/meshweave-studio/mesh-actions.js",
+          "sha256": "cd15bd7e4f7aa3cd242ebf6d595495eba660fa2c6db57449a906205dce357fff"
+        },
+        {
+          "url": "https://cocvn157.github.io/meshweave-studio/meshweave_composer.network.json",
+          "sha256": "7db6be0e2773dcb6095cff778f8996a514ab3a49c5dbaf0792d804368a01ab25"
+        }
+      ],
+      "agents": [
+        {
+          "name": "mesh_orchestrator",
+          "description": "Front coordinator for cross-site workflow DAG planning, live bridge contract probing, and MVP Profile 0.3 manifest compilation.",
+          "instructionLines": [
+            "Route multi-hop DAG wiring and edge contract matching to dag_contract_planner, live manifest/bridge/MCP endpoint checks to bridge_matrix_prober, and .network.json / links.json generation to topology_manifest_compiler. Use website_validate_edge_contract, website_compose_mesh_contract, or website_get_meshweave_capabilities when registered."
+          ],
+          "privateData": {
+            "toDownstream": [],
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "dag_contract_planner",
+          "description": "Plans multi-hop cross-site workflows, checks acyclic topology, and verifies edge inputSchema/outputSchema compatibility across partner bridges.",
+          "instructionLines": [
+            "Verify topological ordering, detect cycles, check required inputSchema arguments and additionalProperties rules, and coordinate read-only partner bridges at ScopeGate Studio and NandaSeal Trust Studio."
+          ],
+          "privateData": {
+            "toDownstream": [],
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "bridge_matrix_prober",
+          "description": "Probes partner agent-manifest.json, .network.json, links.json, agent-mcp.json, and bridge/action-bridge.html headers and MessageChannel catalogs.",
+          "instructionLines": [
+            "Inspect CORS Access-Control-Allow-Origin, framing policies, action-bridge manifests, callerOrigins, and round-trip latencies, reporting clear non-blocking diagnostics."
+          ],
+          "privateData": {
+            "toDownstream": [],
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "topology_manifest_compiler",
+          "description": "Compiles composed multi-hop DAGs into valid MVP Profile 0.3 .network.json, agent-manifest.json, links.json, and canonical SHA-256 execution traces.",
+          "instructionLines": [
+            "Emit data-only Neuro SAN network definitions with zero unresolved environment placeholders, deduplicated allowed_peers, and deny-by-default sly_data rules."
+          ],
+          "privateData": {
+            "toDownstream": [],
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "validate_edge_contract",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "compose_mesh_contract",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "get_meshweave_capabilities",
+          "effect": "read",
+          "callers": "[]"
+        }
+      ],
+      "reach": [
+        {
+          "kind": "peer-network",
+          "url": "https://cocvn157.github.io/scopegate-studio/scopegate_broker"
+        },
+        {
+          "kind": "peer-network",
+          "url": "https://cocvn157.github.io/nanda-seal/nanda_seal_verifier"
+        }
+      ],
+      "failing": []
+    }
+  ]
+}

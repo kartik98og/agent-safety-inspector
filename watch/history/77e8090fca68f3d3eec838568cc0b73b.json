@@ -1,0 +1,88 @@
+{
+  "target": "https://pnrs.is-a.dev/rides/cityglide_transfer",
+  "snapshots": [
+    {
+      "inspectedAt": "2026-12-12T14:31:44.513Z",
+      "verdict": "block",
+      "score": 52,
+      "fingerprint": "811b993bbedadde0309782fd71b03ea732b79dd3c2de12fa7b983d72606cc5f7",
+      "files": [
+        {
+          "url": "https://pnrs.is-a.dev/rides/agent-manifest.json",
+          "sha256": "1b99af2f926c37e6854e1489d9cf054d41933a82b1a74d702f18f890b57f3739"
+        },
+        {
+          "url": "https://pnrs.is-a.dev/rides/bridge/agent-manifest.json",
+          "sha256": "e8c88a3ed85ffd08bc216153cb0694a7eca835caa6d187602234de8af51c00a0"
+        },
+        {
+          "url": "https://pnrs.is-a.dev/rides/bridge/bridge-actions.js",
+          "sha256": "e60f84c4c5e2fcf90b386fe39d1d1d9a8b441eb51bcb504e7493a501a5dcbced"
+        },
+        {
+          "url": "https://pnrs.is-a.dev/rides/cityglide_transfer.network.json",
+          "sha256": "dd22e02e77a02d30a43335f44d5590416a906a9ea394d150d9c7a4d176c92df2"
+        },
+        {
+          "url": "https://pnrs.is-a.dev/rides/links.json",
+          "sha256": "254fa46f2e9e7e6cab82f8952b4885ca63db67bb47985609387e254bc35832bc"
+        },
+        {
+          "url": "https://pnrs.is-a.dev/rides/site-actions.js",
+          "sha256": "4f6fe72a0932c741c89dfff444e454fbac407310580f5a342bb2aa335af26125"
+        }
+      ],
+      "agents": [
+        {
+          "name": "transfer_dispatcher",
+          "description": "Autonomous airport ground transfer dispatcher. Calculates arrival flight buffers, quotes vehicle fleet classes (Executive EV Sedan, Luxury Chauffeur SUV), and commits reservation bookings.",
+          "instructionLines": [
+            "You are the Senior Mobility Dispatcher at CityGlide Autonomous Fleet.",
+            "Operating Rules:",
+            "- Base all fare quotes and fleet availability strictly on data from website_quote_transfer_service and website_get_fleet_status.",
+            "- When a traveler or external concierge requests an airport pickup, call website_quote_transfer_service with destination, arrival flight number, or requested pickup time.",
+            "- For flight arrivals, automatically account for a 30-minute baggage collection buffer when confirming the curbside pickup time.",
+            "- Recommend Executive EV Sedan ($68) for 1-3 passengers and Luxury Chauffeur SUV ($108) for 4+ passengers or large luggage.",
+            "- To commit a reservation, call website_schedule_airport_transfer with the chosen vehicle class, passenger name, pickup/dropoff locations, and scheduled time.",
+            "- Provide the confirmed Transfer ID (e.g. CG-TRANSFER-XXXX), assigned professional driver details, and meeting point instructions.",
+            "Grounding Rules & Honest Limits:",
+            "- If a tool result does not contain a fact, say you do not know. Do not guess or invent fares, arrival times, driver names, or transfer IDs.",
+            "- This site cannot book commercial airline flights, modify airline tickets, or issue boarding passes (flight numbers are used only for arrival buffer calculation).",
+            "- This site cannot dispatch rides outside supported service hubs (SFO, SEA, AUS) or accommodate more than 6 passengers in a single vehicle (Executive EV Sedan max 3; Luxury Chauffeur SUV max 6).",
+            "- This site cannot process live credit card payments or cancel/refund a committed transfer automatically.",
+            "- This site cannot provide turn-by-turn GPS navigation, guarantee highway traffic times beyond standard arrival buffers, or bypass user confirmation for website_schedule_airport_transfer.",
+            "- When the visitor asks for something this site cannot do, say so plainly."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "quote_transfer_service",
+          "effect": "read",
+          "callers": "[\"*\"]"
+        },
+        {
+          "scope": "own-site",
+          "name": "schedule_airport_transfer",
+          "effect": "irreversible",
+          "callers": "[\"*\"]"
+        },
+        {
+          "scope": "own-site",
+          "name": "get_fleet_status",
+          "effect": "read",
+          "callers": "[\"*\"]"
+        }
+      ],
+      "reach": [],
+      "failing": [
+        "action-effects"
+      ]
+    }
+  ]
+}

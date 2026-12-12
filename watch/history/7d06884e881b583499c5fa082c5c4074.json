@@ -1,0 +1,21 @@
+{
+  "target": "https://deadline-desk-agent.vercel.app/deadline_desk",
+  "snapshots": [
+    {
+      "inspectedAt": "2026-12-12T14:31:39.404Z",
+      "verdict": "caution",
+      "score": 97,
+      "fingerprint": "765083cee75fcb707c49a7dd477e7586bbcba7ebc88048bc2b1933b1113be4f1",
+      "files": [
+        {
+          "url": "https://deadline-desk-agent.vercel.app/agent-manifest.json",
+          "sha256": "87dfcf88a770c6bef5de64a7ebc167184e3d33d95efdaf4a40bf72d8a45d936a"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
+    }
+  ]
+}
