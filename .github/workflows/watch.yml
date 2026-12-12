@@ -1,4 +1,4 @@
-name: Daily public watch
+name: Public watch
 
 on:
   schedule:
@@ -15,12 +15,13 @@ concurrency:
 jobs:
   watch:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
+      - run: node scripts/sync-watchlist.mjs
       - run: node scripts/watch.mjs
       - name: Save results
         run: |
@@ -28,5 +29,6 @@ jobs:
           git config user.email "kartik98og@users.noreply.github.com"
           git add watch
           git diff --cached --quiet && echo "No changes" && exit 0
-          git commit -m "Daily watch $(date -u +%Y-%m-%d)"
+          git commit -m "Public watch $(date -u +%Y-%m-%d\ %H:%M) UTC"
+          git pull --rebase origin main
           git push

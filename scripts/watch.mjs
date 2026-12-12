@@ -1,7 +1,11 @@
 #!/usr/bin/env node
 // Public watch (every 6 hours): inspects every agent in watch/targets.json, compares it with its last
 // snapshot, and writes watch/feed.json (current state) and watch/events.json (every change).
-// Runs on a schedule in GitHub Actions; no user has to sign up for an agent to be watched.
+// Runs on a schedule in GitHub Actions; no site has to sign up to be watched.
+//
+// What is published: for each site, whether it could be read and when it last changed, and for
+// the whole ecosystem, how many sites fail or warn on each check. Per-site verdicts are not
+// published here; anyone can inspect a site themselves on the Inspector page.
 //
 // Usage: node scripts/watch.mjs
 
@@ -11,24 +15,38 @@ import { inspect } from "../src/index.js";
 import { FileHistory } from "../src/node/file-history.js";
 
 const dir = (p) => fileURLToPath(new URL(`../watch/${p}`, import.meta.url));
-const KEEP_EVENTS = 200;
+const KEEP_EVENTS = 500;
+const PARALLEL = 8;
+const USER_AGENT = "AgentSafetyInspector-Watch/1.0 (+https://github.com/kartik98og/agent-safety-inspector)";
+
+// Every request says who is reading, so site owners can see it in their logs.
+const politeFetch = (url, init = {}) => fetch(url, { ...init, headers: { ...(init.headers || {}), "User-Agent": USER_AGENT } });
 
 async function readJson(path, fallback) {
   try { return JSON.parse(await readFile(path, "utf8")); } catch { return fallback; }
 }
 
-/** One short line per change, for the feed. */
+/** What changed, in neutral words: counts of changed parts, no verdict. */
 function describe(diff) {
   const parts = [];
-  if (diff.verdict.from !== diff.verdict.to) parts.push(`verdict ${diff.verdict.from} → ${diff.verdict.to}`);
-  if (diff.newFailures.length) parts.push(`now fails: ${diff.newFailures.join(", ")}`);
   const lines = diff.instructions.reduce((n, i) => n + i.added.length + i.removed.length, 0);
   if (lines) parts.push(`${lines} instruction line${lines > 1 ? "s" : ""} changed`);
-  if (diff.actions.added.length) parts.push(`actions added: ${diff.actions.added.map((a) => a.name).join(", ")}`);
+  if (diff.actions.added.length) parts.push(`${diff.actions.added.length} action${diff.actions.added.length > 1 ? "s" : ""} added`);
+  if (diff.actions.removed.length) parts.push(`${diff.actions.removed.length} action${diff.actions.removed.length > 1 ? "s" : ""} removed`);
   if (diff.reach.added.length) parts.push(`${diff.reach.added.length} new contact${diff.reach.added.length > 1 ? "s" : ""}`);
   const files = diff.files.changed.length + diff.files.added.length + diff.files.removed.length;
   if (files) parts.push(`${files} file${files > 1 ? "s" : ""} changed`);
-  return parts.join("; ") || "files changed";
+  return parts.join(", ") || "files changed";
+}
+
+/** Runs fn over items, at most `limit` at a time, keeping the input order in the results. */
+async function pool(items, limit, fn) {
+  const out = new Array(items.length);
+  let next = 0;
+  await Promise.all(Array.from({ length: Math.min(limit, items.length) }, async () => {
+    while (next < items.length) { const i = next++; out[i] = await fn(items[i], i); }
+  }));
+  return out;
 }
 
 async function main() {
@@ -37,44 +55,48 @@ async function main() {
   const events = await readJson(dir("events.json"), []);
   const previousFeed = await readJson(dir("feed.json"), { agents: [] });
   const now = new Date().toISOString();
-  const agents = [];
+  const newEvents = [];
+  const checkTally = new Map();
 
-  for (const t of targets) {
+  const agents = await pool(targets, PARALLEL, async (t) => {
     const before = previousFeed.agents.find((a) => a.url === t.url);
+    const base = { name: t.name, source: t.source, site: t.site || null, url: t.url, firstSeen: before?.firstSeen || now };
     try {
       // Hold the snapshot until we know something was read: an outage must not become a
       // baseline, or the next good read would look like a change.
       let pending = null;
       const history = { list: (k) => store.list(k), add: async (k, snap) => { pending = [k, snap]; } };
-      const { model, report } = await inspect(t.url, { history });
+      const { model, report } = await inspect(t.url, { history, fetch: politeFetch });
       if (model.files.length === 0) throw new Error(model.readErrors?.[0]?.message || "none of the agent's files could be read");
       await store.add(...pending);
-      const diff = report.changes;
-      if (diff?.changed) {
-        events.unshift({
-          at: now, name: t.name, url: t.url, since: diff.since,
-          verdict: report.verdict, score: report.score,
-          rugPull: diff.newFailures.length > 0,
-          summary: describe(diff),
-          evidence: (report.checks.find((c) => c.id === "changes")?.evidence || []).slice(0, 8),
-        });
+      for (const c of report.checks) {
+        if (c.id === "changes") continue;
+        const row = checkTally.get(c.id) || { id: c.id, title: c.title, fail: 0, warn: 0, pass: 0 };
+        row[c.status] = (row[c.status] || 0) + 1;
+        checkTally.set(c.id, row);
       }
-      agents.push({
-        name: t.name, source: t.source, url: t.url, status: "checked",
-        verdict: report.verdict, score: report.score, files: report.fingerprint.files.length,
-        firstSeen: before?.firstSeen || now, lastChecked: now,
-        lastChanged: diff?.changed ? now : before?.lastChanged || null,
-        failing: report.checks.filter((c) => c.status === "fail").map((c) => c.title),
-      });
-      console.log(`${report.verdict.toUpperCase().padEnd(7)} ${t.name}${diff?.changed ? "  (CHANGED)" : ""}`);
+      const diff = report.changes;
+      if (diff?.changed) newEvents.push({ at: now, name: t.name, site: t.site || null, url: t.url, since: diff.since, summary: describe(diff) });
+      console.log(`read   ${t.name}${diff?.changed ? "  (CHANGED)" : ""}`);
+      return { ...base, status: "read", files: report.fingerprint.files.length, lastChecked: now, lastChanged: diff?.changed ? now : before?.lastChanged || null };
     } catch (error) {
-      agents.push({ ...(before || {}), name: t.name, source: t.source, url: t.url, status: "unreachable", lastTried: now, error: String(error.message || error).slice(0, 200) });
-      console.log(`UNREACHABLE ${t.name}: ${error.message}`);
+      console.log(`unread ${t.name}: ${String(error.message || error).slice(0, 120)}`);
+      return { ...base, status: "unreachable", files: before?.files ?? null, lastChecked: before?.lastChecked || null, lastTried: now, lastChanged: before?.lastChanged || null, error: String(error.message || error).slice(0, 200) };
     }
-  }
+  });
 
+  events.unshift(...newEvents);
+  const read = agents.filter((a) => a.status === "read").length;
+  const ecosystem = {
+    sites: agents.length,
+    read,
+    unreachable: agents.length - read,
+    changedThisScan: newEvents.length,
+    checks: [...checkTally.values()].sort((a, b) => (b.fail + b.warn) - (a.fail + a.warn)),
+  };
   await writeFile(dir("events.json"), JSON.stringify(events.slice(0, KEEP_EVENTS), null, 2) + "\n");
-  await writeFile(dir("feed.json"), JSON.stringify({ updatedAt: now, agents, recentEvents: events.slice(0, 20) }, null, 2) + "\n");
+  await writeFile(dir("feed.json"), JSON.stringify({ updatedAt: now, ecosystem, agents, recentEvents: events.slice(0, 30) }, null, 2) + "\n");
+  console.log(`\n${agents.length} sites: ${read} read, ${agents.length - read} not reachable, ${newEvents.length} changed.`);
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });

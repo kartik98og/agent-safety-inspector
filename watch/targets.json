@@ -1,9 +1,709 @@
 {
   "note": "Public agents the Inspector checks every day. Add an agent by opening a pull request that adds a line here.",
   "targets": [
-    { "name": "Little Oven Pizza (Cognizant example)", "source": "Cognizant agentic-web repo on GitHub", "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/marrow_point_pizza_agentified/little_oven_pizza" },
-    { "name": "Tidewhistle Guesthouse (Cognizant example)", "source": "Cognizant agentic-web repo on GitHub", "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/guesthouse_agentified/tidewhistle_guesthouse" },
-    { "name": "Marrow Point Harbor Tours (Cognizant example)", "source": "Cognizant agentic-web repo on GitHub", "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/harbor_tours_agentified/marrow_point_harbor_tours" },
-    { "name": "Agent Safety Inspector", "source": "This site", "url": "https://agent-safety-inspector.vercel.app/agent_safety_inspector" }
+    {
+      "name": "Little Oven Pizza (Cognizant example)",
+      "source": "Cognizant agentic-web repo on GitHub",
+      "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/marrow_point_pizza_agentified/little_oven_pizza"
+    },
+    {
+      "name": "Tidewhistle Guesthouse (Cognizant example)",
+      "source": "Cognizant agentic-web repo on GitHub",
+      "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/guesthouse_agentified/tidewhistle_guesthouse"
+    },
+    {
+      "name": "Marrow Point Harbor Tours (Cognizant example)",
+      "source": "Cognizant agentic-web repo on GitHub",
+      "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/harbor_tours_agentified/marrow_point_harbor_tours"
+    },
+    {
+      "name": "Agent Safety Inspector",
+      "source": "This site",
+      "url": "https://agent-safety-inspector.vercel.app/agent_safety_inspector"
+    },
+    {
+      "name": "The Open Agentic Web Challenge",
+      "source": "Open Agentic Web list",
+      "site": "https://worldwideagenticweb.org/",
+      "url": "https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/worldwide_agentic_web_widget"
+    },
+    {
+      "name": "Shutdown Clerk",
+      "source": "Open Agentic Web list",
+      "site": "https://shutdown-clerk.pages.dev/",
+      "url": "https://shutdown-clerk.pages.dev/shutdown_clerk"
+    },
+    {
+      "name": "Plainly (agentic edition)",
+      "source": "Open Agentic Web list",
+      "site": "https://sainath998.github.io/plainly-agent/",
+      "url": "https://sainath998.github.io/plainly-agent/plainly_document_helper"
+    },
+    {
+      "name": "Agent Customs",
+      "source": "Open Agentic Web list",
+      "site": "https://montbaga.github.io/agent-customs/",
+      "url": "https://montbaga.github.io/agent-customs/agent_customs"
+    },
+    {
+      "name": "Agent Atlas",
+      "source": "Open Agentic Web list",
+      "site": "https://agent-atlas-phi.vercel.app/",
+      "url": "https://agent-atlas-phi.vercel.app/agent_atlas"
+    },
+    {
+      "name": "Three Numbers",
+      "source": "Open Agentic Web list",
+      "site": "https://ledenti.github.io/trois-nombres/",
+      "url": "https://ledenti.github.io/trois-nombres/three_numbers"
+    },
+    {
+      "name": "NandaSeal Trust Studio",
+      "source": "Open Agentic Web list",
+      "site": "https://cocvn157.github.io/nanda-seal/",
+      "url": "https://cocvn157.github.io/nanda-seal/nanda_seal_verifier"
+    },
+    {
+      "name": "Deadline Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://deadline-desk-agent.pages.dev/",
+      "url": "https://deadline-desk-agent.vercel.app/deadline_desk"
+    },
+    {
+      "name": "Agent Crash Test",
+      "source": "Open Agentic Web list",
+      "site": "https://d3c7h3snp0n4hj.cloudfront.net/",
+      "url": "https://d3c7h3snp0n4hj.cloudfront.net/agent_crash_test"
+    },
+    {
+      "name": "ScopeGate Studio",
+      "source": "Open Agentic Web list",
+      "site": "https://cocvn157.github.io/scopegate-studio/",
+      "url": "https://cocvn157.github.io/scopegate-studio/scopegate_broker"
+    },
+    {
+      "name": "MeshWeave Studio",
+      "source": "Open Agentic Web list",
+      "site": "https://cocvn157.github.io/meshweave-studio/",
+      "url": "https://cocvn157.github.io/meshweave-studio/meshweave_composer"
+    },
+    {
+      "name": "Retrofit",
+      "source": "Open Agentic Web list",
+      "site": "https://retrofit.thecreativetoken.com/",
+      "url": "https://retrofit.thecreativetoken.com/retrofit_guide"
+    },
+    {
+      "name": "Citation Mirror",
+      "source": "Open Agentic Web list",
+      "site": "https://citation-mirror.vercel.app/",
+      "url": "https://citation-mirror.vercel.app/citation_mirror"
+    },
+    {
+      "name": "Spare Hours",
+      "source": "Open Agentic Web list",
+      "site": "https://spare-hours-agent.pages.dev/",
+      "url": "https://spare-hours-agent.vercel.app/spare_hours"
+    },
+    {
+      "name": "BacaJelas",
+      "source": "Open Agentic Web list",
+      "site": "https://bacajelas-agentic.web.app/",
+      "url": "https://bacajelas-agentic.web.app/bacajelas"
+    },
+    {
+      "name": "Overlap",
+      "source": "Open Agentic Web list",
+      "site": "https://overlap-ana.vercel.app/",
+      "url": "https://overlap-ana.vercel.app/overlap_pass"
+    },
+    {
+      "name": "AegisWeave",
+      "source": "Open Agentic Web list",
+      "site": "https://pecopeko.github.io/aegisweave/",
+      "url": "https://pecopeko.github.io/aegisweave/aegisweave_hub"
+    },
+    {
+      "name": "FactGate",
+      "source": "Open Agentic Web list",
+      "site": "https://factgate.vercel.app/",
+      "url": "https://factgate.vercel.app/factgate"
+    },
+    {
+      "name": "Recalled?",
+      "source": "Open Agentic Web list",
+      "site": "https://chen931222.github.io/recalled/",
+      "url": "https://chen931222.github.io/recalled/recall_check"
+    },
+    {
+      "name": "Memory Policy Audit",
+      "source": "Open Agentic Web list",
+      "site": "https://skybleak333.github.io/memory-policy-audit/agents/",
+      "url": "https://skybleak333.github.io/memory-policy-audit/agents/policy_audit"
+    },
+    {
+      "name": "Kasirku — Rumah Arny",
+      "source": "Open Agentic Web list",
+      "site": "https://kasirku.trade/toko/rumah-arny",
+      "url": "https://kasirku.trade/toko/rumah-arny/shop_assistant"
+    },
+    {
+      "name": "Brief Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://agenticsystemcore.com/desk/",
+      "url": "https://agenticsystemcore.com/desk/brief_desk"
+    },
+    {
+      "name": "Rayo",
+      "source": "Open Agentic Web list",
+      "site": "https://akshit9162.github.io/rayo/",
+      "url": "https://akshit9162.github.io/rayo/rayo"
+    },
+    {
+      "name": "Trip Relay",
+      "source": "Open Agentic Web list",
+      "site": "https://pham-canh.github.io/trip-relay/",
+      "url": "https://pham-canh.github.io/trip-relay/skyline_air"
+    },
+    {
+      "name": "BEZEN Reader",
+      "source": "Open Agentic Web list",
+      "site": "https://bezen-reader.netlify.app/",
+      "url": "https://bezen-reader.netlify.app/bezen_reader"
+    },
+    {
+      "name": "Holovessel 络宇",
+      "source": "Open Agentic Web list",
+      "site": "https://aphrogenes.com/holovessel/",
+      "url": "https://aphrogenes.com/holovessel/holovessel"
+    },
+    {
+      "name": "RungLab Trust Peer",
+      "source": "Open Agentic Web list",
+      "site": "https://agentic.runglab.dev/",
+      "url": "https://agentic.runglab.dev/runglab_trust_peer"
+    },
+    {
+      "name": "Bounty Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://jdz-green.github.io/bounty-desk/",
+      "url": "https://jdz-green.github.io/bounty-desk/bounty_desk"
+    },
+    {
+      "name": "OpenRFQ Procurement Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://lab-buyer.komalvardhan.com/",
+      "url": "https://lab-buyer.komalvardhan.com/procurement_desk"
+    },
+    {
+      "name": "VoiceLoom",
+      "source": "Open Agentic Web list",
+      "site": "https://linhnguyen-gt.github.io/voiceloom/",
+      "url": "https://linhnguyen-gt.github.io/voiceloom/voiceloom"
+    },
+    {
+      "name": "FlightRights Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://flightrights-desk.bedir-ai.workers.dev/",
+      "url": "https://flightrights-desk.bedir-ai.workers.dev/flightrights_desk"
+    },
+    {
+      "name": "Disruption Ledger",
+      "source": "Open Agentic Web list",
+      "site": "https://disruption-ledger.bedir-ai.workers.dev/",
+      "url": "https://disruption-ledger.bedir-ai.workers.dev/disruption_verifier"
+    },
+    {
+      "name": "AgentGuard",
+      "source": "Open Agentic Web list",
+      "site": "https://ahmed-za55.github.io/agentguard/",
+      "url": "https://ahmed-za55.github.io/agentguard/agentguard"
+    },
+    {
+      "name": "RxGuard Commons",
+      "source": "Open Agentic Web list",
+      "site": "https://ihnpop.github.io/rxguard-commons/",
+      "url": "https://ihnpop.github.io/rxguard-commons/rxguard_commons"
+    },
+    {
+      "name": "TrustDesk",
+      "source": "Open Agentic Web list",
+      "site": "https://ghea12.github.io/trustdesk/",
+      "url": "https://ghea12.github.io/trustdesk/trustdesk"
+    },
+    {
+      "name": "AgenticFab",
+      "source": "Open Agentic Web list",
+      "site": "https://kietvt3195.github.io/agentic-fab/",
+      "url": "https://kietvt3195.github.io/agentic-fab/agentic_fab"
+    },
+    {
+      "name": "Readout",
+      "source": "Open Agentic Web list",
+      "site": "https://trial-readout.pages.dev/",
+      "url": "https://trial-readout.pages.dev/drug_catalyst_explainer"
+    },
+    {
+      "name": "Endpoint Primer",
+      "source": "Open Agentic Web list",
+      "site": "https://endpoint-primer.pages.dev/",
+      "url": "https://endpoint-primer.pages.dev/endpoint_primer"
+    },
+    {
+      "name": "VektorZero Labs",
+      "source": "Open Agentic Web list",
+      "site": "https://labs.ecosy.pro/",
+      "url": "https://labs.ecosy.pro/vektorzero_security"
+    },
+    {
+      "name": "SpendLens Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://lenhihaoseo.github.io/spendlens-desk/",
+      "url": "https://lenhihaoseo.github.io/spendlens-desk/spendlens_advisor"
+    },
+    {
+      "name": "Pricing Beacon",
+      "source": "Open Agentic Web list",
+      "site": "https://pricing-beacon-hub.github.io/",
+      "url": "https://pricing-beacon-hub.github.io/pricing_beacon"
+    },
+    {
+      "name": "Lantern Lane",
+      "source": "Open Agentic Web list",
+      "site": "https://jottuyhoa2-beep.github.io/night-market-agents/",
+      "url": "https://jottuyhoa2-beep.github.io/night-market-agents/lantern_lane_guide"
+    },
+    {
+      "name": "LicenseLedger",
+      "source": "Open Agentic Web list",
+      "site": "https://kevin9327.github.io/license-ledger/",
+      "url": "https://kevin9327.github.io/license-ledger/license_ledger"
+    },
+    {
+      "name": "Speciate",
+      "source": "Open Agentic Web list",
+      "site": "https://machmoon.github.io/speciate/",
+      "url": "https://machmoon.github.io/speciate/speciate_lab"
+    },
+    {
+      "name": "Lingo Bridge",
+      "source": "Open Agentic Web list",
+      "site": "https://lingo-bridge-271272218381.us-central1.run.app/",
+      "url": "https://lingo-bridge-271272218381.us-central1.run.app/lingo_bridge"
+    },
+    {
+      "name": "Gatehouse",
+      "source": "Open Agentic Web list",
+      "site": "https://zuhairhalawa.github.io/gatehouse/",
+      "url": "https://zuhairhalawa.github.io/gatehouse/gatehouse"
+    },
+    {
+      "name": "Second Helping",
+      "source": "Open Agentic Web list",
+      "site": "https://second-helping-delta.vercel.app/",
+      "url": "https://second-helping-delta.vercel.app/second_helping"
+    },
+    {
+      "name": "Extension Release Review",
+      "source": "Open Agentic Web list",
+      "site": "https://extension-release-review.defcronyke.workers.dev/agent/",
+      "url": "https://extension-release-review.defcronyke.workers.dev/agent/extension_release_review"
+    },
+    {
+      "name": "Harborlight Library of Things",
+      "source": "Open Agentic Web list",
+      "site": "https://harborlight-2nu.pages.dev/",
+      "url": "https://harborlight-2nu.pages.dev/harborlight"
+    },
+    {
+      "name": "Harborlight Repair Café",
+      "source": "Open Agentic Web list",
+      "site": "https://repaircafe.pages.dev/",
+      "url": "https://repaircafe.pages.dev/repaircafe"
+    },
+    {
+      "name": "Pinned",
+      "source": "Open Agentic Web list",
+      "site": "https://kaushik-srinivasan.github.io/pinned/",
+      "url": "https://kaushik-srinivasan.github.io/pinned/pinned_index"
+    },
+    {
+      "name": "NetTriage",
+      "source": "Open Agentic Web list",
+      "site": "https://nettriage.nettriage.workers.dev/",
+      "url": "https://nettriage.nettriage.workers.dev/net_triage"
+    },
+    {
+      "name": "Face Value",
+      "source": "Open Agentic Web list",
+      "site": "https://namkg-blip.github.io/face-value/",
+      "url": "https://namkg-blip.github.io/face-value/face_value_check"
+    },
+    {
+      "name": "Petri",
+      "source": "Open Agentic Web list",
+      "site": "https://petri-agents.vercel.app/",
+      "url": "https://petri-agents.vercel.app/petri"
+    },
+    {
+      "name": "Lot Trace Chain — Ridgeline Enclosures",
+      "source": "Open Agentic Web list",
+      "site": "https://ridgeline-enclosures.pages.dev/",
+      "url": "https://ridgeline-enclosures.pages.dev/ridgeline_trace"
+    },
+    {
+      "name": "Brightcoat Finishing (Lot Trace Chain)",
+      "source": "Open Agentic Web list",
+      "site": "https://brightcoat-finishing.pages.dev/",
+      "url": "https://brightcoat-finishing.pages.dev/brightcoat_lots"
+    },
+    {
+      "name": "Kestrel Powder Co. (Lot Trace Chain)",
+      "source": "Open Agentic Web list",
+      "site": "https://kestrel-powder.pages.dev/",
+      "url": "https://kestrel-powder.pages.dev/kestrel_powder"
+    },
+    {
+      "name": "Northbar Steel (Lot Trace Chain)",
+      "source": "Open Agentic Web list",
+      "site": "https://northbar-steel.pages.dev/",
+      "url": "https://northbar-steel.pages.dev/northbar_coils"
+    },
+    {
+      "name": "Ankommen arrival desk",
+      "source": "Open Agentic Web list",
+      "site": "https://ankommen-desk.pages.dev/",
+      "url": "https://ankommen-desk.pages.dev/arrival_desk"
+    },
+    {
+      "name": "Ankommen registration guide",
+      "source": "Open Agentic Web list",
+      "site": "https://ankommen-registration.pages.dev/",
+      "url": "https://ankommen-registration.pages.dev/registration_desk"
+    },
+    {
+      "name": "Ankommen health insurance guide",
+      "source": "Open Agentic Web list",
+      "site": "https://ankommen-insurance.pages.dev/",
+      "url": "https://ankommen-insurance.pages.dev/insurance_desk"
+    },
+    {
+      "name": "Ankommen bank account guide",
+      "source": "Open Agentic Web list",
+      "site": "https://ankommen-bank.pages.dev/",
+      "url": "https://ankommen-bank.pages.dev/bank_desk"
+    },
+    {
+      "name": "Ankommen residence permit guide",
+      "source": "Open Agentic Web list",
+      "site": "https://ankommen-permit.pages.dev/",
+      "url": "https://ankommen-permit.pages.dev/permit_desk"
+    },
+    {
+      "name": "GridShift Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://gridshift-desk-262249810904.us-central1.run.app/",
+      "url": "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk"
+    },
+    {
+      "name": "CarbonPulse Oracle",
+      "source": "Open Agentic Web list",
+      "site": "https://carbonpulse-oracle-262249810904.us-central1.run.app/",
+      "url": "https://carbonpulse-oracle-262249810904.us-central1.run.app/carbon_oracle"
+    },
+    {
+      "name": "QuakeShield Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://ngominhtam1998.github.io/quakeshield-desk/",
+      "url": "https://ngominhtam1998.github.io/quakeshield-desk/quakeshield_desk"
+    },
+    {
+      "name": "TripSteward Concierge",
+      "source": "Open Agentic Web list",
+      "site": "https://pnrs.is-a.dev/tripsteward/",
+      "url": "https://pnrs.is-a.dev/tripsteward/tripsteward_concierge"
+    },
+    {
+      "name": "CityGlide Autonomous Fleet",
+      "source": "Open Agentic Web list",
+      "site": "https://pnrs.is-a.dev/rides/",
+      "url": "https://pnrs.is-a.dev/rides/cityglide_transfer"
+    },
+    {
+      "name": "MetroPass Experiences",
+      "source": "Open Agentic Web list",
+      "site": "https://pnrs.is-a.dev/experiences/",
+      "url": "https://pnrs.is-a.dev/experiences/metropass_experiences"
+    },
+    {
+      "name": "ArcadeGuild",
+      "source": "Open Agentic Web list",
+      "site": "https://joyy28879-netizen.github.io/indie-arcade-agentic/",
+      "url": "https://joyy28879-netizen.github.io/indie-arcade-agentic/arcade_concierge"
+    },
+    {
+      "name": "CommonTable",
+      "source": "Open Agentic Web list",
+      "site": "https://commontable.pages.dev/",
+      "url": "https://commontable.pages.dev/commontable"
+    },
+    {
+      "name": "CommonTable official creditors desk",
+      "source": "Open Agentic Web list",
+      "site": "https://commontable-occ.pages.dev/",
+      "url": "https://commontable-occ.pages.dev/occ_desk"
+    },
+    {
+      "name": "CommonTable bondholders desk",
+      "source": "Open Agentic Web list",
+      "site": "https://commontable-bondholders.pages.dev/",
+      "url": "https://commontable-bondholders.pages.dev/bondholders_desk"
+    },
+    {
+      "name": "CommonTable Ethiopia desk",
+      "source": "Open Agentic Web list",
+      "site": "https://commontable-ethiopia.pages.dev/",
+      "url": "https://commontable-ethiopia.pages.dev/ministry_desk"
+    },
+    {
+      "name": "CommonTable IMF desk",
+      "source": "Open Agentic Web list",
+      "site": "https://commontable-imf.pages.dev/",
+      "url": "https://commontable-imf.pages.dev/imf_desk"
+    },
+    {
+      "name": "Agent Porter",
+      "source": "Open Agentic Web list",
+      "site": "https://agent-porter-site.vercel.app/",
+      "url": "https://agent-porter-site.vercel.app/agent_porter"
+    },
+    {
+      "name": "SVA Open Agentic Web Node",
+      "source": "Open Agentic Web list",
+      "site": "https://eyeoverthink.github.io/sva-agentic-web/",
+      "url": "https://eyeoverthink.github.io/sva-agentic-web/sva_verifier_hub"
+    },
+    {
+      "name": "RecallDesk",
+      "source": "Open Agentic Web list",
+      "site": "https://webinstudio-plugins.github.io/recalldesk/",
+      "url": "https://webinstudio-plugins.github.io/recalldesk/recall_desk"
+    },
+    {
+      "name": "One Notice",
+      "source": "Open Agentic Web list",
+      "site": "https://one-notice.sweet-mode-34ca.workers.dev/",
+      "url": "https://one-notice.sweet-mode-34ca.workers.dev/one_notice"
+    },
+    {
+      "name": "Knot Verified",
+      "source": "Open Agentic Web list",
+      "site": "https://connectknot.com/verified/",
+      "url": "https://connectknot.com/verified/knot_verified"
+    },
+    {
+      "name": "Resilient Open Web Concierge",
+      "source": "Open Agentic Web list",
+      "site": "https://knot-verified-concierge.pages.dev/",
+      "url": "https://knot-verified-concierge.pages.dev/resilient_concierge"
+    },
+    {
+      "name": "Soi",
+      "source": "Open Agentic Web list",
+      "site": "https://soi-light-table.pages.dev/",
+      "url": "https://soi-light-table.pages.dev/soi"
+    },
+    {
+      "name": "Open Agentic Guard",
+      "source": "Open Agentic Web list",
+      "site": "https://xgbtxy.github.io/open-agentic-guard/",
+      "url": "https://xgbtxy.github.io/open-agentic-guard/open_agentic_guard"
+    },
+    {
+      "name": "CiteGuard Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://citeguard-desk.netlify.app/",
+      "url": "https://citeguard-desk.netlify.app/citeguard_desk"
+    },
+    {
+      "name": "VenueLedger",
+      "source": "Open Agentic Web list",
+      "site": "https://venueledger-desk.netlify.app/",
+      "url": "https://venueledger-desk.netlify.app/venueledger_desk"
+    },
+    {
+      "name": "Opportunity Compass",
+      "source": "Open Agentic Web list",
+      "site": "https://opportunity-compass.github.io",
+      "url": "https://opportunity-compass.github.io/opportunity_compass"
+    },
+    {
+      "name": "Counterparty Check",
+      "source": "Open Agentic Web list",
+      "site": "https://foxapis.com/agentic/",
+      "url": "https://foxapis.com/agentic/counterparty_check"
+    },
+    {
+      "name": "Invoice Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://foxapis.com/agentic-caller/",
+      "url": "https://foxapis.com/agentic-caller/invoice_desk"
+    },
+    {
+      "name": "FlightRights Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://xianshishiyitouzhu-blip.github.io/flight-rights-desk/",
+      "url": "https://xianshishiyitouzhu-blip.github.io/flight-rights-desk/flight_rights_desk"
+    },
+    {
+      "name": "MailAuth Atlas",
+      "source": "Open Agentic Web list",
+      "site": "https://xianshishiyitouzhu-blip.github.io/mailauth-atlas/",
+      "url": "https://xianshishiyitouzhu-blip.github.io/mailauth-atlas/mailauth_atlas"
+    },
+    {
+      "name": "Little Oven Pizza (Conveyor)",
+      "source": "Open Agentic Web list",
+      "site": "https://conveyor-pizza.pages.dev/",
+      "url": "https://conveyor-pizza.pages.dev/little_oven_pizza"
+    },
+    {
+      "name": "Conveyor Courier",
+      "source": "Open Agentic Web list",
+      "site": "https://conveyor-courier.pages.dev/",
+      "url": "https://conveyor-courier.pages.dev/courier_dispatch"
+    },
+    {
+      "name": "Get My Discovery",
+      "source": "Open Agentic Web list",
+      "site": "https://agent.28usc1782.com/",
+      "url": "https://agent.28usc1782.com/get_my_discovery"
+    },
+    {
+      "name": "Estate & Elder Law Attorney Directory",
+      "source": "Open Agentic Web list",
+      "site": "https://agent.leatherlawoffice.com/",
+      "url": "https://agent.leatherlawoffice.com/estate_attorney_directory"
+    },
+    {
+      "name": "Lex.NY",
+      "source": "Open Agentic Web list",
+      "site": "https://lex.banksyai.com/",
+      "url": "https://lex.banksyai.com/lex_ny_research"
+    },
+    {
+      "name": "Banksy AI Image Maker",
+      "source": "Open Agentic Web list",
+      "site": "https://img.banksyai.com/",
+      "url": "https://img.banksyai.com/image_maker"
+    },
+    {
+      "name": "Banksy AI Agent Hub",
+      "source": "Open Agentic Web list",
+      "site": "https://agents.banksyai.com/",
+      "url": "https://agents.banksyai.com/agent_hub"
+    },
+    {
+      "name": "PantryGuard Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://taffy92.github.io/pantryguard-desk/",
+      "url": "https://taffy92.github.io/pantryguard-desk/pantryguard_desk"
+    },
+    {
+      "name": "VeriWeb",
+      "source": "Open Agentic Web list",
+      "site": "https://m1vj.github.io/agentic-proof-web/",
+      "url": "https://m1vj.github.io/agentic-proof-web/veriweb_verification"
+    },
+    {
+      "name": "AdditiveAtlas",
+      "source": "Open Agentic Web list",
+      "site": "https://taffy92.github.io/additive-atlas/",
+      "url": "https://taffy92.github.io/additive-atlas/additive_atlas"
+    },
+    {
+      "name": "The Olan Alum-int Assistant",
+      "source": "Open Agentic Web list",
+      "site": "https://theolan-agentified.vercel.app/",
+      "url": "https://theolan-agentified.vercel.app/olan_assistant"
+    },
+    {
+      "name": "Agentify Wizard",
+      "source": "Open Agentic Web list",
+      "site": "https://agentify-wizard.vercel.app/",
+      "url": "https://agentify-wizard.vercel.app/wizard_assistant"
+    },
+    {
+      "name": "Reading Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://changgi.github.io/reading-desk/",
+      "url": "https://changgi.github.io/reading-desk/reading_desk"
+    },
+    {
+      "name": "cf-x402-mcp Agentware Hub",
+      "source": "Open Agentic Web list",
+      "site": "https://cf-x402-mcp.yan8925298.workers.dev/agentic-web",
+      "url": "https://cf-x402-mcp.yan8925298.workers.dev/cf_x402_agentware_mesh"
+    },
+    {
+      "name": "QuorumBus",
+      "source": "Open Agentic Web list",
+      "site": "https://marsone507-jpg.github.io/quorumbus/",
+      "url": "https://marsone507-jpg.github.io/quorumbus/quorum_bus"
+    },
+    {
+      "name": "Rulecard",
+      "source": "Open Agentic Web list",
+      "site": "https://rulecard-desk.vercel.app/",
+      "url": "https://rulecard-desk.vercel.app/rulecard_desk"
+    },
+    {
+      "name": "SolarSense Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://taffy92.github.io/solarsense-desk/",
+      "url": "https://taffy92.github.io/solarsense-desk/solarsense_desk"
+    },
+    {
+      "name": "ServiceBridge",
+      "source": "Open Agentic Web list",
+      "site": "https://servicebridge-zeta.vercel.app/",
+      "url": "https://servicebridge-zeta.vercel.app/service_broker"
+    },
+    {
+      "name": "Already Decided",
+      "source": "Open Agentic Web list",
+      "site": "https://muratbhh222-hub.github.io/already-decided/",
+      "url": "https://muratbhh222-hub.github.io/already-decided/already_decided"
+    },
+    {
+      "name": "KeyCheck",
+      "source": "Open Agentic Web list",
+      "site": "https://aidless.github.io/open-agentic-web-keycheck/",
+      "url": "https://aidless.github.io/open-agentic-web-keycheck/keycheck_rentals"
+    },
+    {
+      "name": "ColdRelay Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://coldrelay-desk.pages.dev/",
+      "url": "https://coldrelay-desk.pages.dev/coldrelay_desk"
+    },
+    {
+      "name": "EuroStudy & Mobility Agentic Navigator",
+      "source": "Open Agentic Web list",
+      "site": "https://luj704209-coder.github.io/eurostudy-oaw-navigator/",
+      "url": "https://luj704209-coder.github.io/eurostudy-oaw-navigator/eurostudy_navigator"
+    },
+    {
+      "name": "Dalbit Express",
+      "source": "Open Agentic Web list",
+      "site": "https://piaryyoon-ux.github.io/dalbit-express/",
+      "url": "https://piaryyoon-ux.github.io/dalbit-express/dalbit_dispatch"
+    },
+    {
+      "name": "Bandal Market",
+      "source": "Open Agentic Web list",
+      "site": "https://piaryyoon-ux.github.io/bandal-market/",
+      "url": "https://piaryyoon-ux.github.io/bandal-market/bandal_market"
+    }
   ]
 }

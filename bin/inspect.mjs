@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Usage: node bin/inspect.mjs <agent URL> [--json]
 //
-// Prints a readable report card, or the JSON report with --json. Exits 2 on "block",
+// Prints a readable report card, or the JSON report with --json. Exits 3 when nothing could be read, 2 on "block",
 // 1 on "review", 0 otherwise, so it can gate a build or a link.
 
 import { inspect } from "../src/index.js";
@@ -26,8 +26,17 @@ async function main(argv) {
   const extraChecks = key && !argv.includes("--no-ai")
     ? async (model) => [await aiReview(model, anthropicCaller(key, { model: process.env.INSPECTOR_MODEL }))]
     : null;
-  const history = argv.includes("--no-history") ? null : new FileHistory(HISTORY_DIR);
-  const { report } = await inspect(target, { extraChecks, history });
+  const store = argv.includes("--no-history") ? null : new FileHistory(HISTORY_DIR);
+  // Save the snapshot only after something was read, so an outage never becomes a baseline.
+  let pending = null;
+  const history = store && { list: (k) => store.list(k), add: async (k, snap) => { pending = [k, snap]; } };
+  const { model, report } = await inspect(target, { extraChecks, history });
+  if (model.files.length === 0) {
+    const why = model.readErrors?.[0]?.message || "no files could be read";
+    console.error(`Could not read an agent network at ${target}: ${why}. No verdict given.`);
+    return 3;
+  }
+  if (pending) await store.add(...pending);
   if (!extraChecks && !json) console.log("(AI review skipped: set ANTHROPIC_API_KEY to turn it on.)");
   if (json) {
     console.log(JSON.stringify(report, null, 2));

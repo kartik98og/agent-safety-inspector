@@ -34,46 +34,77 @@
   .empty { color:var(--ink-soft); }
   .wrap { overflow-x:auto; }
   footer { margin-top:40px; color:var(--ink-soft); font-size:15px; }
+  .note { color:var(--ink-soft); margin:0 0 12px; max-width:62ch; font-size:16px; }
+  .totals { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-top:24px; }
+  .totals div { background:var(--sheet); border:1.5px solid var(--ink); border-radius:6px; padding:12px 14px; }
+  .totals b { display:block; font-size:34px; line-height:1; font-weight:800; font-variation-settings:"wdth" 72; }
+  .totals span { color:var(--ink-soft); font-size:14px; }
+  .bars { list-style:none; padding:0; margin:0; }
+  .bars li { display:grid; grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) auto; gap:12px; align-items:center; padding:7px 0; border-bottom:1px solid var(--rule); font-size:15px; }
+  .track { display:flex; height:12px; background:var(--sheet); border:1px solid var(--rule); border-radius:3px; overflow:hidden; }
+  .seg.fail { background:var(--block); } .seg.warn { background:var(--caution); }
+  .count { font-variant-numeric:tabular-nums; color:var(--ink-soft); }
+  .legend { font-size:14px; color:var(--ink-soft); margin-top:8px; }
+  .key { display:inline-block; width:10px; height:10px; border-radius:2px; margin:0 4px 0 10px; vertical-align:middle; }
+  .key.fail { background:var(--block); } .key.warn { background:var(--caution); }
+  .muted { color:var(--ink-soft); }
+  @media (max-width:560px) { .totals { grid-template-columns:repeat(2,1fr); } .bars li { grid-template-columns:1fr auto; } .bars .track { grid-column:1 / -1; grid-row:2; } }
 </style>
 </head>
 <body>
 <main>
-  <h1>Every public agent we watch, checked every 6 hours</h1>
-  <p class="lede">The Inspector reads each agent's public files every 6 hours and compares them with the last check. When an agent changes, the change and its new verdict appear here, whether or not anyone asked us to watch it.</p>
+  <h1>Watching the open agentic web, every 6 hours</h1>
+  <p class="lede">Every site in the Open Agentic Web list, plus a few others, is read every 6 hours and compared with the last read. Changes are recorded here whether or not anyone asked. The numbers below are for the whole ecosystem; to see the report for one site, inspect it yourself.</p>
   <p class="meta" id="meta">Loading…</p>
+
+  <section class="totals" id="totals" aria-label="Ecosystem totals"></section>
+
+  <h2>Across all readable sites</h2>
+  <p class="note">How many sites fail or get a warning on each check. A warning is not a vulnerability; it is something worth a second look.</p>
+  <ul class="bars" id="bars"></ul>
+  <p class="legend"><span class="key fail"></span>fails <span class="key warn"></span>warning</p>
 
   <h2>Changes we have seen</h2>
   <ul class="events" id="events"></ul>
 
-  <h2>Agents on watch</h2>
+  <h2>Sites on watch</h2>
   <div class="wrap"><table>
-    <thead><tr><th>Agent</th><th>Verdict</th><th>Last checked</th><th>Last changed</th></tr></thead>
+    <thead><tr><th>Site</th><th>Status</th><th>Last read</th><th>Last changed</th></tr></thead>
     <tbody id="agents"></tbody>
   </table></div>
 
   <footer>
-    <p>To add an agent, open a pull request that adds it to <a href="https://github.com/kartik98og/agent-safety-inspector/blob/main/watch/targets.json">watch/targets.json</a>. Raw data: <a href="feed.json">feed.json</a>, <a href="events.json">events.json</a>.</p>
-    <p><a href="/">Inspect an agent yourself</a>. Verdicts are automated opinions about public files at the time shown, not guarantees.</p>
+    <p>The list of sites comes from <a href="https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md">Cognizant's Open Agentic Web list</a> and is refreshed before every scan. Requests identify themselves as AgentSafetyInspector-Watch. Site owners who want their site left out can open an issue on <a href="https://github.com/kartik98og/agent-safety-inspector">GitHub</a>.</p>
+    <p>Raw data: <a href="feed.json">feed.json</a>, <a href="events.json">events.json</a>. <a href="/">Inspect a site yourself</a>. Results are automated readings of public files at the time shown, not guarantees.</p>
   </footer>
 </main>
 <script>
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" })[c]);
 const when = (iso) => iso ? new Date(iso).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" }) : "—";
+const safeUrl = (u) => /^https:\/\//.test(u || "") ? u : null;
 fetch("feed.json", { cache: "no-store" }).then((r) => r.json()).then((feed) => {
-  document.getElementById("meta").textContent = `Last scan: ${when(feed.updatedAt)}. ${feed.agents.length} agents on watch.`;
+  const eco = feed.ecosystem || { sites: feed.agents.length, read: feed.agents.filter((a) => a.status !== "unreachable").length, checks: [] };
+  document.getElementById("meta").textContent = `Last scan: ${when(feed.updatedAt)}.`;
+  const totals = [[eco.sites, "sites on watch"], [eco.read, "read this scan"], [eco.unreachable ?? eco.sites - eco.read, "not reachable"], [(feed.recentEvents || []).length, "changes recorded"]];
+  document.getElementById("totals").innerHTML = totals.map(([n, l]) => `<div><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("");
+  const max = Math.max(1, eco.read || 1);
+  const rows = (eco.checks || []).filter((c) => (c.fail || 0) + (c.warn || 0) > 0);
+  document.getElementById("bars").innerHTML = rows.length === 0
+    ? `<li class="empty">No check has a failure or warning on the sites read so far.</li>`
+    : rows.map((c) => `<li><span class="label">${esc(c.title)}</span>
+        <span class="track"><span class="seg fail" style="width:${(100 * (c.fail || 0) / max).toFixed(1)}%"></span><span class="seg warn" style="width:${(100 * (c.warn || 0) / max).toFixed(1)}%"></span></span>
+        <span class="count">${esc(c.fail || 0)} / ${esc(c.warn || 0)}</span></li>`).join("");
+  const nameCell = (a) => { const u = safeUrl(a.site); return u ? `<a href="${esc(u)}">${esc(a.name)}</a>` : esc(a.name); };
   document.getElementById("agents").innerHTML = feed.agents.map((a) => {
-    const v = a.status === "unreachable" ? "unreachable" : a.verdict;
-    return `<tr><td>${esc(a.name)}<span class="src">${esc(a.source)}</span></td>
-      <td><span class="stamp ${esc(v)}">${esc(v === "unreachable" ? "Not reachable" : `${v.toUpperCase()} ${a.score}`)}</span></td>
-      <td>${esc(when(a.lastChecked || a.lastTried))}</td><td>${esc(a.lastChanged ? when(a.lastChanged) : "No change yet")}</td></tr>`;
+    const ok = a.status !== "unreachable";
+    return `<tr><td>${nameCell(a)}<span class="src">${esc(a.source)}</span></td>
+      <td>${ok ? "Read" : `<span class="muted">Not reachable</span>`}</td>
+      <td>${esc(when(a.lastChecked))}</td><td>${esc(a.lastChanged ? when(a.lastChanged) : "No change yet")}</td></tr>`;
   }).join("");
   const ev = feed.recentEvents || [];
   document.getElementById("events").innerHTML = ev.length === 0
-    ? `<li class="empty">No changes yet. The first scan saved a baseline for every agent; any change from here on is listed.</li>`
-    : ev.map((e) => `<li class="${e.rugPull ? "rug" : ""}"><span class="when">${esc(when(e.at))}</span><br>
-        <strong>${esc(e.name)}</strong> changed. <span class="stamp ${esc(e.verdict)}">${esc(e.verdict.toUpperCase())} ${esc(e.score)}</span>${e.rugPull ? " Now fails checks it passed before." : ""}
-        <br>${esc(e.summary)}
-        ${e.evidence?.length ? `<br>${e.evidence.slice(0, 4).map((x) => `<code>${esc(x.where)}: ${esc(x.text)}</code>`).join("<br>")}` : ""}</li>`).join("");
+    ? `<li class="empty">No changes yet. The first read of each site is its baseline; any change after that is listed here.</li>`
+    : ev.map((e) => `<li><span class="when">${esc(when(e.at))}</span><br><strong>${esc(e.name)}</strong> changed: ${esc(e.summary)}</li>`).join("");
 }).catch(() => { document.getElementById("meta").textContent = "The watch data could not be loaded. Try again in a minute."; });
 </script>
 </body>
