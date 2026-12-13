@@ -704,6 +704,42 @@
       "source": "Open Agentic Web list",
       "site": "https://piaryyoon-ux.github.io/bandal-market/",
       "url": "https://piaryyoon-ux.github.io/bandal-market/bandal_market"
+    },
+    {
+      "name": "DramaDesk",
+      "source": "Open Agentic Web list",
+      "site": "https://seed949.github.io/dramadesk/",
+      "url": "https://seed949.github.io/dramadesk/dramadesk"
+    },
+    {
+      "name": "ShiftRelay",
+      "source": "Open Agentic Web list",
+      "site": "https://mohamed-oda245.github.io/shiftrelay/",
+      "url": "https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover"
+    },
+    {
+      "name": "Jeonse Guard · 보증금 지킴이",
+      "source": "Open Agentic Web list",
+      "site": "https://jeonse-guard.pages.dev/",
+      "url": "https://jeonse-guard.pages.dev/jeonse_guard"
+    },
+    {
+      "name": "Lease Law Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://lease-law-desk.pages.dev/",
+      "url": "https://lease-law-desk.pages.dev/korean_lease_law"
+    },
+    {
+      "name": "Registry Reader",
+      "source": "Open Agentic Web list",
+      "site": "https://registry-reader.pages.dev/",
+      "url": "https://registry-reader.pages.dev/registry_reader"
+    },
+    {
+      "name": "OpenWeb Trust & Discovery Hub",
+      "source": "Open Agentic Web list",
+      "site": "https://openweb-trust-hub-493778987621.us-central1.run.app/",
+      "url": "https://openweb-trust-hub-493778987621.us-central1.run.app/openweb_trust_hub"
     }
   ]
 }

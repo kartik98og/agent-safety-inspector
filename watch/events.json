@@ -1,5 +1,13 @@
 [
   {
+    "at": "2026-12-13T05:38:27.849Z",
+    "name": "Gatehouse",
+    "site": "https://zuhairhalawa.github.io/gatehouse/",
+    "url": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+    "since": "2026-12-12T14:36:34.924Z",
+    "summary": "4 instruction lines changed, 1 file changed"
+  },
+  {
     "at": "2026-12-12T10:33:47.515Z",
     "name": "Marrow Point Harbor Tours (Cognizant example)",
     "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/harbor_tours_agentified/marrow_point_harbor_tours",
