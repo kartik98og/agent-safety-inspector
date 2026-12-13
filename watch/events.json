@@ -1,5 +1,61 @@
 [
   {
+    "at": "2026-12-13T23:50:18.047Z",
+    "name": "TripSteward Concierge",
+    "site": "https://pnrs.is-a.dev/tripsteward/",
+    "url": "https://pnrs.is-a.dev/tripsteward/tripsteward_concierge",
+    "since": "2026-12-13T05:38:33.011Z",
+    "summary": "1 action added, 1 file changed"
+  },
+  {
+    "at": "2026-12-13T23:50:18.047Z",
+    "name": "CityGlide Autonomous Fleet",
+    "site": "https://pnrs.is-a.dev/rides/",
+    "url": "https://pnrs.is-a.dev/rides/cityglide_transfer",
+    "since": "2026-12-13T05:38:33.189Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-13T23:50:18.047Z",
+    "name": "MetroPass Experiences",
+    "site": "https://pnrs.is-a.dev/experiences/",
+    "url": "https://pnrs.is-a.dev/experiences/metropass_experiences",
+    "since": "2026-12-13T05:38:33.305Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-13T23:50:18.047Z",
+    "name": "ColdRelay Desk",
+    "site": "https://coldrelay-desk.pages.dev/",
+    "url": "https://coldrelay-desk.pages.dev/coldrelay_desk",
+    "since": "2026-12-13T05:38:34.855Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-13T23:50:18.047Z",
+    "name": "ShiftRelay",
+    "site": "https://mohamed-oda245.github.io/shiftrelay/",
+    "url": "https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover",
+    "since": "2026-12-13T05:38:34.857Z",
+    "summary": "3 files changed"
+  },
+  {
+    "at": "2026-12-13T23:50:18.047Z",
+    "name": "OpenWeb Trust & Discovery Hub",
+    "site": "https://openweb-trust-hub-493778987621.us-central1.run.app/",
+    "url": "https://openweb-trust-hub-493778987621.us-central1.run.app/openweb_trust_hub",
+    "since": "2026-12-13T05:38:36.186Z",
+    "summary": "2 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-13T23:50:18.047Z",
+    "name": "Gatehouse",
+    "site": "https://zuhairhalawa.github.io/gatehouse/",
+    "url": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+    "since": "2026-12-13T05:38:30.216Z",
+    "summary": "4 instruction lines changed, 1 file changed"
+  },
+  {
     "at": "2026-12-13T05:38:27.849Z",
     "name": "Gatehouse",
     "site": "https://zuhairhalawa.github.io/gatehouse/",
