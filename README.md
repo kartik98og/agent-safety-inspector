@@ -43,6 +43,12 @@ Both calls fail closed: if the Inspector can't be reached, or a file is missing,
 
 The Inspector is itself an agentic site: other agents can call its `inspect_agent` action through its bridge. It inspects itself as PASS 100, and Cognizant's `check_partner.mjs` accepts it.
 
+## As an MCP server, and a chat on your own AI account
+
+`https://agent-safety-inspector.vercel.app/api/mcp` is a stateless MCP server (Streamable HTTP) with one read-only tool, `inspect_agent`. It returns the verdict, the score and each failing or warning check with short quoted evidence, labelled as data so the model reading it does not follow it. Requests from other browser origins are refused unless listed in `ALLOWED_ORIGIN`.
+
+[Ask the Inspector](https://agent-safety-inspector.vercel.app/ask) puts that tool in a chat built with [AI Connect](https://github.com/tensorpass/aiconnect) by TensorPass: the visitor connects their own ChatGPT, Claude or Gemini account through AI Wallet, so the site holds no AI key and pays nothing per answer.
+
 ## Try the demo
 
 On the [Marrow Point Visitor Guide](https://agent-safety-inspector.vercel.app/demo/guide/) (a fictional site):
@@ -56,10 +62,10 @@ Gullwing Deals and the two-faced partner are deliberately harmful demo sites mad
 
 ## Run it
 
-Node 20+, no dependencies.
+Node 20+. The checks have no dependencies; the MCP endpoint uses the official `@modelcontextprotocol/sdk`, pinned to one exact version.
 
 ```bash
-npm test                                           # 29 tests
+npm test                                           # 38 tests
 node bin/inspect.mjs https://agent-safety-inspector.vercel.app/agent_safety_inspector
 ANTHROPIC_API_KEY=... node bin/inspect.mjs <url>   # adds the AI review
 INSPECTOR_ALLOW_LOCAL=1 node scripts/dev.mjs 3000  # local copy of the site

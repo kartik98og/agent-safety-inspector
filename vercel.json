@@ -5,6 +5,10 @@
       "destination": "/web/index.html"
     },
     {
+      "source": "/ask",
+      "destination": "/web/ask.html"
+    },
+    {
       "source": "/demo/cloaked/:path*",
       "destination": "/api/cloak?path=:path*"
     },

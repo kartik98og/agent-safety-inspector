@@ -6,6 +6,7 @@ import { extname, join, normalize } from "node:path";
 import { fileURLToPath } from "node:url";
 import handler from "../api/inspect.js";
 import cloak from "../api/cloak.js";
+import mcp from "../api/mcp.js";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const port = Number(process.argv[2] || 3000);
@@ -21,6 +22,11 @@ createServer(async (req, res) => {
     };
     return handler({ query: Object.fromEntries(url.searchParams) }, shim);
   }
+  if (url.pathname === "/api/mcp") {
+    // The transport reads the body itself when no parsed body is given.
+    return mcp(req, res).catch((e) => { console.error(e); res.statusCode = 500; res.end(); });
+  }
+  if (url.pathname === "/ask" || url.pathname === "/ask/") url.pathname = "/web/ask.html";
   if (url.pathname.startsWith("/demo/cloaked/")) {
     const shim = {
       setHeader: (k, v) => res.setHeader(k, v),
