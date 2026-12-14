@@ -770,6 +770,30 @@
       "source": "Open Agentic Web list",
       "site": "https://vipulgote1999.github.io/rera-saathi/",
       "url": "https://vipulgote1999.github.io/rera-saathi/rera_saathi"
+    },
+    {
+      "name": "MoMo Proof",
+      "source": "Open Agentic Web list",
+      "site": "https://momo-proof-oaw.vercel.app/",
+      "url": "https://momo-proof-oaw.vercel.app/momo_proof"
+    },
+    {
+      "name": "Demo Lender (Fictional)",
+      "source": "Open Agentic Web list",
+      "site": "https://demo-lender-oaw.vercel.app/",
+      "url": "https://demo-lender-oaw.vercel.app/demo_lender"
+    },
+    {
+      "name": "HydroGrid Open Agentic Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://hydrogrid-agentic-desk.vercel.app/",
+      "url": "https://hydrogrid-agentic-desk.vercel.app/hydrogrid"
+    },
+    {
+      "name": "AccordWeb",
+      "source": "Open Agentic Web list",
+      "site": "https://ayodejierioluwa.github.io/accordweb/",
+      "url": "https://ayodejierioluwa.github.io/accordweb/accord_guardian"
     }
   ]
 }

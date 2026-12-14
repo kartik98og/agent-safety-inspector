@@ -1,5 +1,45 @@
 [
   {
+    "at": "2026-12-14T17:29:08.502Z",
+    "name": "Rayo",
+    "site": "https://akshit9162.github.io/rayo/",
+    "url": "https://akshit9162.github.io/rayo/rayo",
+    "since": "2026-12-13T23:50:20.783Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-14T17:29:08.502Z",
+    "name": "PantryGuard Desk",
+    "site": "https://taffy92.github.io/pantryguard-desk/",
+    "url": "https://taffy92.github.io/pantryguard-desk/pantryguard_desk",
+    "since": "2026-12-13T23:50:31.294Z",
+    "summary": "1 action added, 1 file changed"
+  },
+  {
+    "at": "2026-12-14T17:29:08.502Z",
+    "name": "AdditiveAtlas",
+    "site": "https://taffy92.github.io/additive-atlas/",
+    "url": "https://taffy92.github.io/additive-atlas/additive_atlas",
+    "since": "2026-12-13T23:50:31.352Z",
+    "summary": "1 action added, 1 file changed"
+  },
+  {
+    "at": "2026-12-14T17:29:08.502Z",
+    "name": "SolarSense Desk",
+    "site": "https://taffy92.github.io/solarsense-desk/",
+    "url": "https://taffy92.github.io/solarsense-desk/solarsense_desk",
+    "since": "2026-12-13T23:50:32.168Z",
+    "summary": "1 action added, 1 file changed"
+  },
+  {
+    "at": "2026-12-14T17:29:08.502Z",
+    "name": "ShiftRelay",
+    "site": "https://mohamed-oda245.github.io/shiftrelay/",
+    "url": "https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover",
+    "since": "2026-12-13T23:50:34.182Z",
+    "summary": "10 instruction lines changed, 5 files changed"
+  },
+  {
     "at": "2026-12-13T23:50:18.047Z",
     "name": "TripSteward Concierge",
     "site": "https://pnrs.is-a.dev/tripsteward/",
