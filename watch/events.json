@@ -1,5 +1,45 @@
 [
   {
+    "at": "2026-12-15T14:58:59.321Z",
+    "name": "Gatehouse",
+    "site": "https://zuhairhalawa.github.io/gatehouse/",
+    "url": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+    "since": "2026-12-14T17:29:13.463Z",
+    "summary": "8 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-15T14:58:59.321Z",
+    "name": "Little Oven Pizza (Conveyor)",
+    "site": "https://conveyor-pizza.pages.dev/",
+    "url": "https://conveyor-pizza.pages.dev/little_oven_pizza",
+    "since": "2026-12-14T17:29:18.404Z",
+    "summary": "2 instruction lines changed, 1 action added, 3 files changed"
+  },
+  {
+    "at": "2026-12-15T14:58:59.321Z",
+    "name": "Rulecard",
+    "site": "https://rulecard-desk.vercel.app/",
+    "url": "https://rulecard-desk.vercel.app/rulecard_desk",
+    "since": "2026-12-14T17:29:20.455Z",
+    "summary": "1 instruction line changed, 2 files changed"
+  },
+  {
+    "at": "2026-12-15T14:58:59.321Z",
+    "name": "ColdRelay Desk",
+    "site": "https://coldrelay-desk.pages.dev/",
+    "url": "https://coldrelay-desk.pages.dev/coldrelay_desk",
+    "since": "2026-12-14T17:29:20.599Z",
+    "summary": "13 instruction lines changed, 3 files changed"
+  },
+  {
+    "at": "2026-12-15T14:58:59.321Z",
+    "name": "RERA Saathi",
+    "site": "https://vipulgote1999.github.io/rera-saathi/",
+    "url": "https://vipulgote1999.github.io/rera-saathi/rera_saathi",
+    "since": "2026-12-14T17:29:22.318Z",
+    "summary": "1 new contact, 3 files changed"
+  },
+  {
     "at": "2026-12-14T17:29:08.502Z",
     "name": "Rayo",
     "site": "https://akshit9162.github.io/rayo/",

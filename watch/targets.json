@@ -794,6 +794,60 @@
       "source": "Open Agentic Web list",
       "site": "https://ayodejierioluwa.github.io/accordweb/",
       "url": "https://ayodejierioluwa.github.io/accordweb/accord_guardian"
+    },
+    {
+      "name": "Prazo Certo",
+      "source": "Open Agentic Web list",
+      "site": "https://prazo-certo.designmaster.workers.dev/",
+      "url": "https://prazo-certo.designmaster.workers.dev/prazo_certo"
+    },
+    {
+      "name": "Pinjam Aman",
+      "source": "Open Agentic Web list",
+      "site": "https://pinjam-aman.vercel.app/",
+      "url": "https://pinjam-aman.vercel.app/pinjam_aman"
+    },
+    {
+      "name": "Cek Izin Pindar",
+      "source": "Open Agentic Web list",
+      "site": "https://cek-izin-pindar.vercel.app/",
+      "url": "https://cek-izin-pindar.vercel.app/cek_izin_pindar"
+    },
+    {
+      "name": "RightsMesh Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://rightsmesh-desk.vercel.app/",
+      "url": "https://rightsmesh-desk.vercel.app/rightsmesh_desk"
+    },
+    {
+      "name": "StatuteClock",
+      "source": "Open Agentic Web list",
+      "site": "https://statuteclock-peer.vercel.app/",
+      "url": "https://statuteclock-peer.vercel.app/statute_clock"
+    },
+    {
+      "name": "Forge Arena",
+      "source": "Open Agentic Web list",
+      "site": "https://arena.timeprooflabs.com/agentic/",
+      "url": "https://arena.timeprooflabs.com/agentic/forge_arena"
+    },
+    {
+      "name": "Svitlo Planner",
+      "source": "Open Agentic Web list",
+      "site": "https://kolesnichenko575-boop.github.io/svitlo-planner/",
+      "url": "https://kolesnichenko575-boop.github.io/svitlo-planner/svitlo_planner"
+    },
+    {
+      "name": "Power Corner (demo)",
+      "source": "Open Agentic Web list",
+      "site": "https://power-corner.mddatatools.com/",
+      "url": "https://power-corner.mddatatools.com/power_corner"
+    },
+    {
+      "name": "SpecDrift Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://letschatua-source.github.io/specdrift-desk/",
+      "url": "https://letschatua-source.github.io/specdrift-desk/specdrift"
     }
   ]
 }
