@@ -998,6 +998,12 @@
       "source": "Open Agentic Web list",
       "site": "https://partsloop.onrender.com/",
       "url": "https://partsloop.onrender.com/partsloop_network"
+    },
+    {
+      "name": "FloodVeya Open Agentic Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://floodveya-agentic-desk.vercel.app/",
+      "url": "https://floodveya-agentic-desk.vercel.app/floodveya"
     }
   ]
 }
