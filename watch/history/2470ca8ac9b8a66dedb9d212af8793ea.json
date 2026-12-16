@@ -1,0 +1,21 @@
+{
+  "target": "https://harbor.tororank.com/harbor_goods_agents",
+  "snapshots": [
+    {
+      "inspectedAt": "2026-12-16T09:12:40.894Z",
+      "verdict": "caution",
+      "score": 97,
+      "fingerprint": "f46482a38403fc168f123729b9c8a245f73182af68955378f75c36e81a947427",
+      "files": [
+        {
+          "url": "https://harbor.tororank.com/agent-manifest.json",
+          "sha256": "8898fd37ca401bddd07efe5aab0e14967f73f8e2cd7b7879b6f7677a13f3f4c6"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
+    }
+  ]
+}

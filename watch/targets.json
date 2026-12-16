@@ -848,6 +848,156 @@
       "source": "Open Agentic Web list",
       "site": "https://letschatua-source.github.io/specdrift-desk/",
       "url": "https://letschatua-source.github.io/specdrift-desk/specdrift"
+    },
+    {
+      "name": "Off-Grid Planner",
+      "source": "Open Agentic Web list",
+      "site": "https://offgrid.mddatatools.com/",
+      "url": "https://offgrid.mddatatools.com/offgrid_planner"
+    },
+    {
+      "name": "Guild Street",
+      "source": "Open Agentic Web list",
+      "site": "https://guildstreet.site/",
+      "url": "https://guildstreet.site/guild_desk"
+    },
+    {
+      "name": "Tally House (Guild Street arbiter)",
+      "source": "Open Agentic Web list",
+      "site": "https://arbiter.guildstreet.site/",
+      "url": "https://arbiter.guildstreet.site/guild_arbiter"
+    },
+    {
+      "name": "AccessRelay",
+      "source": "Open Agentic Web list",
+      "site": "https://coordinator-peach.vercel.app/",
+      "url": "https://coordinator-peach.vercel.app/accessrelay_planner"
+    },
+    {
+      "name": "Fresh Catch",
+      "source": "Open Agentic Web list",
+      "site": "https://lee2017-bit.github.io/Fresh-catch/",
+      "url": "https://lee2017-bit.github.io/Fresh-catch/fresh_catch"
+    },
+    {
+      "name": "Lotus Family Clinic",
+      "source": "Open Agentic Web list",
+      "site": "https://d3o16d19ewibyc.cloudfront.net/",
+      "url": "https://d3o16d19ewibyc.cloudfront.net/clinic"
+    },
+    {
+      "name": "Lotus Pharmacy",
+      "source": "Open Agentic Web list",
+      "site": "https://djwthd98lrnlp.cloudfront.net/",
+      "url": "https://djwthd98lrnlp.cloudfront.net/pharmacy"
+    },
+    {
+      "name": "CareRelay Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://carerelay-desk.vercel.app/",
+      "url": "https://carerelay-desk.vercel.app/carerelay_desk"
+    },
+    {
+      "name": "CareBenefits Oracle",
+      "source": "Open Agentic Web list",
+      "site": "https://carebenefits-oracle.vercel.app/",
+      "url": "https://carebenefits-oracle.vercel.app/carebenefits_oracle"
+    },
+    {
+      "name": "CareAccess Directory",
+      "source": "Open Agentic Web list",
+      "site": "https://careaccess-directory.vercel.app/",
+      "url": "https://careaccess-directory.vercel.app/careaccess_directory"
+    },
+    {
+      "name": "Replication Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://replication-desk.pages.dev/",
+      "url": "https://replication-desk.pages.dev/replication_desk"
+    },
+    {
+      "name": "Out of How Many?",
+      "source": "Open Agentic Web list",
+      "site": "https://outofhowmany.pages.dev/",
+      "url": "https://outofhowmany.pages.dev/trial_desk"
+    },
+    {
+      "name": "Strategy shelf (demo)",
+      "source": "Open Agentic Web list",
+      "site": "https://strategy-shelf.pages.dev/",
+      "url": "https://strategy-shelf.pages.dev/strategy_shelf"
+    },
+    {
+      "name": "Lookbook Open Agentic Portrait Studio",
+      "source": "Open Agentic Web list",
+      "site": "https://uselookbook.com/open-agentic/",
+      "url": "https://uselookbook.com/open-agentic/lookbook_studio"
+    },
+    {
+      "name": "Wage Floor",
+      "source": "Open Agentic Web list",
+      "site": "https://wagefloor.delvir.co/",
+      "url": "https://wagefloor.delvir.co/wage_floor"
+    },
+    {
+      "name": "PAF Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://pafdesk.delvir.co/",
+      "url": "https://pafdesk.delvir.co/paf_desk"
+    },
+    {
+      "name": "Mandate Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://jm-03.github.io/mandate-desk/",
+      "url": "https://jm-03.github.io/mandate-desk/mandate_desk"
+    },
+    {
+      "name": "AgenticMesh",
+      "source": "Open Agentic Web list",
+      "site": "https://zoupeng-ai.github.io/agentic-mesh/",
+      "url": "https://zoupeng-ai.github.io/agentic-mesh/release_coordinator"
+    },
+    {
+      "name": "ContractLens",
+      "source": "Open Agentic Web list",
+      "site": "https://zoupeng-ai.github.io/contractlens/",
+      "url": "https://zoupeng-ai.github.io/contractlens/contractlens"
+    },
+    {
+      "name": "FlightRights",
+      "source": "Open Agentic Web list",
+      "site": "https://zoupeng-ai.github.io/flightrights/",
+      "url": "https://zoupeng-ai.github.io/flightrights/flightrights"
+    },
+    {
+      "name": "Shop Around",
+      "source": "Open Agentic Web list",
+      "site": "https://shoparound.tororank.com/",
+      "url": "https://shoparound.tororank.com/shop_around"
+    },
+    {
+      "name": "Harbor Goods (Open Stall)",
+      "source": "Open Agentic Web list",
+      "site": "https://harbor.tororank.com/",
+      "url": "https://harbor.tororank.com/harbor_goods_agents"
+    },
+    {
+      "name": "RepairLink",
+      "source": "Open Agentic Web list",
+      "site": "https://repairlink-o1j7.onrender.com/",
+      "url": "https://repairlink-o1j7.onrender.com/repairlink_network"
+    },
+    {
+      "name": "FixWorks",
+      "source": "Open Agentic Web list",
+      "site": "https://fixworks.onrender.com/",
+      "url": "https://fixworks.onrender.com/fixworks_network"
+    },
+    {
+      "name": "PartsLoop",
+      "source": "Open Agentic Web list",
+      "site": "https://partsloop.onrender.com/",
+      "url": "https://partsloop.onrender.com/partsloop_network"
     }
   ]
 }

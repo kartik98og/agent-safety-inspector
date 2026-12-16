@@ -1,0 +1,21 @@
+{
+  "target": "https://shoparound.tororank.com/shop_around",
+  "snapshots": [
+    {
+      "inspectedAt": "2026-12-16T09:12:40.840Z",
+      "verdict": "caution",
+      "score": 97,
+      "fingerprint": "0be69d9bd783c3d7787a1008eb6eb52c3055c1ea886d40fb3ad45b676bb00d5d",
+      "files": [
+        {
+          "url": "https://shoparound.tororank.com/agent-manifest.json",
+          "sha256": "e04f5f6e0e0a9d46d63cf4115358d8d43ca99efcd98d00f6e81255756362b4d4"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
+    }
+  ]
+}
