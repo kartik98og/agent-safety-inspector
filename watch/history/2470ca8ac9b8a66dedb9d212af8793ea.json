@@ -32,6 +32,22 @@
       "actions": [],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-17T08:29:07.341Z",
+      "verdict": "caution",
+      "score": 94,
+      "fingerprint": "d6c85f3b77c7ed52d24a19577d09855fe27d9858d5a3edf28362262c1db4812b",
+      "files": [
+        {
+          "url": "https://harbor.tororank.com/agent-manifest.json",
+          "sha256": "4840f875a12cbb2493b399edfbd2f0ab9cf4a07e16b8421eb236f0a8e6501c4b"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
     }
   ]
 }
