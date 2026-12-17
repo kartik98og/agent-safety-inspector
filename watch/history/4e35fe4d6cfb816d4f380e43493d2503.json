@@ -48,6 +48,22 @@
       "actions": [],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-17T19:02:06.920Z",
+      "verdict": "caution",
+      "score": 94,
+      "fingerprint": "f34cca0a11d9a08e23e0e6567f522f7a46889d267ec997b4d122477f74635d67",
+      "files": [
+        {
+          "url": "https://shoparound.tororank.com/agent-manifest.json",
+          "sha256": "4598c166580ea38a894f6c2f3f306d98632892beeccdb3d6c4dd4e4a3b445a5d"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
     }
   ]
 }
