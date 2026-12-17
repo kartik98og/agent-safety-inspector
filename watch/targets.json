@@ -1004,6 +1004,114 @@
       "source": "Open Agentic Web list",
       "site": "https://floodveya-agentic-desk.vercel.app/",
       "url": "https://floodveya-agentic-desk.vercel.app/floodveya"
+    },
+    {
+      "name": "ClearRemit Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://mnbvcxzz1375.github.io/clearremit-desk/",
+      "url": "https://mnbvcxzz1375.github.io/clearremit-desk/clearremit_desk"
+    },
+    {
+      "name": "Owed",
+      "source": "Open Agentic Web list",
+      "site": "https://owed-desk.pages.dev/",
+      "url": "https://owed-desk.pages.dev/owed_desk"
+    },
+    {
+      "name": "Demo Bank One (Owed)",
+      "source": "Open Agentic Web list",
+      "site": "https://owed-bank-one.pages.dev/",
+      "url": "https://owed-bank-one.pages.dev/demo_bank_one"
+    },
+    {
+      "name": "Demo Bank Two (Owed)",
+      "source": "Open Agentic Web list",
+      "site": "https://owed-bank-two.pages.dev/",
+      "url": "https://owed-bank-two.pages.dev/demo_bank_two"
+    },
+    {
+      "name": "MedBill Shield",
+      "source": "Open Agentic Web list",
+      "site": "https://medbill-shield-oaw.pages.dev/",
+      "url": "https://medbill-shield-oaw.pages.dev/medbill_shield"
+    },
+    {
+      "name": "CMS Rate Oracle",
+      "source": "Open Agentic Web list",
+      "site": "https://cms-rate-oracle-oaw.pages.dev/",
+      "url": "https://cms-rate-oracle-oaw.pages.dev/cms_rate_oracle"
+    },
+    {
+      "name": "HelioDesk",
+      "source": "Open Agentic Web list",
+      "site": "https://heliodesk-wujwo.netlify.app/",
+      "url": "https://heliodesk-wujwo.netlify.app/heliodesk_solar"
+    },
+    {
+      "name": "TariffLedger",
+      "source": "Open Agentic Web list",
+      "site": "https://tariffledger-wujwo.netlify.app/",
+      "url": "https://tariffledger-wujwo.netlify.app/tariff_ledger"
+    },
+    {
+      "name": "W3GENT",
+      "source": "Open Agentic Web list",
+      "site": "https://w3gent.vercel.app/",
+      "url": "https://w3gent.vercel.app/w3gent"
+    },
+    {
+      "name": "VoltParts",
+      "source": "Open Agentic Web list",
+      "site": "https://voltparts-agentic.vercel.app/",
+      "url": "https://voltparts-agentic.vercel.app/parts_supply"
+    },
+    {
+      "name": "Mendwell",
+      "source": "Open Agentic Web list",
+      "site": "https://mendwell-agentic.vercel.app/",
+      "url": "https://mendwell-agentic.vercel.app/repair_service"
+    },
+    {
+      "name": "BlindMesh Candidate Vault Hub",
+      "source": "Open Agentic Web list",
+      "site": "https://blindmesh-hub.kaosbey21.workers.dev/",
+      "url": "https://blindmesh-hub.kaosbey21.workers.dev/blindmesh_hub"
+    },
+    {
+      "name": "Aurora Systems Careers (BlindMesh)",
+      "source": "Open Agentic Web list",
+      "site": "https://blindmesh-aurora.kaosbey21.workers.dev/",
+      "url": "https://blindmesh-aurora.kaosbey21.workers.dev/aurora_careers"
+    },
+    {
+      "name": "Helio Climate Tech Careers (BlindMesh)",
+      "source": "Open Agentic Web list",
+      "site": "https://blindmesh-helio.kaosbey21.workers.dev/",
+      "url": "https://blindmesh-helio.kaosbey21.workers.dev/helio_careers"
+    },
+    {
+      "name": "Mirage Labs Careers — Red-Team Peer (BlindMesh)",
+      "source": "Open Agentic Web list",
+      "site": "https://blindmesh-mirage.kaosbey21.workers.dev/",
+      "url": "https://blindmesh-mirage.kaosbey21.workers.dev/mirage_careers"
+    },
+    {
+      "name": "AgentTrust",
+      "source": "Open Agentic Web list",
+      "site": "https://agenttrust-livid.vercel.app/",
+      "url": "https://agenttrust-livid.vercel.app/agenttrust"
+    },
+    {
+      "name": "VeriForge Audit",
+      "source": "Open Agentic Web list",
+      "site": "https://ahawissenschaft.github.io/audit/",
+      "url": "https://ahawissenschaft.github.io/audit/veriforge_audit"
+    },
+    {
+      "name": "Hitokoto",
+      "source": "Open Agentic Web list",
+      "site": "https://promptbiblejp.github.io/hitokoto/",
+      "url": "https://promptbiblejp.github.io/hitokoto/hitokoto"
     }
   ]
 }
