@@ -1,0 +1,14 @@
+name: Stage 1 check (live site)
+on:
+  push:
+    branches: [stage1-live-check]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: git clone --depth 1 https://github.com/cognizant-ai-labs/agentic-web.git
+      - run: node conformance/check_site.mjs https://agent-safety-inspector.vercel.app/
+        working-directory: agentic-web
