@@ -298,6 +298,22 @@
       "actions": [],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-18T08:18:56.403Z",
+      "verdict": "caution",
+      "score": 94,
+      "fingerprint": "a93b914ac7bdb12642b9b515d65bf40663d77d368fa1cfbbbf8ecaf92fecb9a8",
+      "files": [
+        {
+          "url": "https://hydrogrid-agentic-desk.vercel.app/agent-manifest.json",
+          "sha256": "a7eb37444901bc72d7d1599595da6762659b22c108325a9884fd929d09520505"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
     }
   ]
 }

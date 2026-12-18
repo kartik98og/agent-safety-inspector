@@ -1,5 +1,109 @@
 [
   {
+    "at": "2026-12-18T08:18:47.518Z",
+    "name": "BEZEN Reader",
+    "site": "https://bezen-reader.netlify.app/",
+    "url": "https://bezen-reader.netlify.app/bezen_reader",
+    "since": "2026-12-17T23:39:01.324Z",
+    "summary": "1 instruction line changed, 1 action added, 3 files changed"
+  },
+  {
+    "at": "2026-12-18T08:18:47.518Z",
+    "name": "LicenseLedger",
+    "site": "https://kevin9327.github.io/license-ledger/",
+    "url": "https://kevin9327.github.io/license-ledger/license_ledger",
+    "since": "2026-12-17T23:39:02.699Z",
+    "summary": "7 actions removed, 1 file changed"
+  },
+  {
+    "at": "2026-12-18T08:18:47.518Z",
+    "name": "Lantern Lane",
+    "site": "https://jottuyhoa2-beep.github.io/night-market-agents/",
+    "url": "https://jottuyhoa2-beep.github.io/night-market-agents/lantern_lane_guide",
+    "since": "2026-12-17T23:39:02.588Z",
+    "summary": "2 files changed"
+  },
+  {
+    "at": "2026-12-18T08:18:47.518Z",
+    "name": "One Notice",
+    "site": "https://one-notice.sweet-mode-34ca.workers.dev/",
+    "url": "https://one-notice.sweet-mode-34ca.workers.dev/one_notice",
+    "since": "2026-12-17T23:39:05.489Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-18T08:18:47.518Z",
+    "name": "Conveyor Courier",
+    "site": "https://conveyor-courier.pages.dev/",
+    "url": "https://conveyor-courier.pages.dev/courier_dispatch",
+    "since": "2026-12-17T23:39:06.327Z",
+    "summary": "2 files changed"
+  },
+  {
+    "at": "2026-12-18T08:18:47.518Z",
+    "name": "ShiftRelay",
+    "site": "https://mohamed-oda245.github.io/shiftrelay/",
+    "url": "https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover",
+    "since": "2026-12-17T23:39:07.335Z",
+    "summary": "2 instruction lines changed, 2 files changed"
+  },
+  {
+    "at": "2026-12-18T08:18:47.518Z",
+    "name": "RightsMesh Desk",
+    "site": "https://rightsmesh-desk.vercel.app/",
+    "url": "https://rightsmesh-desk.vercel.app/rightsmesh_desk",
+    "since": "2026-12-17T23:39:07.990Z",
+    "summary": "1 instruction line changed, 1 action added, 3 files changed"
+  },
+  {
+    "at": "2026-12-18T08:18:47.518Z",
+    "name": "StatuteClock",
+    "site": "https://statuteclock-peer.vercel.app/",
+    "url": "https://statuteclock-peer.vercel.app/statute_clock",
+    "since": "2026-12-17T23:39:07.917Z",
+    "summary": "1 instruction line changed, 3 files changed"
+  },
+  {
+    "at": "2026-12-18T08:18:47.518Z",
+    "name": "Lotus Family Clinic",
+    "site": "https://d3o16d19ewibyc.cloudfront.net/",
+    "url": "https://d3o16d19ewibyc.cloudfront.net/clinic",
+    "since": "2026-12-17T23:39:08.328Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-18T08:18:47.518Z",
+    "name": "Fresh Catch",
+    "site": "https://lee2017-bit.github.io/Fresh-catch/",
+    "url": "https://lee2017-bit.github.io/Fresh-catch/fresh_catch",
+    "since": "2026-12-17T23:39:08.448Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-18T08:18:47.518Z",
+    "name": "Lotus Pharmacy",
+    "site": "https://djwthd98lrnlp.cloudfront.net/",
+    "url": "https://djwthd98lrnlp.cloudfront.net/pharmacy",
+    "since": "2026-12-17T23:39:08.314Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-18T08:18:47.518Z",
+    "name": "VoltParts",
+    "site": "https://voltparts-agentic.vercel.app/",
+    "url": "https://voltparts-agentic.vercel.app/parts_supply",
+    "since": "2026-12-17T23:39:10.337Z",
+    "summary": "4 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-18T08:18:47.518Z",
+    "name": "W3GENT",
+    "site": "https://w3gent.vercel.app/",
+    "url": "https://w3gent.vercel.app/w3gent",
+    "since": "2026-12-17T23:39:10.303Z",
+    "summary": "8 instruction lines changed, 1 file changed"
+  },
+  {
     "at": "2026-12-17T19:01:55.491Z",
     "name": "Rayo",
     "site": "https://akshit9162.github.io/rayo/",
