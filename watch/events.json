@@ -1,5 +1,93 @@
 [
   {
+    "at": "2026-12-18T18:57:16.400Z",
+    "name": "Gatehouse",
+    "site": "https://zuhairhalawa.github.io/gatehouse/",
+    "url": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+    "since": "2026-12-18T08:18:51.008Z",
+    "summary": "18 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-18T18:57:16.400Z",
+    "name": "LicenseLedger",
+    "site": "https://kevin9327.github.io/license-ledger/",
+    "url": "https://kevin9327.github.io/license-ledger/license_ledger",
+    "since": "2026-12-18T08:18:50.911Z",
+    "summary": "7 actions added, 1 file changed"
+  },
+  {
+    "at": "2026-12-18T18:57:16.400Z",
+    "name": "CommonTable official creditors desk",
+    "site": "https://commontable-occ.pages.dev/",
+    "url": "https://commontable-occ.pages.dev/occ_desk",
+    "since": "2026-12-18T08:18:52.343Z",
+    "summary": "4 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-18T18:57:16.400Z",
+    "name": "CommonTable bondholders desk",
+    "site": "https://commontable-bondholders.pages.dev/",
+    "url": "https://commontable-bondholders.pages.dev/bondholders_desk",
+    "since": "2026-12-18T08:18:52.572Z",
+    "summary": "4 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-18T18:57:16.400Z",
+    "name": "CommonTable IMF desk",
+    "site": "https://commontable-imf.pages.dev/",
+    "url": "https://commontable-imf.pages.dev/imf_desk",
+    "since": "2026-12-18T08:18:52.659Z",
+    "summary": "4 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-18T18:57:16.400Z",
+    "name": "CommonTable Ethiopia desk",
+    "site": "https://commontable-ethiopia.pages.dev/",
+    "url": "https://commontable-ethiopia.pages.dev/ministry_desk",
+    "since": "2026-12-18T08:18:52.626Z",
+    "summary": "4 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-18T18:57:16.400Z",
+    "name": "ShiftRelay",
+    "site": "https://mohamed-oda245.github.io/shiftrelay/",
+    "url": "https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover",
+    "since": "2026-12-18T08:18:55.992Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-18T18:57:16.400Z",
+    "name": "Lotus Family Clinic",
+    "site": "https://d3o16d19ewibyc.cloudfront.net/",
+    "url": "https://d3o16d19ewibyc.cloudfront.net/clinic",
+    "since": "2026-12-18T08:18:57.650Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-18T18:57:16.400Z",
+    "name": "Lotus Pharmacy",
+    "site": "https://djwthd98lrnlp.cloudfront.net/",
+    "url": "https://djwthd98lrnlp.cloudfront.net/pharmacy",
+    "since": "2026-12-18T08:18:57.777Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-18T18:57:16.400Z",
+    "name": "Shop Around",
+    "site": "https://shoparound.tororank.com/",
+    "url": "https://shoparound.tororank.com/shop_around",
+    "since": "2026-12-18T08:18:58.244Z",
+    "summary": "3 actions added, 3 new contacts, 4 files changed"
+  },
+  {
+    "at": "2026-12-18T18:57:16.400Z",
+    "name": "Harbor Goods (Open Stall)",
+    "site": "https://harbor.tororank.com/",
+    "url": "https://harbor.tororank.com/harbor_goods_agents",
+    "since": "2026-12-18T08:18:58.436Z",
+    "summary": "7 actions added, 6 files changed"
+  },
+  {
     "at": "2026-12-18T08:18:47.518Z",
     "name": "BEZEN Reader",
     "site": "https://bezen-reader.netlify.app/",
