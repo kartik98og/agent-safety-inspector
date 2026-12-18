@@ -1112,6 +1112,30 @@
       "source": "Open Agentic Web list",
       "site": "https://promptbiblejp.github.io/hitokoto/",
       "url": "https://promptbiblejp.github.io/hitokoto/hitokoto"
+    },
+    {
+      "name": "Memory Court",
+      "source": "Open Agentic Web list",
+      "site": "https://aaaa255.github.io/memory-court/",
+      "url": "https://aaaa255.github.io/memory-court/memory_court"
+    },
+    {
+      "name": "Upstream",
+      "source": "Open Agentic Web list",
+      "site": "https://brandosabatini.github.io/upstream-agent/",
+      "url": "https://brandosabatini.github.io/upstream-agent/upstream_status"
+    },
+    {
+      "name": "ShambaLink",
+      "source": "Open Agentic Web list",
+      "site": "https://shambalink.codewitheugene.top/",
+      "url": "https://shambalink.codewitheugene.top/shambalink"
+    },
+    {
+      "name": "SciLab 12",
+      "source": "Open Agentic Web list",
+      "site": "https://scilab-12-368646961693.asia-southeast1.run.app/",
+      "url": "https://scilab-12-368646961693.asia-southeast1.run.app/agents/scilab12"
     }
   ]
 }
