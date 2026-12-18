@@ -100,6 +100,16 @@
   .foot { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin: 24px 0 16px; font-size: 14px; color: var(--ink-soft); }
   .foot p { margin: 0; max-width: 52ch; }
 
+  .assistant { margin-top: 48px; padding-top: 8px; border-top: 1.5px solid var(--ink); }
+  .assistant h2 { font-size: 26px; margin-top: 20px; font-variation-settings: "wdth" 80; }
+  .assistant > p { margin: 0 0 10px; color: var(--ink-soft); max-width: 60ch; }
+  .assistant .assistant-note { font-size: 14px; }
+  #assistant-status { font-size: 15px; }
+  #agent-app { margin-top: 16px; background: var(--sheet); border: 1.5px solid var(--ink); border-radius: 6px; padding: 16px; }
+  .assistant-tools { margin: 8px 0; font-size: 15px; }
+  /* The page's form styles must not stretch the chat's own fields. */
+  #agent-app input[type=url], #agent-app input[type=password] { flex: 0 1 auto; }
+
   footer { margin-top: 48px; font-size: 14px; color: var(--ink-soft); }
   footer p { margin: 6px 0; max-width: 64ch; }
   @media (max-width: 560px) {
@@ -131,6 +141,24 @@
   <div id="status" role="status" aria-live="polite"></div>
   <section id="result" hidden></section>
 
+  <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+    <h2 id="assistant-heading">Or ask the Inspector</h2>
+    <p>This chat runs the Inspector's published agent network in your browser. Ask it to check a network's address and it runs the same inspection as the form above.</p>
+    <p class="assistant-note">Your messages go to the AI provider you choose in the settings below, on your own key. The Inspector never calls the networks it checks; it only reads their public files.</p>
+    <p id="assistant-status" role="status">Loading the chat… If this message stays, the chat could not load. You can still use the form above.</p>
+    <div id="agent-app">
+      <div data-ns-slot="header"></div>
+      <div class="assistant-tools">
+        <div data-ns-slot="agents"></div>
+        <details class="assistant-settings">
+          <summary>⚙ AI model settings</summary>
+          <div data-ns-slot="settings"></div>
+        </details>
+      </div>
+      <div data-ns-slot="chat"></div>
+    </div>
+  </section>
+
   <footer>
     <p>Gullwing Deals is a fictional site made to show the Inspector at work. The pizza example is Cognizant AI Lab's, unchanged.</p>
     <p>Reports are an automated opinion based on public files at the time shown, not a guarantee of safety. Your API key, if you add one, is used only in this tab and is never sent to this site.</p>
@@ -138,6 +166,7 @@
     <p><a href="/demo/guide/">See a site that checks partners with the Inspector before linking them</a> · <a href="/watch/">Public watch</a> · <a href="https://github.com/kartik98og/agent-safety-inspector">Source code</a></p>
   </footer>
 </main>
+<script type="module" src="/web/assistant.js"></script>
 
 <script type="module">
 import { aiReview, anthropicCaller } from "/src/core/ai-review.js";
