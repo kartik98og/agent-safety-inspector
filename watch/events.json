@@ -1,5 +1,45 @@
 [
   {
+    "at": "2026-12-19T14:13:55.739Z",
+    "name": "Agent Porter",
+    "site": "https://agent-porter-site.vercel.app/",
+    "url": "https://agent-porter-site.vercel.app/agent_porter",
+    "since": "2026-12-19T07:57:11.692Z",
+    "summary": "6 instruction lines changed, 1 action added, 1 new contact, 3 files changed"
+  },
+  {
+    "at": "2026-12-19T14:13:55.739Z",
+    "name": "RightsMesh Desk",
+    "site": "https://rightsmesh-desk.vercel.app/",
+    "url": "https://rightsmesh-desk.vercel.app/rightsmesh_desk",
+    "since": "2026-12-19T07:57:16.148Z",
+    "summary": "2 instruction lines changed, 1 new contact, 3 files changed"
+  },
+  {
+    "at": "2026-12-19T14:13:55.739Z",
+    "name": "StatuteClock",
+    "site": "https://statuteclock-peer.vercel.app/",
+    "url": "https://statuteclock-peer.vercel.app/statute_clock",
+    "since": "2026-12-19T07:57:16.189Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-19T14:13:55.739Z",
+    "name": "Shop Around",
+    "site": "https://shoparound.tororank.com/",
+    "url": "https://shoparound.tororank.com/shop_around",
+    "since": "2026-12-19T07:57:19.058Z",
+    "summary": "12 instruction lines changed, 4 files changed"
+  },
+  {
+    "at": "2026-12-19T14:13:55.739Z",
+    "name": "VeriForge Audit",
+    "site": "https://ahawissenschaft.github.io/audit/",
+    "url": "https://ahawissenschaft.github.io/audit/veriforge_audit",
+    "since": "2026-12-19T07:57:20.722Z",
+    "summary": "1 file changed"
+  },
+  {
     "at": "2026-12-19T07:57:05.280Z",
     "name": "Gatehouse",
     "site": "https://zuhairhalawa.github.io/gatehouse/",
