@@ -1751,6 +1751,22 @@
         }
       ],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-19T23:03:49.129Z",
+      "verdict": "caution",
+      "score": 94,
+      "fingerprint": "30c18b45a7ea5fcd3d143920470272aa5ae06184177aae8fe4fd3728ee467fb6",
+      "files": [
+        {
+          "url": "https://webinstudio-plugins.github.io/recalldesk/agent-manifest.json",
+          "sha256": "70d613e3acfba24fd2876fcbacaf639e1e111ef4d54baf70761c47673f37d6a3"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
     }
   ]
 }

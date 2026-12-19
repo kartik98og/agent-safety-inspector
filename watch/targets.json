@@ -1160,6 +1160,72 @@
       "source": "Open Agentic Web list",
       "site": "https://coastal-depot.pages.dev/",
       "url": "https://coastal-depot.pages.dev/coastal_depot"
+    },
+    {
+      "name": "OCTOPUS Chaos Lab",
+      "source": "Open Agentic Web list",
+      "site": "https://ari-octopus.github.io/octopus-chaos-lab/",
+      "url": "https://ari-octopus.github.io/octopus-chaos-lab/octopus_chaos_lab"
+    },
+    {
+      "name": "Ask the Sender",
+      "source": "Open Agentic Web list",
+      "site": "https://ask-the-sender.github.io/",
+      "url": "https://ask-the-sender.github.io/ask_the_sender"
+    },
+    {
+      "name": "Marrow Point Parcel",
+      "source": "Open Agentic Web list",
+      "site": "https://marrow-point-parcel.github.io/",
+      "url": "https://marrow-point-parcel.github.io/parcel_desk"
+    },
+    {
+      "name": "Marrow Point Savings",
+      "source": "Open Agentic Web list",
+      "site": "https://marrow-point-savings.github.io/",
+      "url": "https://marrow-point-savings.github.io/savings_desk"
+    },
+    {
+      "name": "Somali Opportunity Network",
+      "source": "Open Agentic Web list",
+      "site": "https://somali-opportunity-network.pages.dev/",
+      "url": "https://somali-opportunity-network.pages.dev/somali_opportunity_network"
+    },
+    {
+      "name": "FairRelay Coordinator Hub",
+      "source": "Open Agentic Web list",
+      "site": "https://fairrelay-hub.pages.dev/",
+      "url": "https://fairrelay-hub.pages.dev/fairrelay_hub"
+    },
+    {
+      "name": "FairRelay Pareto Arbiter",
+      "source": "Open Agentic Web list",
+      "site": "https://fairrelay-arbiter.pages.dev/",
+      "url": "https://fairrelay-arbiter.pages.dev/fair_arbiter"
+    },
+    {
+      "name": "Mercy Community Clinic (FairRelay)",
+      "source": "Open Agentic Web list",
+      "site": "https://fairrelay-clinic.pages.dev/",
+      "url": "https://fairrelay-clinic.pages.dev/mercy_clinic"
+    },
+    {
+      "name": "Harbor Aid Co-op (FairRelay)",
+      "source": "Open Agentic Web list",
+      "site": "https://fairrelay-coop.pages.dev/",
+      "url": "https://fairrelay-coop.pages.dev/harbor_coop"
+    },
+    {
+      "name": "Nijama? (நிஜமா?)",
+      "source": "Open Agentic Web list",
+      "site": "https://nijama.tnjobs.site/",
+      "url": "https://nijama.tnjobs.site/nijama"
+    },
+    {
+      "name": "TNJobs Pay",
+      "source": "Open Agentic Web list",
+      "site": "https://pay.tnjobs.site/",
+      "url": "https://pay.tnjobs.site/tnjobs_pay"
     }
   ]
 }

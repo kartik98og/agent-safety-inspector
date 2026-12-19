@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-19T23:03:42.240Z",
+    "name": "RecallDesk",
+    "site": "https://webinstudio-plugins.github.io/recalldesk/",
+    "url": "https://webinstudio-plugins.github.io/recalldesk/recall_desk",
+    "since": "2026-12-19T18:29:26.003Z",
+    "summary": "6 files changed"
+  },
+  {
+    "at": "2026-12-19T23:03:42.240Z",
+    "name": "Webin Agentic Intel Hub",
+    "site": "https://webinstudio-plugins.github.io/webin-agentic-web-hub/",
+    "url": "https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub",
+    "since": "2026-12-19T18:29:28.430Z",
+    "summary": "12 actions removed, 6 files changed"
+  },
+  {
     "at": "2026-12-19T18:29:21.741Z",
     "name": "StatuteClock",
     "site": "https://statuteclock-peer.vercel.app/",
