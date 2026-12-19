@@ -1,5 +1,61 @@
 [
   {
+    "at": "2026-12-19T07:57:05.280Z",
+    "name": "Gatehouse",
+    "site": "https://zuhairhalawa.github.io/gatehouse/",
+    "url": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+    "since": "2026-12-18T23:43:33.430Z",
+    "summary": "4 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-19T07:57:05.280Z",
+    "name": "Conveyor Courier",
+    "site": "https://conveyor-courier.pages.dev/",
+    "url": "https://conveyor-courier.pages.dev/courier_dispatch",
+    "since": "2026-12-18T23:43:37.585Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-19T07:57:05.280Z",
+    "name": "Little Oven Pizza (Conveyor)",
+    "site": "https://conveyor-pizza.pages.dev/",
+    "url": "https://conveyor-pizza.pages.dev/little_oven_pizza",
+    "since": "2026-12-18T23:43:37.506Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-19T07:57:05.280Z",
+    "name": "Fresh Catch",
+    "site": "https://lee2017-bit.github.io/Fresh-catch/",
+    "url": "https://lee2017-bit.github.io/Fresh-catch/fresh_catch",
+    "since": "2026-12-18T23:43:41.909Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-19T07:57:05.280Z",
+    "name": "VoltParts",
+    "site": "https://voltparts-agentic.vercel.app/",
+    "url": "https://voltparts-agentic.vercel.app/parts_supply",
+    "since": "2026-12-18T23:43:44.495Z",
+    "summary": "1 instruction line changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-19T07:57:05.280Z",
+    "name": "Mendwell",
+    "site": "https://mendwell-agentic.vercel.app/",
+    "url": "https://mendwell-agentic.vercel.app/repair_service",
+    "since": "2026-12-18T23:43:44.603Z",
+    "summary": "1 instruction line changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-19T07:57:05.280Z",
+    "name": "W3GENT",
+    "site": "https://w3gent.vercel.app/",
+    "url": "https://w3gent.vercel.app/w3gent",
+    "since": "2026-12-18T23:43:44.252Z",
+    "summary": "1 instruction line changed, 1 file changed"
+  },
+  {
     "at": "2026-12-18T18:57:16.400Z",
     "name": "Gatehouse",
     "site": "https://zuhairhalawa.github.io/gatehouse/",

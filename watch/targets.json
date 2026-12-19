@@ -1136,6 +1136,30 @@
       "source": "Open Agentic Web list",
       "site": "https://scilab-12-368646961693.asia-southeast1.run.app/",
       "url": "https://scilab-12-368646961693.asia-southeast1.run.app/agents/scilab12"
+    },
+    {
+      "name": "SokoRelay Procurement Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://sokorelay.pages.dev/",
+      "url": "https://sokorelay.pages.dev/soko_buyer"
+    },
+    {
+      "name": "Mzigo Price Oracle",
+      "source": "Open Agentic Web list",
+      "site": "https://mzigo-oracle.pages.dev/",
+      "url": "https://mzigo-oracle.pages.dev/mzigo_oracle"
+    },
+    {
+      "name": "Rift Valley Grain & Livestock Co-op",
+      "source": "Open Agentic Web list",
+      "site": "https://rift-coop.pages.dev/",
+      "url": "https://rift-coop.pages.dev/rift_coop"
+    },
+    {
+      "name": "Coastal & ASAL Supply Depot",
+      "source": "Open Agentic Web list",
+      "site": "https://coastal-depot.pages.dev/",
+      "url": "https://coastal-depot.pages.dev/coastal_depot"
     }
   ]
 }
