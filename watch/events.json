@@ -1,5 +1,45 @@
 [
   {
+    "at": "2026-12-19T18:29:21.741Z",
+    "name": "StatuteClock",
+    "site": "https://statuteclock-peer.vercel.app/",
+    "url": "https://statuteclock-peer.vercel.app/statute_clock",
+    "since": "2026-12-19T14:14:06.711Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-19T18:29:21.741Z",
+    "name": "RightsMesh Desk",
+    "site": "https://rightsmesh-desk.vercel.app/",
+    "url": "https://rightsmesh-desk.vercel.app/rightsmesh_desk",
+    "since": "2026-12-19T14:14:06.838Z",
+    "summary": "1 instruction line changed, 3 files changed"
+  },
+  {
+    "at": "2026-12-19T18:29:21.741Z",
+    "name": "Lookbook Open Agentic Portrait Studio",
+    "site": "https://uselookbook.com/open-agentic/",
+    "url": "https://uselookbook.com/open-agentic/lookbook_studio",
+    "since": "2026-12-19T14:14:07.494Z",
+    "summary": "6 files changed"
+  },
+  {
+    "at": "2026-12-19T18:29:21.741Z",
+    "name": "CMS Rate Oracle",
+    "site": "https://cms-rate-oracle-oaw.pages.dev/",
+    "url": "https://cms-rate-oracle-oaw.pages.dev/cms_rate_oracle",
+    "since": "2026-12-19T14:14:08.540Z",
+    "summary": "4 instruction lines changed, 2 files changed"
+  },
+  {
+    "at": "2026-12-19T18:29:21.741Z",
+    "name": "MedBill Shield",
+    "site": "https://medbill-shield-oaw.pages.dev/",
+    "url": "https://medbill-shield-oaw.pages.dev/medbill_shield",
+    "since": "2026-12-19T14:14:08.430Z",
+    "summary": "6 instruction lines changed, 1 file changed"
+  },
+  {
     "at": "2026-12-19T14:13:55.739Z",
     "name": "Agent Porter",
     "site": "https://agent-porter-site.vercel.app/",

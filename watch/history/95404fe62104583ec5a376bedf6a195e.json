@@ -682,6 +682,73 @@
       ],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-19T18:29:32.292Z",
+      "verdict": "pass",
+      "score": 100,
+      "fingerprint": "19dce96146cbe7d7a1b27485b8c9ddfff3363e6653d96b0611e666b58d6fad79",
+      "files": [
+        {
+          "url": "https://ahawissenschaft.github.io/audit/agent-manifest.json",
+          "sha256": "6760daf3af66eb2c5db2a952871b18078300f83450f997398ed75572f87b89a7"
+        },
+        {
+          "url": "https://ahawissenschaft.github.io/audit/bridge/agent-manifest.json",
+          "sha256": "802349219eb9ba76df96160a5be88d51d46cc9b3e570f3515386f9a97dd6e273"
+        },
+        {
+          "url": "https://ahawissenschaft.github.io/audit/bridge/bridge-actions.js",
+          "sha256": "265ce15abdaba273678a3044d56cbe6291cb7b312ea16e825a337db884b997f4"
+        },
+        {
+          "url": "https://ahawissenschaft.github.io/audit/links.json",
+          "sha256": "cb884741e0f2ddef65e8347f3aa461e58562fbc664c3ec6089e1716eaebb283c"
+        },
+        {
+          "url": "https://ahawissenschaft.github.io/audit/site-actions.js",
+          "sha256": "b01d4f7c2aa9559559fc8c32b21fda2e36b598f9a72e041424548e0371407364"
+        },
+        {
+          "url": "https://ahawissenschaft.github.io/audit/veriforge_audit.network.json",
+          "sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368"
+        }
+      ],
+      "agents": [],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "get_audit_catalog",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "recommend_audit_package",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "prepare_booking_reference",
+          "effect": "write",
+          "callers": null
+        },
+        {
+          "scope": "bridge",
+          "name": "get_audit_catalog",
+          "effect": "read",
+          "callers": "BridgeActions.EVERY_SITE"
+        },
+        {
+          "scope": "bridge",
+          "name": "recommend_audit_package",
+          "effect": "read",
+          "callers": "BridgeActions.EVERY_SITE"
+        }
+      ],
+      "reach": [],
+      "failing": []
     }
   ]
 }
