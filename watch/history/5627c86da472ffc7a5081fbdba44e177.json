@@ -3754,6 +3754,22 @@
       "actions": [],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-20T08:13:18.782Z",
+      "verdict": "caution",
+      "score": 97,
+      "fingerprint": "92b5510084d88fcec7739988a0df22acf9e136cc2f9fbf76348ffa153d2d6a11",
+      "files": [
+        {
+          "url": "https://webinstudio-plugins.github.io/webin-agentic-web-hub/agent-manifest.json",
+          "sha256": "70d613e3acfba24fd2876fcbacaf639e1e111ef4d54baf70761c47673f37d6a3"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
     }
   ]
 }
