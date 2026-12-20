@@ -304,6 +304,22 @@
       "actions": [],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-20T14:35:21.562Z",
+      "verdict": "caution",
+      "score": 94,
+      "fingerprint": "14051e236d30d01df605118b97d8a19d5a8b20c318e88996aca7047e7d365db4",
+      "files": [
+        {
+          "url": "https://spare-hours-agent.vercel.app/agent-manifest.json",
+          "sha256": "62a2043fa0f099445261b163dbbe0183c9a973ded144db554003c2a44139e0d2"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
     }
   ]
 }
