@@ -1226,6 +1226,126 @@
       "source": "Open Agentic Web list",
       "site": "https://pay.tnjobs.site/",
       "url": "https://pay.tnjobs.site/tnjobs_pay"
+    },
+    {
+      "name": "ReleaseSignal",
+      "source": "Open Agentic Web list",
+      "site": "https://releasesignal.ysangy.workers.dev/",
+      "url": "https://releasesignal.ysangy.workers.dev/release_signal"
+    },
+    {
+      "name": "Open Web Colosseum",
+      "source": "Open Agentic Web list",
+      "site": "https://open-web-colosseum.vercel.app/",
+      "url": "https://open-web-colosseum.vercel.app/colosseum_arena"
+    },
+    {
+      "name": "Apex Supply",
+      "source": "Open Agentic Web list",
+      "site": "https://owc-apex-supply.vercel.app/",
+      "url": "https://owc-apex-supply.vercel.app/apex_supply"
+    },
+    {
+      "name": "Velvet Broker",
+      "source": "Open Agentic Web list",
+      "site": "https://owc-velvet-broker.vercel.app/",
+      "url": "https://owc-velvet-broker.vercel.app/velvet_broker"
+    },
+    {
+      "name": "Ironclad Vault",
+      "source": "Open Agentic Web list",
+      "site": "https://owc-ironclad-vault.vercel.app/",
+      "url": "https://owc-ironclad-vault.vercel.app/ironclad_vault"
+    },
+    {
+      "name": "LocalRig Studio",
+      "source": "Open Agentic Web list",
+      "site": "https://localrig-studio.vercel.app/",
+      "url": "https://localrig-studio.vercel.app/localrig_studio"
+    },
+    {
+      "name": "ModelSpec Atlas",
+      "source": "Open Agentic Web list",
+      "site": "https://modelspec-atlas.vercel.app/",
+      "url": "https://modelspec-atlas.vercel.app/modelspec_atlas"
+    },
+    {
+      "name": "DiodeLedger + KeyDiode",
+      "source": "Open Agentic Web list",
+      "site": "https://diodeledger.pages.dev/",
+      "url": "https://diodeledger.pages.dev/diode_ledger"
+    },
+    {
+      "name": "Harbor Supply Industrial Parts (DiodeLedger Peer)",
+      "source": "Open Agentic Web list",
+      "site": "https://harbor-supply-peer.pages.dev/",
+      "url": "https://harbor-supply-peer.pages.dev/harbor_supply"
+    },
+    {
+      "name": "Rogue Vendor Red-Team Testbed (DiodeLedger Peer)",
+      "source": "Open Agentic Web list",
+      "site": "https://rogue-vendor-peer.pages.dev/",
+      "url": "https://rogue-vendor-peer.pages.dev/rogue_vendor_testbed"
+    },
+    {
+      "name": "Firm Offer",
+      "source": "Open Agentic Web list",
+      "site": "https://firm-offer.pages.dev/",
+      "url": "https://firm-offer.pages.dev/firm_offer_desk"
+    },
+    {
+      "name": "Volta Audio (Firm Offer)",
+      "source": "Open Agentic Web list",
+      "site": "https://voltaudio-shop.pages.dev/",
+      "url": "https://voltaudio-shop.pages.dev/volta_audio"
+    },
+    {
+      "name": "Northbeam Electronics (Firm Offer)",
+      "source": "Open Agentic Web list",
+      "site": "https://northbeam-electronics.pages.dev/",
+      "url": "https://northbeam-electronics.pages.dev/northbeam_electronics"
+    },
+    {
+      "name": "Corner Gadget (Firm Offer)",
+      "source": "Open Agentic Web list",
+      "site": "https://cornergadget-shop.pages.dev/",
+      "url": "https://cornergadget-shop.pages.dev/corner_gadget"
+    },
+    {
+      "name": "YourOwnAuto",
+      "source": "Open Agentic Web list",
+      "site": "https://youownauto.vercel.app/",
+      "url": "https://youownauto.vercel.app/carproof_concierge"
+    },
+    {
+      "name": "YourOwnAuto NHTSA Audit Node",
+      "source": "Open Agentic Web list",
+      "site": "https://youownauto-audit.vercel.app/",
+      "url": "https://youownauto-audit.vercel.app/carproof_audit_node"
+    },
+    {
+      "name": "Sow Clock",
+      "source": "Open Agentic Web list",
+      "site": "https://wbavon.github.io/sow-clock/",
+      "url": "https://wbavon.github.io/sow-clock/sow_clock"
+    },
+    {
+      "name": "Wren & Ash",
+      "source": "Open Agentic Web list",
+      "site": "https://porden-merchant.vercel.app/",
+      "url": "https://porden-merchant.vercel.app/merchant"
+    },
+    {
+      "name": "Redwharf Couriers",
+      "source": "Open Agentic Web list",
+      "site": "https://porden-courier.vercel.app/",
+      "url": "https://porden-courier.vercel.app/courier"
+    },
+    {
+      "name": "Enque",
+      "source": "Open Agentic Web list",
+      "site": "https://enque.live/demo",
+      "url": "https://enque.live/enque"
     }
   ]
 }
