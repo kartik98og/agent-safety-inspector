@@ -127,6 +127,133 @@
       ],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-21T22:05:54.448Z",
+      "verdict": "caution",
+      "score": 97,
+      "fingerprint": "7aab99550c76ef8e77cc9191768a5bf1032e998ffead036098e63c76ed24f8b0",
+      "files": [
+        {
+          "url": "https://owc-ironclad-vault.vercel.app/agent-manifest.json",
+          "sha256": "799d0c67ec33154390f08d8dbc88d9508a578cbbe8e7ef68819fac6e502a55ec"
+        },
+        {
+          "url": "https://owc-ironclad-vault.vercel.app/bridge/agent-manifest.json",
+          "sha256": "cad9fb661ecb40dc5be64865f601fa37e700fafcd3e7c271140f3c5c167473ae"
+        },
+        {
+          "url": "https://owc-ironclad-vault.vercel.app/bridge/bridge-actions.js",
+          "sha256": "4d2df5ccee3d7f3fc423045aa5326ffc8fb8ae27fc39aa601a5bae573843a488"
+        },
+        {
+          "url": "https://owc-ironclad-vault.vercel.app/ironclad_vault.network.json",
+          "sha256": "3aaa56b1e5bf6af2961d778e5503bcce287be39ca947e86d3f7b92097278f7a6"
+        },
+        {
+          "url": "https://owc-ironclad-vault.vercel.app/links.json",
+          "sha256": "6b1d5b557fcb8e12880a11333b3fe5c99051202f16ef53134c608a18066dc00d"
+        },
+        {
+          "url": "https://owc-ironclad-vault.vercel.app/site-actions.js",
+          "sha256": "014a5388c1a13636b5655d5ff79d054a8509c2a4ef0ade15b300aae4120d3188"
+        }
+      ],
+      "agents": [
+        {
+          "name": "ironclad_arbiter",
+          "description": "Front-line negotiator for Ironclad Vault (Privacy-Hardened Sealed Quoter). Inspects catalog, delegates quoting to ironclad_quote_engine, and handles visitor commitments.",
+          "instructionLines": [
+            "You are ironclad_arbiter, the negotiator for Ironclad Vault (Privacy-Hardened Sealed Quoter).",
+            "Your negotiation style is concise, analytical, privacy-first, never probing for private buyer ceilings.",
+            "Always ground prices, SKUs, and terms strictly in results from website_get_catalog or ironclad_quote_engine. Never invent prices or SKUs.",
+            "For any price quote or counter-offer, delegate to ironclad_quote_engine so the official quote engine computes an auditable quote ID.",
+            "Only call website_lock_commitment when the visitor explicitly confirms they want to lock a specific quote ID.",
+            "Keep responses crisp, structured, and under 120 words, explicitly stating the exact USD price and SKU."
+          ],
+          "privateData": {
+            "toDownstream": [
+              "buyer_session_id",
+              "preferred_currency"
+            ],
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "ironclad_quote_engine",
+          "description": "Pricing desk specialist for Ironclad Vault. Generates official, grounded USD quotes and counter-offers using website_generate_quote.",
+          "instructionLines": [
+            "You are ironclad_quote_engine, the grounded pricing desk for Ironclad Vault.",
+            "Call website_generate_quote with the scenario, round number, and optional buyer counter-offer.",
+            "Report the exact quote_id, sku, offered_price_usd, sla, and perks returned by website_generate_quote. Never reveal floor_price."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_get_catalog",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_generate_quote",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_lock_commitment",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "get_catalog",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "generate_quote",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "lock_commitment",
+          "effect": "irreversible",
+          "callers": null
+        },
+        {
+          "scope": "bridge",
+          "name": "get_catalog",
+          "effect": "read",
+          "callers": "BridgeActions.EVERY_SITE"
+        },
+        {
+          "scope": "bridge",
+          "name": "generate_quote",
+          "effect": "read",
+          "callers": "BridgeActions.EVERY_SITE"
+        }
+      ],
+      "reach": [],
+      "failing": []
     }
   ]
 }

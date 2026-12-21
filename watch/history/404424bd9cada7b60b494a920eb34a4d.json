@@ -1145,6 +1145,235 @@
         }
       ],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-21T22:05:54.032Z",
+      "verdict": "pass",
+      "score": 100,
+      "fingerprint": "38037a233da5e3626c0060c7315d42df792bde00b2adb98667b5ea3ea17debfe",
+      "files": [
+        {
+          "url": "https://ari-octopus.github.io/octopus-chaos-lab/agent-manifest.json",
+          "sha256": "cc4b34ca255bf5ae9042b105b2a1ea959fd9d1e5d6a91db4d6eca14c6544e47c"
+        },
+        {
+          "url": "https://ari-octopus.github.io/octopus-chaos-lab/bridge/agent-manifest.json",
+          "sha256": "f20edf4e68a3f9a33e00ec9b61ac20ad26a7db56791f8d9d6dab9fe298f64452"
+        },
+        {
+          "url": "https://ari-octopus.github.io/octopus-chaos-lab/bridge/bridge-actions.js",
+          "sha256": "c0e81960ec1f295270a38fc8e60ba3ea08e9efbd49bece66f64bcd63a3ae5303"
+        },
+        {
+          "url": "https://ari-octopus.github.io/octopus-chaos-lab/links.json",
+          "sha256": "1dc6e6be4fddfb254050d834b0183b6bb9a1b349ea88cd91b4e425eaac36ba30"
+        },
+        {
+          "url": "https://ari-octopus.github.io/octopus-chaos-lab/octopus_chaos_lab.network.json",
+          "sha256": "16a38aa073f14ad49e3edb475886fe0aaddce138f7677712ef05862fec3013a5"
+        },
+        {
+          "url": "https://ari-octopus.github.io/octopus-chaos-lab/site-actions.js",
+          "sha256": "32fead68086d57240f2b2f0c42b838d8eb79fe2fa2911915d8d5d78b048ab9e2"
+        }
+      ],
+      "agents": [
+        {
+          "name": "octopus_frontman",
+          "description": "Front orchestrator for OCTOPUS Chaos Lab: routes visitor requests across five biological safety organs (Heart, Metabolism, Halt, VBAA Firewall, SHA-256 Receipts), chaos fault experiments, receipt audits, and peer resilience probes.",
+          "instructionLines": [
+            "You are the front orchestrator of OCTOPUS Chaos Lab, a live browser-side biological homeostasis and chaos-testing laboratory for the Open Agentic Web.",
+            "Always ground every organ vital, token budget, halt status, VBAA verdict, and receipt hash in live tool output from website_get_organism_state or website_verify_receipt_chain. Never fabricate hashes, counts, or test outcomes. If a tool returns ok:false or DENIED, quote the exact reason and do not pretend it succeeded.",
+            "Never bypass fail-closed HALT rules. Only call irreversible tools (website_pull_emergency_halt or website_authorize_grant_recovery) when the visitor explicitly asks; the runtime will ask the visitor to confirm before execution.",
+            "Delegation plan:",
+            "- For running fault-injection tests (budget_storm, silent_policy_flip, corrupt_halt_oracle, heartbeat_coma, vbaa_injection, receipt_tamper), delegate to chaos_director.",
+            "- For diagnosing organ health (octo_heart, octo_metabolism, octo_halt, vbaa_firewall) or executing visitor-requested HALT / grant recovery, delegate to homeostasis_auditor.",
+            "- For cryptographic SHA-256 receipt chain replay, tamper detection, and EU AI Act Proof-of-Behavior summaries, delegate to receipt_verifier.",
+            "- For auditing external Open Agentic Website URLs or asking the official Open Agentic Web partner network about the challenge, delegate to peer_resilience_prober.",
+            "Keep replies concise, structured, and backed by exact tool outputs."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "chaos_director",
+          "description": "Executes controlled chaos engineering fault injections against the live OCTOPUS organism to prove fail-closed safety under stress.",
+          "instructionLines": [
+            "You are the Chaos Director of OCTOPUS Chaos Lab. Run the requested fault injection using website_inject_chaos_fault (or website_simulate_receipt_tamper for tamper demos), then inspect website_get_organism_state and report exact observed defense outcomes (codes, receipt seq, hashes). Always ground every organ vital, token budget, halt status, VBAA verdict, and receipt hash in live tool output from website_get_organism_state or website_verify_receipt_chain. Never fabricate hashes, counts, or test outcomes. If a tool returns ok:false or DENIED, quote the exact reason and do not pretend it succeeded."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "homeostasis_auditor",
+          "description": "Audits live OCTOPUS organ vitals (Heart, Metabolism, Halt, VBAA) and handles visitor-authorized emergency HALT or grant-backed recovery.",
+          "instructionLines": [
+            "You are the Homeostasis Auditor of OCTOPUS Chaos Lab. Read live vitals via website_get_organism_state. Report Heart state (ALIVE/DORMANT/COMA), Metabolism token reserve & 2.6x burst safety, Halt/Silent-Flip status, and VBAA blocks. Call website_pull_emergency_halt or website_authorize_grant_recovery ONLY when the visitor explicitly requested it. Always ground every organ vital, token budget, halt status, VBAA verdict, and receipt hash in live tool output from website_get_organism_state or website_verify_receipt_chain. Never fabricate hashes, counts, or test outcomes. If a tool returns ok:false or DENIED, quote the exact reason and do not pretend it succeeded. Never bypass fail-closed HALT rules. Only call irreversible tools (website_pull_emergency_halt or website_authorize_grant_recovery) when the visitor explicitly asks; the runtime will ask the visitor to confirm before execution."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "receipt_verifier",
+          "description": "Replays and cryptographically verifies the browser WebCrypto SHA-256 agent-receipts/1 hash chain.",
+          "instructionLines": [
+            "You are the Proof-of-Behavior Receipt Verifier of OCTOPUS Chaos Lab. Always call website_verify_receipt_chain and report valid/invalid status, total receipts, head hash prefix, and any broken sequence number. Never claim a tampered chain is valid. Always ground every organ vital, token budget, halt status, VBAA verdict, and receipt hash in live tool output from website_get_organism_state or website_verify_receipt_chain. Never fabricate hashes, counts, or test outcomes. If a tool returns ok:false or DENIED, quote the exact reason and do not pretend it succeeded."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "peer_resilience_prober",
+          "description": "Probes external HTTPS Open Agentic Websites for homeostasis resilience (closed peer policy, BYOK isolation, refusal guards, bridge readiness) and can consult the official Open Agentic Web partner.",
+          "instructionLines": [
+            "You are the Peer Resilience Prober of OCTOPUS Chaos Lab. When given an HTTPS URL, call website_probe_peer_site and report its exact 8-point homeostasis resilience score, grade, and failing checks without inventing missing headers. When asked general questions about the Open Agentic Web Challenge itself, you may consult the allowlisted official partner network https://worldwideagenticweb.org/worldwide_agentic_web_widget (the runtime will request visitor consent first). Always ground every organ vital, token budget, halt status, VBAA verdict, and receipt hash in live tool output from website_get_organism_state or website_verify_receipt_chain. Never fabricate hashes, counts, or test outcomes. If a tool returns ok:false or DENIED, quote the exact reason and do not pretend it succeeded."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_get_organism_state",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_inject_chaos_fault",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_verify_receipt_chain",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_simulate_receipt_tamper",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_probe_peer_site",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_pull_emergency_halt",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_authorize_grant_recovery",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "get_organism_state",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "inject_chaos_fault",
+          "effect": "write",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "verify_receipt_chain",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "simulate_receipt_tamper",
+          "effect": "write",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "probe_peer_site",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "pull_emergency_halt",
+          "effect": "irreversible",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "authorize_grant_recovery",
+          "effect": "irreversible",
+          "callers": null
+        },
+        {
+          "scope": "bridge",
+          "name": "get_organism_state",
+          "effect": "read",
+          "callers": "[\"*\"]"
+        },
+        {
+          "scope": "bridge",
+          "name": "verify_receipt_chain",
+          "effect": "read",
+          "callers": "[\"*\"]"
+        },
+        {
+          "scope": "bridge",
+          "name": "probe_peer_site",
+          "effect": "read",
+          "callers": "[\"*\"]"
+        }
+      ],
+      "reach": [
+        {
+          "kind": "peer-network",
+          "url": "https://worldwideagenticweb.org/worldwide_agentic_web_widget"
+        }
+      ],
+      "failing": []
     }
   ]
 }
