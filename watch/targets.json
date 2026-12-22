@@ -1514,6 +1514,66 @@
       "source": "Open Agentic Web list",
       "site": "https://agent-passport-ruby.vercel.app/",
       "url": "https://agent-passport-ruby.vercel.app/agent_passport"
+    },
+    {
+      "name": "Strategy Pre-Study Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://robin1987china.github.io/strategy-pre-study-desk/",
+      "url": "https://robin1987china.github.io/strategy-pre-study-desk/strategy_desk"
+    },
+    {
+      "name": "Glassbox",
+      "source": "Open Agentic Web list",
+      "site": "https://glassbox.kittenlabs.dev/",
+      "url": "https://glassbox.kittenlabs.dev/glassbox_auditor"
+    },
+    {
+      "name": "HarborHub Marine Registry",
+      "source": "Open Agentic Web list",
+      "site": "https://harbor-hub.kittenlabs.dev/",
+      "url": "https://harbor-hub.kittenlabs.dev/harbor_hub"
+    },
+    {
+      "name": "Altera News",
+      "source": "Open Agentic Web list",
+      "site": "https://news.packetwraith.site/",
+      "url": "https://news.packetwraith.site/agent/altera_news"
+    },
+    {
+      "name": "Synthetic Panel",
+      "source": "Open Agentic Web list",
+      "site": "https://startupbros-com.github.io/synthetic-panel-agent/",
+      "url": "https://startupbros-com.github.io/synthetic-panel-agent/synthetic_panel"
+    },
+    {
+      "name": "Story Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://startupbros.github.io/agentic-web-caller-check/",
+      "url": "https://startupbros.github.io/agentic-web-caller-check/story_desk"
+    },
+    {
+      "name": "Flight Rights Desk + Second Opinion Lab",
+      "source": "Open Agentic Web list",
+      "site": "https://leesm9840.github.io/flight-rights-desk/",
+      "url": "https://leesm9840.github.io/flight-rights-desk/flight_rights_desk"
+    },
+    {
+      "name": "FinSecretary",
+      "source": "Open Agentic Web list",
+      "site": "https://finsecretary.pages.dev/",
+      "url": "https://finsecretary.pages.dev/finsecretary"
+    },
+    {
+      "name": "Sketch Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://sketch-desk.vercel.app/",
+      "url": "https://sketch-desk.vercel.app/sketch_desk"
+    },
+    {
+      "name": "Design Drill",
+      "source": "Open Agentic Web list",
+      "site": "https://design-drill-one.vercel.app/",
+      "url": "https://design-drill-one.vercel.app/design_drill"
     }
   ]
 }

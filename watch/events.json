@@ -1,5 +1,101 @@
 [
   {
+    "at": "2026-12-22T20:26:54.066Z",
+    "name": "StatuteClock",
+    "site": "https://statuteclock-peer.vercel.app/",
+    "url": "https://statuteclock-peer.vercel.app/statute_clock",
+    "since": "2026-12-22T08:57:02.630Z",
+    "summary": "5 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-22T20:26:54.066Z",
+    "name": "Lotus Family Clinic",
+    "site": "https://d3o16d19ewibyc.cloudfront.net/",
+    "url": "https://d3o16d19ewibyc.cloudfront.net/clinic",
+    "since": "2026-12-22T08:57:03.265Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-22T20:26:54.066Z",
+    "name": "Lotus Pharmacy",
+    "site": "https://djwthd98lrnlp.cloudfront.net/",
+    "url": "https://djwthd98lrnlp.cloudfront.net/pharmacy",
+    "since": "2026-12-22T08:57:03.460Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-22T20:26:54.066Z",
+    "name": "PAF Desk",
+    "site": "https://pafdesk.delvir.co/",
+    "url": "https://pafdesk.delvir.co/paf_desk",
+    "since": "2026-12-22T08:57:04.194Z",
+    "summary": "1 action added, 3 files changed"
+  },
+  {
+    "at": "2026-12-22T20:26:54.066Z",
+    "name": "VoltParts",
+    "site": "https://voltparts-agentic.vercel.app/",
+    "url": "https://voltparts-agentic.vercel.app/parts_supply",
+    "since": "2026-12-22T08:57:06.296Z",
+    "summary": "2 instruction lines changed, 3 files changed"
+  },
+  {
+    "at": "2026-12-22T20:26:54.066Z",
+    "name": "Mendwell",
+    "site": "https://mendwell-agentic.vercel.app/",
+    "url": "https://mendwell-agentic.vercel.app/repair_service",
+    "since": "2026-12-22T08:57:06.469Z",
+    "summary": "2 instruction lines changed, 4 files changed"
+  },
+  {
+    "at": "2026-12-22T20:26:54.066Z",
+    "name": "W3GENT",
+    "site": "https://w3gent.vercel.app/",
+    "url": "https://w3gent.vercel.app/w3gent",
+    "since": "2026-12-22T08:57:06.441Z",
+    "summary": "2 files changed"
+  },
+  {
+    "at": "2026-12-22T20:26:54.066Z",
+    "name": "SciLab 12",
+    "site": "https://scilab-12-368646961693.asia-southeast1.run.app/",
+    "url": "https://scilab-12-368646961693.asia-southeast1.run.app/agents/scilab12",
+    "since": "2026-12-22T08:57:07.522Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-22T20:26:54.066Z",
+    "name": "Firm Offer",
+    "site": "https://firm-offer.pages.dev/",
+    "url": "https://firm-offer.pages.dev/firm_offer_desk",
+    "since": "2026-12-22T08:57:09.773Z",
+    "summary": "2 files changed"
+  },
+  {
+    "at": "2026-12-22T20:26:54.066Z",
+    "name": "YourOwnAuto",
+    "site": "https://youownauto.vercel.app/",
+    "url": "https://youownauto.vercel.app/carproof_concierge",
+    "since": "2026-12-22T08:57:10.090Z",
+    "summary": "2 instruction lines changed, 2 files changed"
+  },
+  {
+    "at": "2026-12-22T20:26:54.066Z",
+    "name": "Chit · Fernwick brand desk",
+    "site": "https://fernwick-desk.vercel.app/",
+    "url": "https://fernwick-desk.vercel.app/brand_desk",
+    "since": "2026-12-22T08:57:12.451Z",
+    "summary": "2 instruction lines changed, 2 actions added, 3 files changed"
+  },
+  {
+    "at": "2026-12-22T20:26:54.066Z",
+    "name": "Chit · Hopwell agency",
+    "site": "https://hopwell-agency.vercel.app/",
+    "url": "https://hopwell-agency.vercel.app/agency_desk",
+    "since": "2026-12-22T08:57:12.605Z",
+    "summary": "2 instruction lines changed, 2 actions added, 3 files changed"
+  },
+  {
     "at": "2026-12-22T08:56:51.977Z",
     "name": "Plainly (agentic edition)",
     "site": "https://sainath998.github.io/plainly-agent/",
