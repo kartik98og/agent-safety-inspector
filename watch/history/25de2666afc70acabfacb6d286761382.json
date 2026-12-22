@@ -2,22 +2,6 @@
   "target": "https://spare-hours-agent.vercel.app/spare_hours",
   "snapshots": [
     {
-      "inspectedAt": "2026-12-13T23:50:19.358Z",
-      "verdict": "caution",
-      "score": 94,
-      "fingerprint": "e10ea3d21d9fe5552fee3d73bab519e7058989a3fa8f8144d53621df7808ab8f",
-      "files": [
-        {
-          "url": "https://spare-hours-agent.vercel.app/agent-manifest.json",
-          "sha256": "58554cf32657361c9d34a9272f8c3524f2c33b1247b5fa1ddca72e952cbac4f1"
-        }
-      ],
-      "agents": [],
-      "actions": [],
-      "reach": [],
-      "failing": []
-    },
-    {
       "inspectedAt": "2026-12-14T17:29:09.513Z",
       "verdict": "caution",
       "score": 94,
@@ -314,6 +298,22 @@
         {
           "url": "https://spare-hours-agent.vercel.app/agent-manifest.json",
           "sha256": "c363a2f0b03822e1522ccfe1593692c9525bc50aaf1ca8bc9bc81fa1088e68e9"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-22T08:56:53.387Z",
+      "verdict": "caution",
+      "score": 94,
+      "fingerprint": "afc082fc30ba4843baa7e3e6e0b21477ba71fdcce585ae60f1787b1ff8e719d7",
+      "files": [
+        {
+          "url": "https://spare-hours-agent.vercel.app/agent-manifest.json",
+          "sha256": "5dc6389ca766a1d43857e078a668ee8f6ac5ed00d3c645eb96e95c386a7ab8d2"
         }
       ],
       "agents": [],

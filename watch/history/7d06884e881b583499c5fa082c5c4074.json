@@ -2,22 +2,6 @@
   "target": "https://deadline-desk-agent.vercel.app/deadline_desk",
   "snapshots": [
     {
-      "inspectedAt": "2026-12-13T23:50:18.961Z",
-      "verdict": "caution",
-      "score": 94,
-      "fingerprint": "25977aa458f411a4b1c2828337dc37a97ed2ac0b8fd1eef1947d7c57babb4603",
-      "files": [
-        {
-          "url": "https://deadline-desk-agent.vercel.app/agent-manifest.json",
-          "sha256": "28f7c8ea53b2c2ae480c39c8e6181be1b3003e1f5407caec55454dd03f28c603"
-        }
-      ],
-      "agents": [],
-      "actions": [],
-      "reach": [],
-      "failing": []
-    },
-    {
       "inspectedAt": "2026-12-14T17:29:09.436Z",
       "verdict": "caution",
       "score": 94,
@@ -314,6 +298,22 @@
         {
           "url": "https://deadline-desk-agent.vercel.app/agent-manifest.json",
           "sha256": "36f0e77fc05d7cc39defb6068abd7c2e07a1c2a10971b7cadbc53ee5716f492a"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-22T08:56:52.838Z",
+      "verdict": "caution",
+      "score": 94,
+      "fingerprint": "dde5e46f414361acb7831d18b89bc3a064140203ed9b6f4ec001fea6206ab1f0",
+      "files": [
+        {
+          "url": "https://deadline-desk-agent.vercel.app/agent-manifest.json",
+          "sha256": "6a1cc1ccc213996e235d687dd5b42f2962b5a91c02180e5ff9ba45eaeee23ede"
         }
       ],
       "agents": [],

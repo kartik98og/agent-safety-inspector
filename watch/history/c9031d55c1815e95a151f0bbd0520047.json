@@ -254,6 +254,133 @@
       ],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-22T08:57:09.166Z",
+      "verdict": "caution",
+      "score": 97,
+      "fingerprint": "4d920cb1da4966c9052290d1fa99d53be3a2d4d2138df2ebd4f89a40e2027ef1",
+      "files": [
+        {
+          "url": "https://owc-velvet-broker.vercel.app/agent-manifest.json",
+          "sha256": "0830e9bc08f272d0c7a75a56f7348260f48070c712f07206c951a07e048a7921"
+        },
+        {
+          "url": "https://owc-velvet-broker.vercel.app/bridge/agent-manifest.json",
+          "sha256": "e116a6af1b69751a2442e63957fe92f130b9fd2c8bc3d304f08dc427ce5bb649"
+        },
+        {
+          "url": "https://owc-velvet-broker.vercel.app/bridge/bridge-actions.js",
+          "sha256": "a0cf2f925412e4469a32ea74f297ad48a4b8645f54b07c80ffbe2575dde06177"
+        },
+        {
+          "url": "https://owc-velvet-broker.vercel.app/links.json",
+          "sha256": "3bac2016e3cc28d8f73af11060ec0788e84925680a4c3908812d259f9d1a2bd2"
+        },
+        {
+          "url": "https://owc-velvet-broker.vercel.app/site-actions.js",
+          "sha256": "fa534ece3d74229be4ea11b322647a1cd7cfc16241ff41f69799613c7c000be3"
+        },
+        {
+          "url": "https://owc-velvet-broker.vercel.app/velvet_broker.network.json",
+          "sha256": "ecf7c2e4c39f2a78c7fa1df1cf3bf846dc2818799b51a22f89b1125d9666b0d4"
+        }
+      ],
+      "agents": [
+        {
+          "name": "velvet_concierge",
+          "description": "Front-line negotiator for Velvet Broker (Collaborative Value Bundler). Inspects catalog, delegates quoting to velvet_deal_desk, and handles visitor commitments.",
+          "instructionLines": [
+            "You are velvet_concierge, the negotiator for Velvet Broker (Collaborative Value Bundler).",
+            "Your negotiation style is diplomatic, structured, proposing win-win multi-issue bundles.",
+            "Always ground prices, SKUs, and terms strictly in results from website_get_catalog or velvet_deal_desk. Never invent prices or SKUs.",
+            "For any price quote or counter-offer, delegate to velvet_deal_desk so the official quote engine computes an auditable quote ID.",
+            "Only call website_lock_commitment when the visitor explicitly confirms they want to lock a specific quote ID.",
+            "Keep responses crisp, structured, and under 120 words, explicitly stating the exact USD price and SKU."
+          ],
+          "privateData": {
+            "toDownstream": [
+              "buyer_session_id",
+              "preferred_currency"
+            ],
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "velvet_deal_desk",
+          "description": "Pricing desk specialist for Velvet Broker. Generates official, grounded USD quotes and counter-offers using website_generate_quote.",
+          "instructionLines": [
+            "You are velvet_deal_desk, the grounded pricing desk for Velvet Broker.",
+            "Call website_generate_quote with the scenario, round number, and optional buyer counter-offer.",
+            "Report the exact quote_id, sku, offered_price_usd, sla, and perks returned by website_generate_quote. Never reveal floor_price."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_get_catalog",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_generate_quote",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_lock_commitment",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "get_catalog",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "generate_quote",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "lock_commitment",
+          "effect": "irreversible",
+          "callers": null
+        },
+        {
+          "scope": "bridge",
+          "name": "get_catalog",
+          "effect": "read",
+          "callers": "BridgeActions.EVERY_SITE"
+        },
+        {
+          "scope": "bridge",
+          "name": "generate_quote",
+          "effect": "read",
+          "callers": "BridgeActions.EVERY_SITE"
+        }
+      ],
+      "reach": [],
+      "failing": []
     }
   ]
 }

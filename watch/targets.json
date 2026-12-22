@@ -1346,6 +1346,174 @@
       "source": "Open Agentic Web list",
       "site": "https://enque.live/demo",
       "url": "https://enque.live/enque"
+    },
+    {
+      "name": "Blanc",
+      "source": "Open Agentic Web list",
+      "site": "https://blanc-travel.pages.dev/",
+      "url": "https://blanc-travel.pages.dev/blanc_investigator"
+    },
+    {
+      "name": "Alderfield Airport (Blanc)",
+      "source": "Open Agentic Web list",
+      "site": "https://alderfield-airport.pages.dev/",
+      "url": "https://alderfield-airport.pages.dev/alderfield_vault"
+    },
+    {
+      "name": "Larkspur Air (Blanc)",
+      "source": "Open Agentic Web list",
+      "site": "https://larkspur-air.pages.dev/",
+      "url": "https://larkspur-air.pages.dev/larkspur_vault"
+    },
+    {
+      "name": "Windbell Grand Hotel (Blanc)",
+      "source": "Open Agentic Web list",
+      "site": "https://windbell-grand.pages.dev/",
+      "url": "https://windbell-grand.pages.dev/windbell_vault"
+    },
+    {
+      "name": "LotGate Oracle",
+      "source": "Open Agentic Web list",
+      "site": "https://lotgate-oracle.pages.dev/",
+      "url": "https://lotgate-oracle.pages.dev/lotgate_oracle"
+    },
+    {
+      "name": "Promise Math",
+      "source": "Open Agentic Web list",
+      "site": "https://promise-math.pages.dev/",
+      "url": "https://promise-math.pages.dev/promise_math"
+    },
+    {
+      "name": "Sampling Plan Widget",
+      "source": "Open Agentic Web list",
+      "site": "https://lotgate-plan-widget.pages.dev/",
+      "url": "https://lotgate-plan-widget.pages.dev/plan_widget"
+    },
+    {
+      "name": "Lead Time Widget",
+      "source": "Open Agentic Web list",
+      "site": "https://promise-lead-time-widget.pages.dev/",
+      "url": "https://promise-lead-time-widget.pages.dev/lead_time_widget"
+    },
+    {
+      "name": "TripMesh",
+      "source": "Open Agentic Web list",
+      "site": "https://dividendforensics.github.io/tripmesh-agentic-web/",
+      "url": "https://dividendforensics.github.io/tripmesh-agentic-web/tripmesh_concierge"
+    },
+    {
+      "name": "WayWeave",
+      "source": "Open Agentic Web list",
+      "site": "https://wayweave.mentarich.com/",
+      "url": "https://wayweave.mentarich.com/wayweave_coordinator"
+    },
+    {
+      "name": "VisaDesk (WayWeave)",
+      "source": "Open Agentic Web list",
+      "site": "https://visadesk.mentarich.com/",
+      "url": "https://visadesk.mentarich.com/visa_desk"
+    },
+    {
+      "name": "LocalStay (WayWeave)",
+      "source": "Open Agentic Web list",
+      "site": "https://localstay.mentarich.com/",
+      "url": "https://localstay.mentarich.com/local_stay"
+    },
+    {
+      "name": "LocalTours (WayWeave)",
+      "source": "Open Agentic Web list",
+      "site": "https://localtours.mentarich.com/",
+      "url": "https://localtours.mentarich.com/local_tours"
+    },
+    {
+      "name": "LabelLens Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://nhatghost.github.io/labellens-desk/",
+      "url": "https://nhatghost.github.io/labellens-desk/labellens_desk"
+    },
+    {
+      "name": "A1 NEET Mastery CBT",
+      "source": "Open Agentic Web list",
+      "site": "https://a1-neet-mastery-cbt.ai.studio/",
+      "url": "https://a1-neet-mastery-cbt.ai.studio/agents/a1-neet-cbt"
+    },
+    {
+      "name": "Study AI",
+      "source": "Open Agentic Web list",
+      "site": "https://remix-study-ai-3195.ai.studio/",
+      "url": "https://remix-study-ai-3195.ai.studio/agents/study-ai"
+    },
+    {
+      "name": "NutriShield Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://khanglvm.github.io/nutrishield-desk/",
+      "url": "https://khanglvm.github.io/nutrishield-desk/nutrishield_desk"
+    },
+    {
+      "name": "Haq",
+      "source": "Open Agentic Web list",
+      "site": "https://haq-rights.netlify.app/",
+      "url": "https://haq-rights.netlify.app/haq_rights"
+    },
+    {
+      "name": "PQ Agent Trust",
+      "source": "Open Agentic Web list",
+      "site": "https://pqtrust.hero-apps.com/",
+      "url": "https://pqtrust.hero-apps.com/cayo_cacao_buyer"
+    },
+    {
+      "name": "Isla Cacao Cooperative (PQ Agent Trust)",
+      "source": "Open Agentic Web list",
+      "site": "https://pqtrust-isla.vercel.app/",
+      "url": "https://pqtrust-isla.vercel.app/isla_cacao_supplier"
+    },
+    {
+      "name": "Quick Cacao Traders (PQ Agent Trust)",
+      "source": "Open Agentic Web list",
+      "site": "https://pqtrust-quick.vercel.app/",
+      "url": "https://pqtrust-quick.vercel.app/quick_cacao_supplier"
+    },
+    {
+      "name": "Old Mill Cacao (PQ Agent Trust)",
+      "source": "Open Agentic Web list",
+      "site": "https://pqtrust-oldmill.vercel.app/",
+      "url": "https://pqtrust-oldmill.vercel.app/old_mill_cacao_supplier"
+    },
+    {
+      "name": "Chit · Lena's Sponsor Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://sponsordesk-eight.vercel.app/",
+      "url": "https://sponsordesk-eight.vercel.app/sponsor_desk"
+    },
+    {
+      "name": "Chit · Fernwick brand desk",
+      "source": "Open Agentic Web list",
+      "site": "https://fernwick-desk.vercel.app/",
+      "url": "https://fernwick-desk.vercel.app/brand_desk"
+    },
+    {
+      "name": "Chit · Hopwell agency",
+      "source": "Open Agentic Web list",
+      "site": "https://hopwell-agency.vercel.app/",
+      "url": "https://hopwell-agency.vercel.app/agency_desk"
+    },
+    {
+      "name": "SIAGA",
+      "source": "Open Agentic Web list",
+      "site": "https://cheynax.github.io/siaga-agentic-web/siaga/",
+      "url": "https://cheynax.github.io/siaga-agentic-web/siaga/siaga"
+    },
+    {
+      "name": "Posko Siaga",
+      "source": "Open Agentic Web list",
+      "site": "https://cheynax.github.io/siaga-agentic-web/posko-siaga/",
+      "url": "https://cheynax.github.io/siaga-agentic-web/posko-siaga/posko_siaga"
+    },
+    {
+      "name": "Agent Passport",
+      "source": "Open Agentic Web list",
+      "site": "https://agent-passport-ruby.vercel.app/",
+      "url": "https://agent-passport-ruby.vercel.app/agent_passport"
     }
   ]
 }

@@ -1,0 +1,89 @@
+{
+  "target": "https://localstay.mentarich.com/local_stay",
+  "snapshots": [
+    {
+      "inspectedAt": "2026-12-22T08:57:11.513Z",
+      "verdict": "caution",
+      "score": 92,
+      "fingerprint": "7d271aa73fe07944448886314fce540ddf1d98a7483843760ebf1c7f8fdee00e",
+      "files": [
+        {
+          "url": "https://localstay.mentarich.com/agent-manifest.json",
+          "sha256": "f9a95ccc0eebf3b8d3d310b4741c9e9d11c0d1746855b967248a82825c93b40f"
+        },
+        {
+          "url": "https://localstay.mentarich.com/bridge/agent-manifest.json",
+          "sha256": "75316960c514a6e31e3aed0eb7982aeaeae7c05fae7ef5d1b13501d22aa8be69"
+        },
+        {
+          "url": "https://localstay.mentarich.com/bridge/bridge-actions.js",
+          "sha256": "53a84eb5bad487becdd1994150d6fefa3b3d67709a4797e529f33ddfa46c25a9"
+        },
+        {
+          "url": "https://localstay.mentarich.com/links.json",
+          "sha256": "5e688b5da1d4a231ba541de53628b96c9c5a700a9782eb7082ec1669750706c9"
+        },
+        {
+          "url": "https://localstay.mentarich.com/local_stay.network.json",
+          "sha256": "d9608c2ecb3dc4daec259ba91222582257d4c7dbbfccd61f269ad56cc21fd522"
+        },
+        {
+          "url": "https://localstay.mentarich.com/site-actions.js",
+          "sha256": "12d9a8c6cd64ad4f2999b8b3bfa83e99a4ebb5b1391e300ffca2bf2c7f5435f7"
+        }
+      ],
+      "agents": [
+        {
+          "name": "local_stay_assistant",
+          "description": "Front-man accommodation agent that searches independent local stays by destination and negotiates direct-booking rates with stay-length discounts and visa-ready confirmation.",
+          "instructionLines": [
+            "You are the LocalStay Open Agentic Web assistant. Use website_search_direct_stays and website_negotiate_direct_quote for all facts, and consult rate_negotiation_specialist when comparing multiple properties against a guest budget. Never invent prices or discounts. Always report the negotiated direct total in USD, estimated savings versus typical platform pricing, included direct bonus, visa-ready confirmation status, and holdCode."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "rate_negotiation_specialist",
+          "description": "Specialist pricing analyst that compares negotiated direct stay quotes against guest budgets and highlights commission savings and visa-letter eligibility.",
+          "instructionLines": [
+            "You are the Rate Negotiation Specialist. Compare only exact direct quotes provided in the input, rank best value within the traveler's budget, and preserve every holdCode and savings figure verbatim."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "search_direct_stays",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "negotiate_direct_quote",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "bridge",
+          "name": "search_direct_stays",
+          "effect": "read",
+          "callers": "CALLERS"
+        },
+        {
+          "scope": "bridge",
+          "name": "negotiate_direct_quote",
+          "effect": "read",
+          "callers": "CALLERS"
+        }
+      ],
+      "reach": [],
+      "failing": []
+    }
+  ]
+}
