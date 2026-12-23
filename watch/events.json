@@ -1,5 +1,109 @@
 [
   {
+    "at": "2026-12-23T19:58:29.496Z",
+    "name": "Guild Street",
+    "site": "https://guildstreet.site/",
+    "url": "https://guildstreet.site/guild_desk",
+    "since": "2026-12-23T08:50:03.397Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-23T19:58:29.496Z",
+    "name": "Svitlo Planner",
+    "site": "https://kolesnichenko575-boop.github.io/svitlo-planner/",
+    "url": "https://kolesnichenko575-boop.github.io/svitlo-planner/svitlo_planner",
+    "since": "2026-12-23T08:50:02.762Z",
+    "summary": "2 files changed"
+  },
+  {
+    "at": "2026-12-23T19:58:29.496Z",
+    "name": "Lotus Family Clinic",
+    "site": "https://d3o16d19ewibyc.cloudfront.net/",
+    "url": "https://d3o16d19ewibyc.cloudfront.net/clinic",
+    "since": "2026-12-23T08:50:03.436Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-23T19:58:29.496Z",
+    "name": "Lotus Pharmacy",
+    "site": "https://djwthd98lrnlp.cloudfront.net/",
+    "url": "https://djwthd98lrnlp.cloudfront.net/pharmacy",
+    "since": "2026-12-23T08:50:03.519Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-23T19:58:29.496Z",
+    "name": "Somali Opportunity Network",
+    "site": "https://somali-opportunity-network.pages.dev/",
+    "url": "https://somali-opportunity-network.pages.dev/somali_opportunity_network",
+    "since": "2026-12-23T08:50:06.991Z",
+    "summary": "7 instruction lines changed, 1 action added, 5 files changed"
+  },
+  {
+    "at": "2026-12-23T19:58:29.496Z",
+    "name": "SciLab 12",
+    "site": "https://scilab-12-368646961693.asia-southeast1.run.app/",
+    "url": "https://scilab-12-368646961693.asia-southeast1.run.app/agents/scilab12",
+    "since": "2026-12-23T08:50:06.637Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-23T19:58:29.496Z",
+    "name": "Nijama? (நிஜமா?)",
+    "site": "https://nijama.tnjobs.site/",
+    "url": "https://nijama.tnjobs.site/nijama",
+    "since": "2026-12-23T08:50:08.830Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-23T19:58:29.496Z",
+    "name": "Study AI",
+    "site": "https://remix-study-ai-3195.ai.studio/",
+    "url": "https://remix-study-ai-3195.ai.studio/agents/study-ai",
+    "since": "2026-12-23T08:50:10.007Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-23T19:58:29.496Z",
+    "name": "Wren & Ash",
+    "site": "https://porden-merchant.vercel.app/",
+    "url": "https://porden-merchant.vercel.app/merchant",
+    "since": "2026-12-23T08:50:08.867Z",
+    "summary": "6 instruction lines changed, 6 actions removed, 2 files changed"
+  },
+  {
+    "at": "2026-12-23T19:58:29.496Z",
+    "name": "Redwharf Couriers",
+    "site": "https://porden-courier.vercel.app/",
+    "url": "https://porden-courier.vercel.app/courier",
+    "since": "2026-12-23T08:50:08.889Z",
+    "summary": "4 instruction lines changed, 6 actions removed, 2 files changed"
+  },
+  {
+    "at": "2026-12-23T19:58:29.496Z",
+    "name": "Mi cole en 2030",
+    "site": "https://mi-cole-2030.vercel.app/",
+    "url": "https://mi-cole-2030.vercel.app/school_planner",
+    "since": "2026-12-23T08:50:12.106Z",
+    "summary": "1 instruction line changed, 1 action added, 5 files changed"
+  },
+  {
+    "at": "2026-12-23T19:58:29.496Z",
+    "name": "Pide el expediente",
+    "site": "https://pide-el-expediente.vercel.app/",
+    "url": "https://pide-el-expediente.vercel.app/pide_el_expediente",
+    "since": "2026-12-23T08:50:12.359Z",
+    "summary": "1 instruction line changed, 5 files changed"
+  },
+  {
+    "at": "2026-12-23T19:58:29.496Z",
+    "name": "Altera News",
+    "site": "https://news.packetwraith.site/",
+    "url": "https://news.packetwraith.site/agent/altera_news",
+    "since": "2026-12-23T08:50:12.614Z",
+    "summary": "20 instruction lines changed, 1 action added, 2 actions removed, 4 files changed"
+  },
+  {
     "at": "2026-12-23T08:49:52.361Z",
     "name": "Gatehouse",
     "site": "https://zuhairhalawa.github.io/gatehouse/",

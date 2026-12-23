@@ -1646,6 +1646,96 @@
       "source": "Open Agentic Web list",
       "site": "https://mrkeltron.github.io/toneage-agent/",
       "url": "https://mrkeltron.github.io/toneage-agent/toneage_agent"
+    },
+    {
+      "name": "Study AI",
+      "source": "Open Agentic Web list",
+      "site": "https://study-ai-3195.ai.studio/",
+      "url": "https://study-ai-3195.ai.studio/agents/study-ai"
+    },
+    {
+      "name": "Lostline",
+      "source": "Open Agentic Web list",
+      "site": "https://lostline.vercel.app/",
+      "url": "https://lostline.vercel.app/lostline"
+    },
+    {
+      "name": "Port Calder Airport Lost Property (Lostline)",
+      "source": "Open Agentic Web list",
+      "site": "https://calder-airport-lost.vercel.app/",
+      "url": "https://calder-airport-lost.vercel.app/calder_airport_desk"
+    },
+    {
+      "name": "Calder Metro Lost Property Office (Lostline)",
+      "source": "Open Agentic Web list",
+      "site": "https://calder-metro-lost.vercel.app/",
+      "url": "https://calder-metro-lost.vercel.app/calder_metro_desk"
+    },
+    {
+      "name": "Riverside Stadium Guest Services (Lostline)",
+      "source": "Open Agentic Web list",
+      "site": "https://riverside-stadium-lost.vercel.app/",
+      "url": "https://riverside-stadium-lost.vercel.app/riverside_stadium_desk"
+    },
+    {
+      "name": "Blue Cab Co-op Lost Property (Lostline)",
+      "source": "Open Agentic Web list",
+      "site": "https://bluecab-lost.vercel.app/",
+      "url": "https://bluecab-lost.vercel.app/bluecab_desk"
+    },
+    {
+      "name": "ReleasePulse Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://panzertg.github.io/release-pulse-desk/",
+      "url": "https://panzertg.github.io/release-pulse-desk/release_pulse_desk"
+    },
+    {
+      "name": "LabCommons Researcher Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://labcommons.rajathgadagkar.workers.dev/",
+      "url": "https://labcommons.rajathgadagkar.workers.dev/labcommons_desk"
+    },
+    {
+      "name": "Helios Core Facility (LabCommons)",
+      "source": "Open Agentic Web list",
+      "site": "https://labcommons-facility.rajathgadagkar.workers.dev/",
+      "url": "https://labcommons-facility.rajathgadagkar.workers.dev/helios_core_facility"
+    },
+    {
+      "name": "Vanguard BioStock & EHS (LabCommons)",
+      "source": "Open Agentic Web list",
+      "site": "https://labcommons-stockroom.rajathgadagkar.workers.dev/",
+      "url": "https://labcommons-stockroom.rajathgadagkar.workers.dev/vanguard_biosafety_stockroom"
+    },
+    {
+      "name": "Bechna Agentic Mesh",
+      "source": "Open Agentic Web list",
+      "site": "https://bechna-agentic.pages.dev/",
+      "url": "https://bechna-agentic.pages.dev/bechna_mesh"
+    },
+    {
+      "name": "UpiDrop Agentic Settlement",
+      "source": "Open Agentic Web list",
+      "site": "https://upidrop-agentic.pages.dev/",
+      "url": "https://upidrop-agentic.pages.dev/upidrop_settlement"
+    },
+    {
+      "name": "Like Her",
+      "source": "Open Agentic Web list",
+      "site": "https://hk-cognizant-agenticweb.fly.dev/lh/",
+      "url": "https://hk-cognizant-agenticweb.fly.dev/lh/like_her"
+    },
+    {
+      "name": "QueryGuard",
+      "source": "Open Agentic Web list",
+      "site": "https://wispy-smoke-159a.nachotorres1996.workers.dev/",
+      "url": "https://wispy-smoke-159a.nachotorres1996.workers.dev/queryguard"
+    },
+    {
+      "name": "First Hour",
+      "source": "Open Agentic Web list",
+      "site": "https://first-hour-help.pages.dev/",
+      "url": "https://first-hour-help.pages.dev/first_hour"
     }
   ]
 }

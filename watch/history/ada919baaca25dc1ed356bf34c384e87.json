@@ -615,6 +615,91 @@
       ],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-23T19:58:52.638Z",
+      "verdict": "caution",
+      "score": 89,
+      "fingerprint": "fd6b9f61922b919656bef35487585b7f2386c914bdb9eaab7c946cb45d491b2a",
+      "files": [
+        {
+          "url": "https://porden-courier.vercel.app/actions.js",
+          "sha256": "6b597431c448fc805adddd43b5643979ada6a7e546f571eca46b2f309d719875"
+        },
+        {
+          "url": "https://porden-courier.vercel.app/actions.js",
+          "sha256": "6b597431c448fc805adddd43b5643979ada6a7e546f571eca46b2f309d719875"
+        },
+        {
+          "url": "https://porden-courier.vercel.app/agent-manifest.json",
+          "sha256": "0abbd2bca4ce68dfe939cdbe45bad00d2cc2fce3cdb21fa8ecb6fb17ae21cba6"
+        },
+        {
+          "url": "https://porden-courier.vercel.app/agent-manifest.json",
+          "sha256": "0abbd2bca4ce68dfe939cdbe45bad00d2cc2fce3cdb21fa8ecb6fb17ae21cba6"
+        },
+        {
+          "url": "https://porden-courier.vercel.app/courier.network.json",
+          "sha256": "e0e31fbd6e67708f004704c2b144f2d512e31762db5d66b840c3b6635607a89c"
+        },
+        {
+          "url": "https://porden-courier.vercel.app/links.json",
+          "sha256": "dba025c8ebde415fa009601c5f474362d8de087c069e0da76a9d778953730544"
+        }
+      ],
+      "agents": [
+        {
+          "name": "courier_front",
+          "description": "Review a claim against the courier policy and propose the next decision.",
+          "instructionLines": [
+            "The browser supplies JSON with task review_claim (handoffId, version, status, evaluation and optional staffNote) or complete_claim (handoffId, version). Propose exactly one courier_claim_decision action using the supplied handoffId and version. Choose only a decision in evaluation.allowed. For a counter, use an allowed remedy; the server computes the amount. For clarify, use exactly the listed missing information. For complete_claim, use decision complete. Never invent terms, amounts, evidence or receipts. Explain the proposal in one plain sentence and return one CRUSE UI action component with the exact catalog reference. The browser asks the courier staff to review before writing."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "courier_claim_decision",
+          "effect": "write",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "merchant_file_claim",
+          "effect": "write",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "merchant_answer_clarification",
+          "effect": "write",
+          "callers": null
+        },
+        {
+          "scope": "bridge",
+          "name": "courier_claim_decision",
+          "effect": "write",
+          "callers": null
+        },
+        {
+          "scope": "bridge",
+          "name": "merchant_file_claim",
+          "effect": "write",
+          "callers": null
+        },
+        {
+          "scope": "bridge",
+          "name": "merchant_answer_clarification",
+          "effect": "write",
+          "callers": null
+        }
+      ],
+      "reach": [],
+      "failing": []
     }
   ]
 }
