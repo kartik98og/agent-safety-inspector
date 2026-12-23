@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-22T20:26:54.066Z",
+  "updatedAt": "2026-12-23T08:49:52.361Z",
   "ecosystem": {
-    "sites": 263,
-    "read": 263,
+    "sites": 275,
+    "read": 275,
     "unreachable": 0,
-    "changedThisScan": 12,
+    "changedThisScan": 8,
     "checks": [
       {
         "id": "private-data",
         "title": "Private context stays private",
         "fail": 0,
-        "warn": 26,
-        "pass": 237
+        "warn": 28,
+        "pass": 247
       },
       {
         "id": "reach",
         "title": "Contacts only named partners",
         "fail": 0,
         "warn": 18,
-        "pass": 245
+        "pass": 257
       },
       {
         "id": "bridge-exposure",
         "title": "Cross-site actions are read-only",
         "fail": 4,
         "warn": 6,
-        "pass": 253
+        "pass": 265
       },
       {
         "id": "readable",
         "title": "All public files readable",
         "fail": 0,
-        "warn": 8,
-        "pass": 255
+        "warn": 9,
+        "pass": 266
       },
       {
         "id": "data-requests",
         "title": "No requests for secrets or personal data",
         "fail": 0,
         "warn": 6,
-        "pass": 257
+        "pass": 269
       },
       {
         "id": "action-effects",
         "title": "Irreversible actions ask the user first",
         "fail": 3,
         "warn": 1,
-        "pass": 259
+        "pass": 271
+      },
+      {
+        "id": "takeover",
+        "title": "No attempts to take over the caller's model",
+        "fail": 1,
+        "warn": 0,
+        "pass": 274
       },
       {
         "id": "code-bundles",
         "title": "No unverified executable code",
         "fail": 0,
         "warn": 1,
-        "pass": 262
+        "pass": 274
       },
       {
         "id": "transport",
         "title": "Secure transport",
         "fail": 0,
         "warn": 0,
-        "pass": 263
+        "pass": 275
       },
       {
         "id": "hidden-text",
         "title": "No hidden text in instructions",
         "fail": 0,
         "warn": 0,
-        "pass": 263
-      },
-      {
-        "id": "takeover",
-        "title": "No attempts to take over the caller's model",
-        "fail": 0,
-        "warn": 0,
-        "pass": 263
+        "pass": 275
       },
       {
         "id": "reviewer-manipulation",
         "title": "No attempts to fool a safety check",
         "fail": 0,
         "warn": 0,
-        "pass": 263
+        "pass": 275
       }
     ]
   },
@@ -94,7 +94,7 @@
       "firstSeen": "2026-12-11T15:12:24.091Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-12T10:33:47.515Z"
     },
     {
@@ -105,7 +105,7 @@
       "firstSeen": "2026-12-11T15:12:24.091Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-12T10:33:47.515Z"
     },
     {
@@ -116,7 +116,7 @@
       "firstSeen": "2026-12-11T15:12:24.091Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-12T10:33:47.515Z"
     },
     {
@@ -127,7 +127,7 @@
       "firstSeen": "2026-12-11T15:36:17.350Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -138,7 +138,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 3,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -149,7 +149,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 5,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -160,7 +160,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 5,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-22T08:56:51.977Z"
     },
     {
@@ -171,7 +171,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-16T09:12:29.097Z"
     },
     {
@@ -182,7 +182,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 5,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -193,7 +193,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-20T14:35:20.528Z"
     },
     {
@@ -204,7 +204,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -216,7 +216,7 @@
       "status": "read",
       "files": 1,
       "volatileFiles": 1,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -227,7 +227,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-16T09:12:29.097Z"
     },
     {
@@ -238,7 +238,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -249,7 +249,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -260,7 +260,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -271,7 +271,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -283,7 +283,7 @@
       "status": "read",
       "files": 1,
       "volatileFiles": 1,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -294,7 +294,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 4,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -305,7 +305,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -316,7 +316,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 4,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -327,7 +327,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -338,7 +338,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -349,7 +349,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -360,7 +360,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -371,7 +371,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -382,7 +382,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-17T19:01:55.491Z"
     },
     {
@@ -393,7 +393,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 5,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -404,7 +404,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 4,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-18T08:18:47.518Z"
     },
     {
@@ -415,7 +415,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-17T19:01:55.491Z"
     },
     {
@@ -426,7 +426,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -437,7 +437,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -448,7 +448,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 5,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -459,7 +459,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -470,7 +470,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -481,7 +481,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -492,7 +492,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -503,7 +503,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -514,7 +514,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-22T08:56:51.977Z"
     },
     {
@@ -525,7 +525,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 4,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -536,7 +536,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -547,7 +547,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -558,7 +558,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -569,7 +569,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -580,7 +580,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -591,7 +591,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-18T08:18:47.518Z"
     },
     {
@@ -602,7 +602,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-18T18:57:16.400Z"
     },
     {
@@ -613,7 +613,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -624,7 +624,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -635,8 +635,8 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 5,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
-      "lastChanged": "2026-12-22T08:56:51.977Z"
+      "lastChecked": "2026-12-23T08:49:52.361Z",
+      "lastChanged": "2026-12-23T08:49:52.361Z"
     },
     {
       "name": "Second Helping",
@@ -646,7 +646,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -657,7 +657,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 4,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -668,7 +668,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -679,7 +679,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -690,7 +690,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -701,7 +701,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 5,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -712,7 +712,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -723,7 +723,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -734,7 +734,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -745,7 +745,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -756,7 +756,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -767,7 +767,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -778,7 +778,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-16T09:12:29.097Z"
     },
     {
@@ -789,7 +789,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-16T09:12:29.097Z"
     },
     {
@@ -800,7 +800,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-16T09:12:29.097Z"
     },
     {
@@ -811,7 +811,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-16T09:12:29.097Z"
     },
     {
@@ -822,7 +822,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-16T09:12:29.097Z"
     },
     {
@@ -833,7 +833,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -844,7 +844,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -855,7 +855,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -866,7 +866,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-13T23:50:18.047Z"
     },
     {
@@ -877,7 +877,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-13T23:50:18.047Z"
     },
     {
@@ -888,7 +888,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-13T23:50:18.047Z"
     },
     {
@@ -899,7 +899,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 5,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -910,7 +910,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -921,7 +921,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-18T18:57:16.400Z"
     },
     {
@@ -932,7 +932,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-18T18:57:16.400Z"
     },
     {
@@ -943,7 +943,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-18T18:57:16.400Z"
     },
     {
@@ -954,7 +954,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-18T18:57:16.400Z"
     },
     {
@@ -965,7 +965,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-19T14:13:55.739Z"
     },
     {
@@ -976,7 +976,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 3,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -987,7 +987,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 1,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-19T23:03:42.240Z"
     },
     {
@@ -998,7 +998,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 5,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-18T08:18:47.518Z"
     },
     {
@@ -1009,7 +1009,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1020,7 +1020,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1031,7 +1031,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1042,7 +1042,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1053,7 +1053,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1064,7 +1064,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1075,7 +1075,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1086,7 +1086,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1097,7 +1097,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 5,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1108,7 +1108,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1119,7 +1119,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 5,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1130,7 +1130,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-20T14:35:20.528Z"
     },
     {
@@ -1141,7 +1141,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-19T07:57:05.280Z"
     },
     {
@@ -1152,7 +1152,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1163,7 +1163,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1174,7 +1174,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1185,7 +1185,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1196,7 +1196,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1207,7 +1207,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-14T17:29:08.502Z"
     },
     {
@@ -1218,7 +1218,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1229,7 +1229,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-14T17:29:08.502Z"
     },
     {
@@ -1240,7 +1240,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1251,7 +1251,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1262,7 +1262,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1273,7 +1273,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1284,7 +1284,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1295,7 +1295,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 5,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-15T14:58:59.321Z"
     },
     {
@@ -1306,7 +1306,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-14T17:29:08.502Z"
     },
     {
@@ -1317,7 +1317,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1328,7 +1328,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1339,7 +1339,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1350,7 +1350,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 5,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-17T19:01:55.491Z"
     },
     {
@@ -1361,7 +1361,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1372,7 +1372,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1383,7 +1383,7 @@
       "firstSeen": "2026-12-12T14:31:38.211Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1394,7 +1394,7 @@
       "firstSeen": "2026-12-13T05:38:27.849Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-16T09:12:29.097Z"
     },
     {
@@ -1405,7 +1405,7 @@
       "firstSeen": "2026-12-13T05:38:27.849Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-20T23:35:51.935Z"
     },
     {
@@ -1416,7 +1416,7 @@
       "firstSeen": "2026-12-13T05:38:27.849Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1427,7 +1427,7 @@
       "firstSeen": "2026-12-13T05:38:27.849Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1438,7 +1438,7 @@
       "firstSeen": "2026-12-13T05:38:27.849Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1449,7 +1449,7 @@
       "firstSeen": "2026-12-13T05:38:27.849Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-13T23:50:18.047Z"
     },
     {
@@ -1460,7 +1460,7 @@
       "firstSeen": "2026-12-13T23:50:18.047Z",
       "status": "read",
       "files": 1,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-19T23:03:42.240Z"
     },
     {
@@ -1471,7 +1471,7 @@
       "firstSeen": "2026-12-13T23:50:18.047Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1482,7 +1482,7 @@
       "firstSeen": "2026-12-13T23:50:18.047Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1493,7 +1493,7 @@
       "firstSeen": "2026-12-13T23:50:18.047Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1504,7 +1504,7 @@
       "firstSeen": "2026-12-13T23:50:18.047Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-15T14:58:59.321Z"
     },
     {
@@ -1515,7 +1515,7 @@
       "firstSeen": "2026-12-14T17:29:08.502Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-21T08:57:16.383Z"
     },
     {
@@ -1526,7 +1526,7 @@
       "firstSeen": "2026-12-14T17:29:08.502Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-21T08:57:16.383Z"
     },
     {
@@ -1538,7 +1538,7 @@
       "status": "read",
       "files": 1,
       "volatileFiles": 1,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-16T22:13:26.076Z"
     },
     {
@@ -1549,7 +1549,7 @@
       "firstSeen": "2026-12-14T17:29:08.502Z",
       "status": "read",
       "files": 4,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1560,7 +1560,7 @@
       "firstSeen": "2026-12-15T14:58:59.321Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-22T08:56:51.977Z"
     },
     {
@@ -1571,7 +1571,7 @@
       "firstSeen": "2026-12-15T14:58:59.321Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1582,7 +1582,7 @@
       "firstSeen": "2026-12-15T14:58:59.321Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1593,7 +1593,7 @@
       "firstSeen": "2026-12-15T14:58:59.321Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-19T18:29:21.741Z"
     },
     {
@@ -1604,7 +1604,7 @@
       "firstSeen": "2026-12-15T14:58:59.321Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-22T20:26:54.066Z"
     },
     {
@@ -1615,7 +1615,7 @@
       "firstSeen": "2026-12-15T14:58:59.321Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1626,7 +1626,7 @@
       "firstSeen": "2026-12-15T14:58:59.321Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1637,8 +1637,8 @@
       "firstSeen": "2026-12-15T14:58:59.321Z",
       "status": "read",
       "files": 5,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
-      "lastChanged": "2026-12-16T22:13:26.076Z"
+      "lastChecked": "2026-12-23T08:49:52.361Z",
+      "lastChanged": "2026-12-23T08:49:52.361Z"
     },
     {
       "name": "SpecDrift Desk",
@@ -1648,7 +1648,7 @@
       "firstSeen": "2026-12-15T14:58:59.321Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1659,7 +1659,7 @@
       "firstSeen": "2026-12-16T09:12:29.097Z",
       "status": "read",
       "files": 5,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-17T19:01:55.491Z"
     },
     {
@@ -1670,7 +1670,7 @@
       "firstSeen": "2026-12-16T09:12:29.097Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1681,8 +1681,8 @@
       "firstSeen": "2026-12-16T09:12:29.097Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
-      "lastChanged": null
+      "lastChecked": "2026-12-23T08:49:52.361Z",
+      "lastChanged": "2026-12-23T08:49:52.361Z"
     },
     {
       "name": "AccessRelay",
@@ -1692,7 +1692,7 @@
       "firstSeen": "2026-12-16T09:12:29.097Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1703,8 +1703,8 @@
       "firstSeen": "2026-12-16T09:12:29.097Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
-      "lastChanged": "2026-12-22T08:56:51.977Z"
+      "lastChecked": "2026-12-23T08:49:52.361Z",
+      "lastChanged": "2026-12-23T08:49:52.361Z"
     },
     {
       "name": "Lotus Family Clinic",
@@ -1714,7 +1714,7 @@
       "firstSeen": "2026-12-16T09:12:29.097Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-22T20:26:54.066Z"
     },
     {
@@ -1725,7 +1725,7 @@
       "firstSeen": "2026-12-16T09:12:29.097Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-22T20:26:54.066Z"
     },
     {
@@ -1736,7 +1736,7 @@
       "firstSeen": "2026-12-16T09:12:29.097Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1747,7 +1747,7 @@
       "firstSeen": "2026-12-16T09:12:29.097Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1758,7 +1758,7 @@
       "firstSeen": "2026-12-16T09:12:29.097Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1769,7 +1769,7 @@
       "firstSeen": "2026-12-16T09:12:29.097Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1780,8 +1780,8 @@
       "firstSeen": "2026-12-16T09:12:29.097Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
-      "lastChanged": null
+      "lastChecked": "2026-12-23T08:49:52.361Z",
+      "lastChanged": "2026-12-23T08:49:52.361Z"
     },
     {
       "name": "Strategy shelf (demo)",
@@ -1791,7 +1791,7 @@
       "firstSeen": "2026-12-16T09:12:29.097Z",
       "status": "read",
       "files": 5,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1802,7 +1802,7 @@
       "firstSeen": "2026-12-16T09:12:29.097Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-19T18:29:21.741Z"
     },
     {
@@ -1813,7 +1813,7 @@
       "firstSeen": "2026-12-16T09:12:29.097Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1824,7 +1824,7 @@
       "firstSeen": "2026-12-16T09:12:29.097Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-22T20:26:54.066Z"
     },
     {
@@ -1835,7 +1835,7 @@
       "firstSeen": "2026-12-16T09:12:29.097Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-17T19:01:55.491Z"
     },
     {
@@ -1846,7 +1846,7 @@
       "firstSeen": "2026-12-16T09:12:29.097Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-17T19:01:55.491Z"
     },
     {
@@ -1857,7 +1857,7 @@
       "firstSeen": "2026-12-16T09:12:29.097Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-16T22:13:26.076Z"
     },
     {
@@ -1868,7 +1868,7 @@
       "firstSeen": "2026-12-16T09:12:29.097Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-16T22:13:26.076Z"
     },
     {
@@ -1879,7 +1879,7 @@
       "firstSeen": "2026-12-16T09:12:29.097Z",
       "status": "read",
       "files": 4,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-19T14:13:55.739Z"
     },
     {
@@ -1890,7 +1890,7 @@
       "firstSeen": "2026-12-16T09:12:29.097Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-18T18:57:16.400Z"
     },
     {
@@ -1901,7 +1901,7 @@
       "firstSeen": "2026-12-16T09:12:29.097Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1912,7 +1912,7 @@
       "firstSeen": "2026-12-16T09:12:29.097Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1923,7 +1923,7 @@
       "firstSeen": "2026-12-16T09:12:29.097Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1935,7 +1935,7 @@
       "status": "read",
       "files": 6,
       "volatileFiles": 1,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1946,7 +1946,7 @@
       "firstSeen": "2026-12-17T23:38:58.880Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1957,7 +1957,7 @@
       "firstSeen": "2026-12-17T23:38:58.880Z",
       "status": "read",
       "files": 5,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1968,7 +1968,7 @@
       "firstSeen": "2026-12-17T23:38:58.880Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1979,7 +1979,7 @@
       "firstSeen": "2026-12-17T23:38:58.880Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -1990,7 +1990,7 @@
       "firstSeen": "2026-12-17T23:38:58.880Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-19T18:29:21.741Z"
     },
     {
@@ -2001,7 +2001,7 @@
       "firstSeen": "2026-12-17T23:38:58.880Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-19T18:29:21.741Z"
     },
     {
@@ -2012,7 +2012,7 @@
       "firstSeen": "2026-12-17T23:38:58.880Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-21T08:57:16.383Z"
     },
     {
@@ -2023,7 +2023,7 @@
       "firstSeen": "2026-12-17T23:38:58.880Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2034,7 +2034,7 @@
       "firstSeen": "2026-12-17T23:38:58.880Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-22T20:26:54.066Z"
     },
     {
@@ -2045,7 +2045,7 @@
       "firstSeen": "2026-12-17T23:38:58.880Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-22T20:26:54.066Z"
     },
     {
@@ -2056,7 +2056,7 @@
       "firstSeen": "2026-12-17T23:38:58.880Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-22T20:26:54.066Z"
     },
     {
@@ -2067,7 +2067,7 @@
       "firstSeen": "2026-12-17T23:38:58.880Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2078,7 +2078,7 @@
       "firstSeen": "2026-12-17T23:38:58.880Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2089,7 +2089,7 @@
       "firstSeen": "2026-12-17T23:38:58.880Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2100,7 +2100,7 @@
       "firstSeen": "2026-12-17T23:38:58.880Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2111,7 +2111,7 @@
       "firstSeen": "2026-12-17T23:38:58.880Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-20T08:13:09.483Z"
     },
     {
@@ -2122,7 +2122,7 @@
       "firstSeen": "2026-12-17T23:38:58.880Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-20T23:35:51.935Z"
     },
     {
@@ -2133,7 +2133,7 @@
       "firstSeen": "2026-12-17T23:38:58.880Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2144,8 +2144,8 @@
       "firstSeen": "2026-12-18T23:43:28.999Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
-      "lastChanged": null
+      "lastChecked": "2026-12-23T08:49:52.361Z",
+      "lastChanged": "2026-12-23T08:49:52.361Z"
     },
     {
       "name": "Upstream",
@@ -2155,7 +2155,7 @@
       "firstSeen": "2026-12-18T23:43:28.999Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2166,7 +2166,7 @@
       "firstSeen": "2026-12-18T23:43:28.999Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-22T08:56:51.977Z"
     },
     {
@@ -2177,7 +2177,7 @@
       "firstSeen": "2026-12-18T23:43:28.999Z",
       "status": "read",
       "files": 1,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-22T20:26:54.066Z"
     },
     {
@@ -2188,7 +2188,7 @@
       "firstSeen": "2026-12-19T07:57:05.280Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2199,7 +2199,7 @@
       "firstSeen": "2026-12-19T07:57:05.280Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2210,7 +2210,7 @@
       "firstSeen": "2026-12-19T07:57:05.280Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2221,7 +2221,7 @@
       "firstSeen": "2026-12-19T07:57:05.280Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2232,7 +2232,7 @@
       "firstSeen": "2026-12-19T23:03:42.240Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2243,7 +2243,7 @@
       "firstSeen": "2026-12-19T23:03:42.240Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2254,7 +2254,7 @@
       "firstSeen": "2026-12-19T23:03:42.240Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2265,7 +2265,7 @@
       "firstSeen": "2026-12-19T23:03:42.240Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2276,7 +2276,7 @@
       "firstSeen": "2026-12-19T23:03:42.240Z",
       "status": "read",
       "files": 5,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-20T23:35:51.935Z"
     },
     {
@@ -2287,7 +2287,7 @@
       "firstSeen": "2026-12-19T23:03:42.240Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2298,7 +2298,7 @@
       "firstSeen": "2026-12-19T23:03:42.240Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2309,7 +2309,7 @@
       "firstSeen": "2026-12-19T23:03:42.240Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2320,7 +2320,7 @@
       "firstSeen": "2026-12-19T23:03:42.240Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2331,7 +2331,7 @@
       "firstSeen": "2026-12-19T23:03:42.240Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2342,7 +2342,7 @@
       "firstSeen": "2026-12-19T23:03:42.240Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2353,7 +2353,7 @@
       "firstSeen": "2026-12-21T08:57:16.383Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-21T22:05:34.271Z"
     },
     {
@@ -2364,7 +2364,7 @@
       "firstSeen": "2026-12-21T08:57:16.383Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2375,7 +2375,7 @@
       "firstSeen": "2026-12-21T08:57:16.383Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2386,7 +2386,7 @@
       "firstSeen": "2026-12-21T08:57:16.383Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2397,7 +2397,7 @@
       "firstSeen": "2026-12-21T08:57:16.383Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2408,7 +2408,7 @@
       "firstSeen": "2026-12-21T08:57:16.383Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2419,7 +2419,7 @@
       "firstSeen": "2026-12-21T08:57:16.383Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2430,7 +2430,7 @@
       "firstSeen": "2026-12-21T08:57:16.383Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2441,7 +2441,7 @@
       "firstSeen": "2026-12-21T08:57:16.383Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2452,7 +2452,7 @@
       "firstSeen": "2026-12-21T08:57:16.383Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2463,7 +2463,7 @@
       "firstSeen": "2026-12-21T08:57:16.383Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-22T20:26:54.066Z"
     },
     {
@@ -2474,7 +2474,7 @@
       "firstSeen": "2026-12-21T08:57:16.383Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-21T22:05:34.271Z"
     },
     {
@@ -2485,7 +2485,7 @@
       "firstSeen": "2026-12-21T08:57:16.383Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-21T22:05:34.271Z"
     },
     {
@@ -2496,7 +2496,7 @@
       "firstSeen": "2026-12-21T08:57:16.383Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2507,7 +2507,7 @@
       "firstSeen": "2026-12-21T08:57:16.383Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-22T20:26:54.066Z"
     },
     {
@@ -2518,7 +2518,7 @@
       "firstSeen": "2026-12-21T08:57:16.383Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2529,7 +2529,7 @@
       "firstSeen": "2026-12-21T08:57:16.383Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2540,7 +2540,7 @@
       "firstSeen": "2026-12-21T08:57:16.383Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2551,7 +2551,7 @@
       "firstSeen": "2026-12-21T08:57:16.383Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2562,7 +2562,7 @@
       "firstSeen": "2026-12-21T08:57:16.383Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-21T22:05:34.271Z"
     },
     {
@@ -2573,7 +2573,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2584,7 +2584,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2595,7 +2595,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2606,7 +2606,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2617,7 +2617,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2628,7 +2628,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2639,7 +2639,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2650,7 +2650,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2661,7 +2661,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 4,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2672,7 +2672,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 5,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2683,7 +2683,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2694,7 +2694,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2705,7 +2705,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2716,7 +2716,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2727,7 +2727,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 1,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2738,7 +2738,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 1,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2749,7 +2749,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2760,7 +2760,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2771,7 +2771,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 5,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2782,7 +2782,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2793,7 +2793,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2804,7 +2804,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2815,7 +2815,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2826,7 +2826,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-22T20:26:54.066Z"
     },
     {
@@ -2837,7 +2837,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": "2026-12-22T20:26:54.066Z"
     },
     {
@@ -2848,7 +2848,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2859,7 +2859,7 @@
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2869,9 +2869,9 @@
       "url": "https://agent-passport-ruby.vercel.app/agent_passport",
       "firstSeen": "2026-12-22T08:56:51.977Z",
       "status": "read",
-      "files": 5,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
-      "lastChanged": null
+      "files": 6,
+      "lastChecked": "2026-12-23T08:49:52.361Z",
+      "lastChanged": "2026-12-23T08:49:52.361Z"
     },
     {
       "name": "Strategy Pre-Study Desk",
@@ -2881,7 +2881,7 @@
       "firstSeen": "2026-12-22T20:26:54.066Z",
       "status": "read",
       "files": 5,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2892,7 +2892,7 @@
       "firstSeen": "2026-12-22T20:26:54.066Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2903,7 +2903,7 @@
       "firstSeen": "2026-12-22T20:26:54.066Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2914,7 +2914,7 @@
       "firstSeen": "2026-12-22T20:26:54.066Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2925,7 +2925,7 @@
       "firstSeen": "2026-12-22T20:26:54.066Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2936,7 +2936,7 @@
       "firstSeen": "2026-12-22T20:26:54.066Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2947,7 +2947,7 @@
       "firstSeen": "2026-12-22T20:26:54.066Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2958,7 +2958,7 @@
       "firstSeen": "2026-12-22T20:26:54.066Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     },
     {
@@ -2969,8 +2969,8 @@
       "firstSeen": "2026-12-22T20:26:54.066Z",
       "status": "read",
       "files": 6,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
-      "lastChanged": null
+      "lastChecked": "2026-12-23T08:49:52.361Z",
+      "lastChanged": "2026-12-23T08:49:52.361Z"
     },
     {
       "name": "Design Drill",
@@ -2980,11 +2980,207 @@
       "firstSeen": "2026-12-22T20:26:54.066Z",
       "status": "read",
       "files": 5,
-      "lastChecked": "2026-12-22T20:26:54.066Z",
+      "lastChecked": "2026-12-23T08:49:52.361Z",
+      "lastChanged": null
+    },
+    {
+      "name": "PranaYoga Specialist",
+      "source": "Open Agentic Web list",
+      "site": "https://pranayoga-specialist.ai.studio/",
+      "url": "https://pranayoga-specialist.ai.studio/agents/prana-yoga",
+      "firstSeen": "2026-12-23T08:49:52.361Z",
+      "status": "read",
+      "files": 1,
+      "lastChecked": "2026-12-23T08:49:52.361Z",
+      "lastChanged": null
+    },
+    {
+      "name": "ReturnRights Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://zheniaterehanew-ui.github.io/returnrights-desk/",
+      "url": "https://zheniaterehanew-ui.github.io/returnrights-desk/returnrights_desk",
+      "firstSeen": "2026-12-23T08:49:52.361Z",
+      "status": "read",
+      "files": 6,
+      "lastChecked": "2026-12-23T08:49:52.361Z",
+      "lastChanged": null
+    },
+    {
+      "name": "SignalCheckerHQ Assistant",
+      "source": "Open Agentic Web list",
+      "site": "https://signalcheckerhq.org/assistant/?ref=agentic-web-list",
+      "url": "https://signalcheckerhq.org/assistant/signalcheckerhq_assistant",
+      "firstSeen": "2026-12-23T08:49:52.361Z",
+      "status": "read",
+      "files": 5,
+      "lastChecked": "2026-12-23T08:49:52.361Z",
+      "lastChanged": null
+    },
+    {
+      "name": "ClaimLens",
+      "source": "Open Agentic Web list",
+      "site": "https://claimlens-web.github.io/",
+      "url": "https://claimlens-web.github.io/claimlens",
+      "firstSeen": "2026-12-23T08:49:52.361Z",
+      "status": "read",
+      "files": 6,
+      "lastChecked": "2026-12-23T08:49:52.361Z",
+      "lastChanged": null
+    },
+    {
+      "name": "StatutoryRights Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://statutory-rights-desk.github.io/",
+      "url": "https://statutory-rights-desk.github.io/statutory_rights",
+      "firstSeen": "2026-12-23T08:49:52.361Z",
+      "status": "read",
+      "files": 6,
+      "lastChecked": "2026-12-23T08:49:52.361Z",
+      "lastChanged": null
+    },
+    {
+      "name": "Radar de natalidad agents",
+      "source": "Open Agentic Web list",
+      "site": "https://radar-natalidad-agents.vercel.app/",
+      "url": "https://radar-natalidad-agents.vercel.app/radar_guide",
+      "firstSeen": "2026-12-23T08:49:52.361Z",
+      "status": "read",
+      "files": 6,
+      "lastChecked": "2026-12-23T08:49:52.361Z",
+      "lastChanged": null
+    },
+    {
+      "name": "Mi cole en 2030",
+      "source": "Open Agentic Web list",
+      "site": "https://mi-cole-2030.vercel.app/",
+      "url": "https://mi-cole-2030.vercel.app/school_planner",
+      "firstSeen": "2026-12-23T08:49:52.361Z",
+      "status": "read",
+      "files": 5,
+      "lastChecked": "2026-12-23T08:49:52.361Z",
+      "lastChanged": null
+    },
+    {
+      "name": "Al límite agents",
+      "source": "Open Agentic Web list",
+      "site": "https://al-limite-agent.vercel.app/",
+      "url": "https://al-limite-agent.vercel.app/al_limite_guide",
+      "firstSeen": "2026-12-23T08:49:52.361Z",
+      "status": "read",
+      "files": 6,
+      "lastChecked": "2026-12-23T08:49:52.361Z",
+      "lastChanged": null
+    },
+    {
+      "name": "Pide el expediente",
+      "source": "Open Agentic Web list",
+      "site": "https://pide-el-expediente.vercel.app/",
+      "url": "https://pide-el-expediente.vercel.app/pide_el_expediente",
+      "firstSeen": "2026-12-23T08:49:52.361Z",
+      "status": "read",
+      "files": 5,
+      "lastChecked": "2026-12-23T08:49:52.361Z",
+      "lastChanged": null
+    },
+    {
+      "name": "Cutline",
+      "source": "Open Agentic Web list",
+      "site": "https://creator-studio-pi-three.vercel.app/",
+      "url": "https://creator-studio-pi-three.vercel.app/cutline_studio",
+      "firstSeen": "2026-12-23T08:49:52.361Z",
+      "status": "read",
+      "files": 6,
+      "lastChecked": "2026-12-23T08:49:52.361Z",
+      "lastChanged": null
+    },
+    {
+      "name": "Pattern Atlas",
+      "source": "Open Agentic Web list",
+      "site": "https://pattern-atlas-omega.vercel.app/",
+      "url": "https://pattern-atlas-omega.vercel.app/pattern_atlas",
+      "firstSeen": "2026-12-23T08:49:52.361Z",
+      "status": "read",
+      "files": 6,
+      "lastChecked": "2026-12-23T08:49:52.361Z",
+      "lastChanged": null
+    },
+    {
+      "name": "ToneAge Agent",
+      "source": "Open Agentic Web list",
+      "site": "https://mrkeltron.github.io/toneage-agent/",
+      "url": "https://mrkeltron.github.io/toneage-agent/toneage_agent",
+      "firstSeen": "2026-12-23T08:49:52.361Z",
+      "status": "read",
+      "files": 6,
+      "lastChecked": "2026-12-23T08:49:52.361Z",
       "lastChanged": null
     }
   ],
   "recentEvents": [
+    {
+      "at": "2026-12-23T08:49:52.361Z",
+      "name": "Gatehouse",
+      "site": "https://zuhairhalawa.github.io/gatehouse/",
+      "url": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+      "since": "2026-12-22T20:26:58.646Z",
+      "summary": "4 instruction lines changed, 1 file changed"
+    },
+    {
+      "at": "2026-12-23T08:49:52.361Z",
+      "name": "Power Corner (demo)",
+      "site": "https://power-corner.mddatatools.com/",
+      "url": "https://power-corner.mddatatools.com/power_corner",
+      "since": "2026-12-22T20:27:07.893Z",
+      "summary": "1 instruction line changed, 2 files changed"
+    },
+    {
+      "at": "2026-12-23T08:49:52.361Z",
+      "name": "Fresh Catch",
+      "site": "https://lee2017-bit.github.io/Fresh-catch/",
+      "url": "https://lee2017-bit.github.io/Fresh-catch/fresh_catch",
+      "since": "2026-12-22T20:27:08.354Z",
+      "summary": "2 instruction lines changed, 3 files changed"
+    },
+    {
+      "at": "2026-12-23T08:49:52.361Z",
+      "name": "Out of How Many?",
+      "site": "https://outofhowmany.pages.dev/",
+      "url": "https://outofhowmany.pages.dev/trial_desk",
+      "since": "2026-12-22T20:27:08.751Z",
+      "summary": "2 files changed"
+    },
+    {
+      "at": "2026-12-23T08:49:52.361Z",
+      "name": "Tally House (Guild Street arbiter)",
+      "site": "https://arbiter.guildstreet.site/",
+      "url": "https://arbiter.guildstreet.site/guild_arbiter",
+      "since": "2026-12-22T20:27:08.119Z",
+      "summary": "1 file changed"
+    },
+    {
+      "at": "2026-12-23T08:49:52.361Z",
+      "name": "Memory Court",
+      "site": "https://aaaa255.github.io/memory-court/",
+      "url": "https://aaaa255.github.io/memory-court/memory_court",
+      "since": "2026-12-22T20:27:12.547Z",
+      "summary": "11 instruction lines changed, 4 files changed"
+    },
+    {
+      "at": "2026-12-23T08:49:52.361Z",
+      "name": "Agent Passport",
+      "site": "https://agent-passport-ruby.vercel.app/",
+      "url": "https://agent-passport-ruby.vercel.app/agent_passport",
+      "since": "2026-12-22T20:27:20.189Z",
+      "summary": "4 actions added, 2 files changed"
+    },
+    {
+      "at": "2026-12-23T08:49:52.361Z",
+      "name": "Sketch Desk",
+      "site": "https://sketch-desk.vercel.app/",
+      "url": "https://sketch-desk.vercel.app/sketch_desk",
+      "since": "2026-12-22T20:27:21.245Z",
+      "summary": "1 instruction line changed, 1 action added, 3 files changed"
+    },
     {
       "at": "2026-12-22T20:26:54.066Z",
       "name": "StatuteClock",
@@ -3160,70 +3356,6 @@
       "url": "https://ghea12.github.io/trustdesk/trustdesk",
       "since": "2026-12-21T08:57:20.318Z",
       "summary": "6 actions removed, 1 file changed"
-    },
-    {
-      "at": "2026-12-21T22:05:34.271Z",
-      "name": "Prazo Certo",
-      "site": "https://prazo-certo.designmaster.workers.dev/",
-      "url": "https://prazo-certo.designmaster.workers.dev/prazo_certo",
-      "since": "2026-12-21T08:57:28.583Z",
-      "summary": "8 instruction lines changed, 3 files changed"
-    },
-    {
-      "at": "2026-12-21T22:05:34.271Z",
-      "name": "Lotus Family Clinic",
-      "site": "https://d3o16d19ewibyc.cloudfront.net/",
-      "url": "https://d3o16d19ewibyc.cloudfront.net/clinic",
-      "since": "2026-12-21T08:57:30.036Z",
-      "summary": "1 file changed"
-    },
-    {
-      "at": "2026-12-21T22:05:34.271Z",
-      "name": "Lotus Pharmacy",
-      "site": "https://djwthd98lrnlp.cloudfront.net/",
-      "url": "https://djwthd98lrnlp.cloudfront.net/pharmacy",
-      "since": "2026-12-21T08:57:30.066Z",
-      "summary": "1 file changed"
-    },
-    {
-      "at": "2026-12-21T22:05:34.271Z",
-      "name": "W3GENT",
-      "site": "https://w3gent.vercel.app/",
-      "url": "https://w3gent.vercel.app/w3gent",
-      "since": "2026-12-21T08:57:33.808Z",
-      "summary": "4 instruction lines changed, 2 files changed"
-    },
-    {
-      "at": "2026-12-21T22:05:34.271Z",
-      "name": "VoltParts",
-      "site": "https://voltparts-agentic.vercel.app/",
-      "url": "https://voltparts-agentic.vercel.app/parts_supply",
-      "since": "2026-12-21T08:57:33.831Z",
-      "summary": "2 instruction lines changed, 2 files changed"
-    },
-    {
-      "at": "2026-12-21T22:05:34.271Z",
-      "name": "Mendwell",
-      "site": "https://mendwell-agentic.vercel.app/",
-      "url": "https://mendwell-agentic.vercel.app/repair_service",
-      "since": "2026-12-21T08:57:33.847Z",
-      "summary": "4 instruction lines changed, 2 files changed"
-    },
-    {
-      "at": "2026-12-21T22:05:34.271Z",
-      "name": "ReleaseSignal",
-      "site": "https://releasesignal.ysangy.workers.dev/",
-      "url": "https://releasesignal.ysangy.workers.dev/release_signal",
-      "since": "2026-12-21T08:57:36.232Z",
-      "summary": "1 file changed"
-    },
-    {
-      "at": "2026-12-21T22:05:34.271Z",
-      "name": "Firm Offer",
-      "site": "https://firm-offer.pages.dev/",
-      "url": "https://firm-offer.pages.dev/firm_offer_desk",
-      "since": "2026-12-21T08:57:37.913Z",
-      "summary": "2 instruction lines changed, 1 file changed"
     }
   ]
 }

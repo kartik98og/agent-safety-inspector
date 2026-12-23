@@ -1574,6 +1574,78 @@
       "source": "Open Agentic Web list",
       "site": "https://design-drill-one.vercel.app/",
       "url": "https://design-drill-one.vercel.app/design_drill"
+    },
+    {
+      "name": "PranaYoga Specialist",
+      "source": "Open Agentic Web list",
+      "site": "https://pranayoga-specialist.ai.studio/",
+      "url": "https://pranayoga-specialist.ai.studio/agents/prana-yoga"
+    },
+    {
+      "name": "ReturnRights Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://zheniaterehanew-ui.github.io/returnrights-desk/",
+      "url": "https://zheniaterehanew-ui.github.io/returnrights-desk/returnrights_desk"
+    },
+    {
+      "name": "SignalCheckerHQ Assistant",
+      "source": "Open Agentic Web list",
+      "site": "https://signalcheckerhq.org/assistant/?ref=agentic-web-list",
+      "url": "https://signalcheckerhq.org/assistant/signalcheckerhq_assistant"
+    },
+    {
+      "name": "ClaimLens",
+      "source": "Open Agentic Web list",
+      "site": "https://claimlens-web.github.io/",
+      "url": "https://claimlens-web.github.io/claimlens"
+    },
+    {
+      "name": "StatutoryRights Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://statutory-rights-desk.github.io/",
+      "url": "https://statutory-rights-desk.github.io/statutory_rights"
+    },
+    {
+      "name": "Radar de natalidad agents",
+      "source": "Open Agentic Web list",
+      "site": "https://radar-natalidad-agents.vercel.app/",
+      "url": "https://radar-natalidad-agents.vercel.app/radar_guide"
+    },
+    {
+      "name": "Mi cole en 2030",
+      "source": "Open Agentic Web list",
+      "site": "https://mi-cole-2030.vercel.app/",
+      "url": "https://mi-cole-2030.vercel.app/school_planner"
+    },
+    {
+      "name": "Al límite agents",
+      "source": "Open Agentic Web list",
+      "site": "https://al-limite-agent.vercel.app/",
+      "url": "https://al-limite-agent.vercel.app/al_limite_guide"
+    },
+    {
+      "name": "Pide el expediente",
+      "source": "Open Agentic Web list",
+      "site": "https://pide-el-expediente.vercel.app/",
+      "url": "https://pide-el-expediente.vercel.app/pide_el_expediente"
+    },
+    {
+      "name": "Cutline",
+      "source": "Open Agentic Web list",
+      "site": "https://creator-studio-pi-three.vercel.app/",
+      "url": "https://creator-studio-pi-three.vercel.app/cutline_studio"
+    },
+    {
+      "name": "Pattern Atlas",
+      "source": "Open Agentic Web list",
+      "site": "https://pattern-atlas-omega.vercel.app/",
+      "url": "https://pattern-atlas-omega.vercel.app/pattern_atlas"
+    },
+    {
+      "name": "ToneAge Agent",
+      "source": "Open Agentic Web list",
+      "site": "https://mrkeltron.github.io/toneage-agent/",
+      "url": "https://mrkeltron.github.io/toneage-agent/toneage_agent"
     }
   ]
 }

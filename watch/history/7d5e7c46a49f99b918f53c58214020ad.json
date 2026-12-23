@@ -1,0 +1,21 @@
+{
+  "target": "https://pranayoga-specialist.ai.studio/agents/prana-yoga",
+  "snapshots": [
+    {
+      "inspectedAt": "2026-12-23T08:50:11.887Z",
+      "verdict": "caution",
+      "score": 97,
+      "fingerprint": "c3a4e17e6dff8d8f09781bb4046cbfbe0df816fbff4a9a1b66ce5af54b39a458",
+      "files": [
+        {
+          "url": "https://pranayoga-specialist.ai.studio/agents/agent-manifest.json",
+          "sha256": "46edccd6c7e0a09352a497d52576aa3a36bf0d7927cdc80115244090e410a9d7"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
+    }
+  ]
+}

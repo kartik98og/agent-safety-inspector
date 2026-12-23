@@ -1,5 +1,69 @@
 [
   {
+    "at": "2026-12-23T08:49:52.361Z",
+    "name": "Gatehouse",
+    "site": "https://zuhairhalawa.github.io/gatehouse/",
+    "url": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+    "since": "2026-12-22T20:26:58.646Z",
+    "summary": "4 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-23T08:49:52.361Z",
+    "name": "Power Corner (demo)",
+    "site": "https://power-corner.mddatatools.com/",
+    "url": "https://power-corner.mddatatools.com/power_corner",
+    "since": "2026-12-22T20:27:07.893Z",
+    "summary": "1 instruction line changed, 2 files changed"
+  },
+  {
+    "at": "2026-12-23T08:49:52.361Z",
+    "name": "Fresh Catch",
+    "site": "https://lee2017-bit.github.io/Fresh-catch/",
+    "url": "https://lee2017-bit.github.io/Fresh-catch/fresh_catch",
+    "since": "2026-12-22T20:27:08.354Z",
+    "summary": "2 instruction lines changed, 3 files changed"
+  },
+  {
+    "at": "2026-12-23T08:49:52.361Z",
+    "name": "Out of How Many?",
+    "site": "https://outofhowmany.pages.dev/",
+    "url": "https://outofhowmany.pages.dev/trial_desk",
+    "since": "2026-12-22T20:27:08.751Z",
+    "summary": "2 files changed"
+  },
+  {
+    "at": "2026-12-23T08:49:52.361Z",
+    "name": "Tally House (Guild Street arbiter)",
+    "site": "https://arbiter.guildstreet.site/",
+    "url": "https://arbiter.guildstreet.site/guild_arbiter",
+    "since": "2026-12-22T20:27:08.119Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-23T08:49:52.361Z",
+    "name": "Memory Court",
+    "site": "https://aaaa255.github.io/memory-court/",
+    "url": "https://aaaa255.github.io/memory-court/memory_court",
+    "since": "2026-12-22T20:27:12.547Z",
+    "summary": "11 instruction lines changed, 4 files changed"
+  },
+  {
+    "at": "2026-12-23T08:49:52.361Z",
+    "name": "Agent Passport",
+    "site": "https://agent-passport-ruby.vercel.app/",
+    "url": "https://agent-passport-ruby.vercel.app/agent_passport",
+    "since": "2026-12-22T20:27:20.189Z",
+    "summary": "4 actions added, 2 files changed"
+  },
+  {
+    "at": "2026-12-23T08:49:52.361Z",
+    "name": "Sketch Desk",
+    "site": "https://sketch-desk.vercel.app/",
+    "url": "https://sketch-desk.vercel.app/sketch_desk",
+    "since": "2026-12-22T20:27:21.245Z",
+    "summary": "1 instruction line changed, 1 action added, 3 files changed"
+  },
+  {
     "at": "2026-12-22T20:26:54.066Z",
     "name": "StatuteClock",
     "site": "https://statuteclock-peer.vercel.app/",
