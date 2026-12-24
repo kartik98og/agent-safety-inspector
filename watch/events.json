@@ -1,5 +1,61 @@
 [
   {
+    "at": "2026-12-24T19:59:32.751Z",
+    "name": "Rayo",
+    "site": "https://akshit9162.github.io/rayo/",
+    "url": "https://akshit9162.github.io/rayo/rayo",
+    "since": "2026-12-24T08:54:07.821Z",
+    "summary": "1 instruction line changed, 1 action added, 4 files changed"
+  },
+  {
+    "at": "2026-12-24T19:59:32.751Z",
+    "name": "MoMo Proof",
+    "site": "https://momo-proof-oaw.vercel.app/",
+    "url": "https://momo-proof-oaw.vercel.app/momo_proof",
+    "since": "2026-12-24T08:54:14.889Z",
+    "summary": "21 instruction lines changed, 2 files changed"
+  },
+  {
+    "at": "2026-12-24T19:59:32.751Z",
+    "name": "Demo Lender (Fictional)",
+    "site": "https://demo-lender-oaw.vercel.app/",
+    "url": "https://demo-lender-oaw.vercel.app/demo_lender",
+    "since": "2026-12-24T08:54:14.956Z",
+    "summary": "1 instruction line changed, 3 files changed"
+  },
+  {
+    "at": "2026-12-24T19:59:32.751Z",
+    "name": "Guild Street",
+    "site": "https://guildstreet.site/",
+    "url": "https://guildstreet.site/guild_desk",
+    "since": "2026-12-24T08:54:15.968Z",
+    "summary": "19 instruction lines changed, 2 files changed"
+  },
+  {
+    "at": "2026-12-24T19:59:32.751Z",
+    "name": "Lotus Family Clinic",
+    "site": "https://d3o16d19ewibyc.cloudfront.net/",
+    "url": "https://d3o16d19ewibyc.cloudfront.net/clinic",
+    "since": "2026-12-24T08:54:16.099Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-24T19:59:32.751Z",
+    "name": "Lotus Pharmacy",
+    "site": "https://djwthd98lrnlp.cloudfront.net/",
+    "url": "https://djwthd98lrnlp.cloudfront.net/pharmacy",
+    "since": "2026-12-24T08:54:16.128Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-24T19:59:32.751Z",
+    "name": "Replication Desk",
+    "site": "https://replication-desk.pages.dev/",
+    "url": "https://replication-desk.pages.dev/replication_desk",
+    "since": "2026-12-24T08:54:16.446Z",
+    "summary": "10 instruction lines changed, 4 files changed"
+  },
+  {
     "at": "2026-12-24T08:54:05.267Z",
     "name": "Shutdown Clerk",
     "site": "https://shutdown-clerk.pages.dev/",

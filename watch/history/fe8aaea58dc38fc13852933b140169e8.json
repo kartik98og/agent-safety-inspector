@@ -1778,6 +1778,22 @@
       "actions": [],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-24T19:59:54.075Z",
+      "verdict": "caution",
+      "score": 97,
+      "fingerprint": "a9b3930f5000fbc9ecf823fbeda19df45212065227f718e2309382961ab48261",
+      "files": [
+        {
+          "url": "https://news.packetwraith.site/agent/agent-manifest.json",
+          "sha256": "5749fb14945b11a673d5891b6e30963f1eac1f0f4f154b4ef5562540c7abaebc"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
     }
   ]
 }

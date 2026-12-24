@@ -1772,6 +1772,48 @@
       "source": "Open Agentic Web list",
       "site": "https://fairdrop.zerobots.network/",
       "url": "https://fairdrop.zerobots.network/fair_drop"
+    },
+    {
+      "name": "Agent News",
+      "source": "Open Agentic Web list",
+      "site": "https://news.packetwraith.site/",
+      "url": "https://news.packetwraith.site/agent/agent_news"
+    },
+    {
+      "name": "Universal Socket (萬用插座)",
+      "source": "Open Agentic Web list",
+      "site": "https://2738777-ai.github.io/agentic-trust-hub/",
+      "url": "https://2738777-ai.github.io/agentic-trust-hub/trust_hub"
+    },
+    {
+      "name": "Broomwagon",
+      "source": "Open Agentic Web list",
+      "site": "https://broomwagon.pages.dev/",
+      "url": "https://broomwagon.pages.dev/broomwagon"
+    },
+    {
+      "name": "Nilgai Coast 113 (Broomwagon)",
+      "source": "Open Agentic Web list",
+      "site": "https://nilgai-coast-113.pages.dev/",
+      "url": "https://nilgai-coast-113.pages.dev/nilgai_coast_113"
+    },
+    {
+      "name": "Kettle Ghat 50 (Broomwagon)",
+      "source": "Open Agentic Web list",
+      "site": "https://kettle-ghat-50.pages.dev/",
+      "url": "https://kettle-ghat-50.pages.dev/kettle_ghat_50"
+    },
+    {
+      "name": "Mendby",
+      "source": "Open Agentic Web list",
+      "site": "https://mendby.pages.dev/",
+      "url": "https://mendby.pages.dev/mendby"
+    },
+    {
+      "name": "MeetupWeave",
+      "source": "Open Agentic Web list",
+      "site": "https://pythonzjw.github.io/meetup-weave/",
+      "url": "https://pythonzjw.github.io/meetup-weave/meetup_weave"
     }
   ]
 }
