@@ -1736,6 +1736,42 @@
       "source": "Open Agentic Web list",
       "site": "https://first-hour-help.pages.dev/",
       "url": "https://first-hour-help.pages.dev/first_hour"
+    },
+    {
+      "name": "OpenRFQ Supplier A",
+      "source": "Open Agentic Web list",
+      "site": "https://lab-sa.komalvardhan.com/",
+      "url": "https://lab-sa.komalvardhan.com/supplier_a"
+    },
+    {
+      "name": "OpenRFQ Supplier B",
+      "source": "Open Agentic Web list",
+      "site": "https://lab-sb.komalvardhan.com/",
+      "url": "https://lab-sb.komalvardhan.com/supplier_b"
+    },
+    {
+      "name": "Dispatch Lab",
+      "source": "Open Agentic Web list",
+      "site": "https://schultzenator.github.io/dispatch-lab-agentic/",
+      "url": "https://schultzenator.github.io/dispatch-lab-agentic/dispatch_lab"
+    },
+    {
+      "name": "Handshake",
+      "source": "Open Agentic Web list",
+      "site": "https://tqthinh704.github.io/handshake-agentic-web/",
+      "url": "https://tqthinh704.github.io/handshake-agentic-web/handshake"
+    },
+    {
+      "name": "ZeroBots",
+      "source": "Open Agentic Web list",
+      "site": "https://zerobots.network/agentic/",
+      "url": "https://zerobots.network/agentic/zerobots"
+    },
+    {
+      "name": "Fair Drop",
+      "source": "Open Agentic Web list",
+      "site": "https://fairdrop.zerobots.network/",
+      "url": "https://fairdrop.zerobots.network/fair_drop"
     }
   ]
 }

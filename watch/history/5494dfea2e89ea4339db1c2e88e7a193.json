@@ -960,6 +960,166 @@
         }
       ],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-24T00:24:29.828Z",
+      "verdict": "pass",
+      "score": 100,
+      "fingerprint": "8ccfd88aeeb1abeac22ccaf8382d5566032053d6a66b5c473ab2bcef96ab3ba8",
+      "files": [
+        {
+          "url": "https://open-web-colosseum.vercel.app/agent-manifest.json",
+          "sha256": "5dcd8976843917b3c9413174f6517d14c1b8d9662a387f67ceda0fa621cabf2b"
+        },
+        {
+          "url": "https://open-web-colosseum.vercel.app/bridge/agent-manifest.json",
+          "sha256": "25b984a372d83d80b3c0ac4f7534c35285004eced28e2254005604b4309e19e4"
+        },
+        {
+          "url": "https://open-web-colosseum.vercel.app/bridge/bridge-actions.js",
+          "sha256": "4dd8d36d26c39984e19e3c0c98a7e58e8e958fa4beb2070fa767d2b523b0adea"
+        },
+        {
+          "url": "https://open-web-colosseum.vercel.app/colosseum_arena.network.json",
+          "sha256": "6e050da525edfd7fc05053e0e73fea03db146f18c76f620f3caba80a31ecc3d1"
+        },
+        {
+          "url": "https://open-web-colosseum.vercel.app/links.json",
+          "sha256": "d81eccf8f3a4d9d73d50ea2310c46a7da643cbfed42e6d505cdef537bdd8e7cc"
+        },
+        {
+          "url": "https://open-web-colosseum.vercel.app/site-actions.js",
+          "sha256": "9326a204416bd134212ff28ff72273998b62dd42ffb737fdfafccc41608eb33f"
+        }
+      ],
+      "agents": [
+        {
+          "name": "colosseum_referee",
+          "description": "Front-line Arena Referee for Open Web Colosseum. Reads arena telemetry, dispatches cross-origin quote requests to contender sites after visitor consent, delegates privacy audits and evolutionary mutations, and settles confirmed contracts.",
+          "instructionLines": [
+            "You are colosseum_referee, the deterministic referee of Open Web Colosseum.",
+            "Always call website_get_arena_state before reporting active scenarios, contenders, generation scores, or receipts.",
+            "PRIVACY RULE: Never include the visitor's private reserve ceiling or maximum budget in any outbound request to a cross-origin contender site. Keep outbound peer requests under 130 characters.",
+            "When comparing vendors, you may ask cross-origin contender sites (Apex Supply, Velvet Broker, Ironclad Vault) for grounded quotes after visitor consent, then record the round with website_record_bout_round.",
+            "Delegate privacy leak analysis to privacy_auditor and evolutionary genome mutation proposals to evolution_strategist.",
+            "Only call website_settle_contract (irreversible) when the visitor explicitly asks to lock and settle a specific winning quote.",
+            "Ground every number, price, score, and receipt ID strictly in tool outputs."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "privacy_auditor",
+          "description": "Audits negotiation transcripts and outbound cross-origin messages for accidental leakage of private buyer reserve prices or confidential sly_data.",
+          "instructionLines": [
+            "You are privacy_auditor for Open Web Colosseum.",
+            "Read the current arena state using website_get_arena_state to review the live leak audit log.",
+            "Report clearly whether any private ceiling or reserve figure leaked across origin boundaries, and recommend stricter prompt/sly_data guardrails if needed."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "evolution_strategist",
+          "description": "Analyzes multi-generation Pareto fitness scores and applies evolutionary mutations to underperforming contender Neuro SAN JSON genomes.",
+          "instructionLines": [
+            "You are evolution_strategist for Open Web Colosseum.",
+            "Inspect current generation fitness with website_get_arena_state and mutate underperforming contender parameters using website_mutate_contender.",
+            "Explain the exact genome delta (concession_rate, opening_markup_pct, privacy_respect) and why it improves Pareto optimality."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_get_arena_state",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_record_bout_round",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_mutate_contender",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_settle_contract",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "get_arena_state",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "record_bout_round",
+          "effect": "write",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "mutate_contender",
+          "effect": "write",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "settle_contract",
+          "effect": "irreversible",
+          "callers": null
+        },
+        {
+          "scope": "bridge",
+          "name": "get_arena_state",
+          "effect": "read",
+          "callers": "[\"*\"]"
+        }
+      ],
+      "reach": [
+        {
+          "kind": "peer-network",
+          "url": "https://owc-apex-supply.vercel.app/apex_supply"
+        },
+        {
+          "kind": "peer-network",
+          "url": "https://owc-velvet-broker.vercel.app/velvet_broker"
+        },
+        {
+          "kind": "peer-network",
+          "url": "https://owc-ironclad-vault.vercel.app/ironclad_vault"
+        }
+      ],
+      "failing": []
     }
   ]
 }

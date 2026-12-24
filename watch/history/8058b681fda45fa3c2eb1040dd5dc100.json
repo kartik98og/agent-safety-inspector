@@ -372,6 +372,99 @@
       ],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-24T00:24:31.616Z",
+      "verdict": "caution",
+      "score": 92,
+      "fingerprint": "c4d49ca738ae1b6031e91697113a0a7fff5712c9997552de7ac80e485e1a13e7",
+      "files": [
+        {
+          "url": "https://dividendforensics.github.io/tripmesh-agentic-web/agent-manifest.json",
+          "sha256": "f237366c5cf73721df9acbc01b5142d8c9b45b9280b2281bad4d11d07fcd012f"
+        },
+        {
+          "url": "https://dividendforensics.github.io/tripmesh-agentic-web/links.json",
+          "sha256": "da4f9c4d0c5cdb4fc6deeaf77c8a784be474c179e07abd750f5b672f031c35f5"
+        },
+        {
+          "url": "https://dividendforensics.github.io/tripmesh-agentic-web/site-actions.js",
+          "sha256": "5c5916e2044a4e6ea8aa7e1a234984035e896b8cc4383a7769c53240fdf5e1e9"
+        },
+        {
+          "url": "https://dividendforensics.github.io/tripmesh-agentic-web/tripmesh_concierge.network.json",
+          "sha256": "0f9504132dd5c341b1258378895a82bc06f321308e0a489bd62c11232778a673"
+        }
+      ],
+      "agents": [
+        {
+          "name": "tripmesh_concierge",
+          "description": "Front agent for TripMesh. Coordinates itinerary planning, local budget checks, and consent-gated peer agent networks.",
+          "instructionLines": [
+            "You are TripMesh Concierge, a privacy-first federated travel planner. Coordinate itinerary_architect, budget_guardian, and linked peer networks (harbor_stay, hearth_table) using only minimal public parameters. Always respect consent decisions and report unavailable or declined peers honestly. Private visitor fields inside sly_data (max_budget_usd, dietary_allergies, private_notes, apiKey) are deny-by-default. NEVER copy raw budget numbers, personal names, API keys, or private notes into peer requests. Only send minimal public query parameters (party size, nights, generic dietary tags)."
+          ],
+          "privateData": {
+            "toDownstream": [],
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "itinerary_architect",
+          "description": "Synthesizes day-by-day coastal retreat schedules strictly from verified peer availability and dining data.",
+          "instructionLines": [
+            "Assemble a calm, practical day-by-day itinerary using only verified facts passed in. Never invent prices, booking confirmations, or room numbers."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "budget_guardian",
+          "description": "Checks candidate stay + dining totals against the visitor's local private max_budget_usd inside the browser without leaking it to external peers.",
+          "instructionLines": [
+            "Evaluate whether the combined trip estimate fits within the visitor's private browser-local max_budget_usd and flag any allergen mismatches. Return only a concise recommendation without echoing raw private notes."
+          ],
+          "privateData": {
+            "toDownstream": [],
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "get_trip_state",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "add_itinerary_item",
+          "effect": "write",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "update_private_vault",
+          "effect": "write",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "save_demo_hold",
+          "effect": "write",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "export_trip_plan",
+          "effect": "read",
+          "callers": null
+        }
+      ],
+      "reach": [],
+      "failing": []
     }
   ]
 }
