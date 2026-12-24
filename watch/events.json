@@ -1,5 +1,109 @@
 [
   {
+    "at": "2026-12-24T08:54:05.267Z",
+    "name": "Shutdown Clerk",
+    "site": "https://shutdown-clerk.pages.dev/",
+    "url": "https://shutdown-clerk.pages.dev/shutdown_clerk",
+    "since": "2026-12-24T00:24:15.850Z",
+    "summary": "3 files changed"
+  },
+  {
+    "at": "2026-12-24T08:54:05.267Z",
+    "name": "OpenRFQ Procurement Desk",
+    "site": "https://lab-buyer.komalvardhan.com/",
+    "url": "https://lab-buyer.komalvardhan.com/procurement_desk",
+    "since": "2026-12-24T00:24:17.985Z",
+    "summary": "2 instruction lines changed, 2 files changed"
+  },
+  {
+    "at": "2026-12-24T08:54:05.267Z",
+    "name": "Gatehouse",
+    "site": "https://zuhairhalawa.github.io/gatehouse/",
+    "url": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+    "since": "2026-12-24T00:24:19.315Z",
+    "summary": "10 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-24T08:54:05.267Z",
+    "name": "Guild Street",
+    "site": "https://guildstreet.site/",
+    "url": "https://guildstreet.site/guild_desk",
+    "since": "2026-12-24T00:24:25.250Z",
+    "summary": "7 instruction lines changed, 3 files changed"
+  },
+  {
+    "at": "2026-12-24T08:54:05.267Z",
+    "name": "Lotus Family Clinic",
+    "site": "https://d3o16d19ewibyc.cloudfront.net/",
+    "url": "https://d3o16d19ewibyc.cloudfront.net/clinic",
+    "since": "2026-12-24T00:24:25.870Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-24T08:54:05.267Z",
+    "name": "Tally House (Guild Street arbiter)",
+    "site": "https://arbiter.guildstreet.site/",
+    "url": "https://arbiter.guildstreet.site/guild_arbiter",
+    "since": "2026-12-24T00:24:25.800Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-24T08:54:05.267Z",
+    "name": "SciLab 12",
+    "site": "https://scilab-12-368646961693.asia-southeast1.run.app/",
+    "url": "https://scilab-12-368646961693.asia-southeast1.run.app/agents/scilab12",
+    "since": "2026-12-24T00:24:28.720Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-24T08:54:05.267Z",
+    "name": "Altera News",
+    "site": "https://news.packetwraith.site/",
+    "url": "https://news.packetwraith.site/agent/altera_news",
+    "since": "2026-12-24T00:24:34.749Z",
+    "summary": "18 actions removed, 6 files changed"
+  },
+  {
+    "at": "2026-12-24T08:54:05.267Z",
+    "name": "ClaimLens",
+    "site": "https://claimlens-web.github.io/",
+    "url": "https://claimlens-web.github.io/claimlens",
+    "since": "2026-12-24T00:24:33.891Z",
+    "summary": "11 instruction lines changed, 1 new contact, 3 files changed"
+  },
+  {
+    "at": "2026-12-24T08:54:05.267Z",
+    "name": "StatutoryRights Desk",
+    "site": "https://statutory-rights-desk.github.io/",
+    "url": "https://statutory-rights-desk.github.io/statutory_rights",
+    "since": "2026-12-24T00:24:34.087Z",
+    "summary": "2 files changed"
+  },
+  {
+    "at": "2026-12-24T08:54:05.267Z",
+    "name": "OpenRFQ Supplier A",
+    "site": "https://lab-sa.komalvardhan.com/",
+    "url": "https://lab-sa.komalvardhan.com/supplier_a",
+    "since": "2026-12-24T00:24:35.530Z",
+    "summary": "2 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-24T08:54:05.267Z",
+    "name": "OpenRFQ Supplier B",
+    "site": "https://lab-sb.komalvardhan.com/",
+    "url": "https://lab-sb.komalvardhan.com/supplier_b",
+    "since": "2026-12-24T00:24:35.483Z",
+    "summary": "2 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-24T08:54:05.267Z",
+    "name": "Handshake",
+    "site": "https://tqthinh704.github.io/handshake-agentic-web/",
+    "url": "https://tqthinh704.github.io/handshake-agentic-web/handshake",
+    "since": "2026-12-24T00:24:35.632Z",
+    "summary": "4 instruction lines changed, 1 file changed"
+  },
+  {
     "at": "2026-12-23T19:58:29.496Z",
     "name": "Guild Street",
     "site": "https://guildstreet.site/",

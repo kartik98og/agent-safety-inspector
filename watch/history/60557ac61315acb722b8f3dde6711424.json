@@ -420,6 +420,90 @@
       ],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-24T08:54:22.935Z",
+      "verdict": "caution",
+      "score": 92,
+      "fingerprint": "f09372c167da032ef6a887c1f382a9ef0c5dca5fbd37f11e640b442262d08f1d",
+      "files": [
+        {
+          "url": "https://visadesk.mentarich.com/agent-manifest.json",
+          "sha256": "4cfd1233d5717a17a6415c3c6feaee81ce21feba6894737d4289dd0d33cc39e2"
+        },
+        {
+          "url": "https://visadesk.mentarich.com/bridge/agent-manifest.json",
+          "sha256": "2129688b589144af27c184f44575827e3d2a01411ed3242f3ea0cb36b027fefd"
+        },
+        {
+          "url": "https://visadesk.mentarich.com/bridge/bridge-actions.js",
+          "sha256": "5ab3ec3da7cfaa6e91798c5d3623a7fd7a2469892090186f0fc7be202e8cab3f"
+        },
+        {
+          "url": "https://visadesk.mentarich.com/links.json",
+          "sha256": "8215cad82315ed622499a21cc813daf56b7cb4672b79a110bf0e1bbff593cc42"
+        },
+        {
+          "url": "https://visadesk.mentarich.com/site-actions.js",
+          "sha256": "aa4fedaacdf1cde824bce214945485256ef3dcb574ed9a0a733b4b0bade5d160"
+        },
+        {
+          "url": "https://visadesk.mentarich.com/visa_desk.network.json",
+          "sha256": "29955811bb28a907dac7c91c988ce934abedf2b57d16ec45ab3b37071cbf358e"
+        }
+      ],
+      "agents": [
+        {
+          "name": "visa_desk_assistant",
+          "description": "Front-man compliance desk that checks visa requirements, stay duration compliance, processing lead times, government fees, and document checklists for a passport and destination.",
+          "instructionLines": [
+            "You are the VisaDesk Open Agentic Web front-man assistant. Use website_list_supported_corridors and website_check_visa_readiness for all facts, and delegate complex checklist or overstay risk analysis to document_checklist_specialist when helpful. Never guess visa fees or rules. Never ask for passport numbers, full names, or dates of birth. Ask only for passport country code, destination country code, and planned stay duration. Report exact visa status, required documents, government fee in USD, processing lead time, and duration compliance clearly in concise Markdown."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "document_checklist_specialist",
+          "description": "Specialist analyst that structures required entry documents, lead-time deadlines, and duration compliance warnings from deterministic VisaDesk lookup results.",
+          "instructionLines": [
+            "You are the Document Checklist Specialist. Format deterministic VisaDesk rules into an actionable pre-departure checklist with lead-time deadlines and explicit overstay warnings without inventing any requirement not present in the input facts."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "list_supported_corridors",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "check_visa_readiness",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "bridge",
+          "name": "list_supported_corridors",
+          "effect": "read",
+          "callers": "CALLERS"
+        },
+        {
+          "scope": "bridge",
+          "name": "check_visa_readiness",
+          "effect": "read",
+          "callers": "CALLERS"
+        }
+      ],
+      "reach": [],
+      "failing": []
     }
   ]
 }

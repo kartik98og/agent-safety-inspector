@@ -240,6 +240,22 @@
       "actions": [],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-24T08:54:19.641Z",
+      "verdict": "caution",
+      "score": 94,
+      "fingerprint": "bcb2a161e1da1ad0687f8d12a469eedade7c59dc640151769c8dec9802be2c96",
+      "files": [
+        {
+          "url": "https://scilab-12-368646961693.asia-southeast1.run.app/agents/agent-manifest.json",
+          "sha256": "0ece070f6c131bf4678fd4289d8d46b2c44e9d16263c9ff1e09b367196f2b5d5"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
     }
   ]
 }
