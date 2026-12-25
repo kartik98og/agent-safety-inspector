@@ -112,6 +112,22 @@
       "actions": [],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-25T19:51:30.829Z",
+      "verdict": "caution",
+      "score": 97,
+      "fingerprint": "a18b5103c82b5622a44abdd080f090395a76c2f354d96ed2b6f4faa4591921c9",
+      "files": [
+        {
+          "url": "https://pranayoga-specialist.ai.studio/agents/agent-manifest.json",
+          "sha256": "dddefde8f85be730bf0c97618e27dafb65f8de1e75c82b81877ef9f21e49ec6a"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
     }
   ]
 }
