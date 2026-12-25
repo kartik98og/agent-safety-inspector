@@ -112,6 +112,22 @@
       "actions": [],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-25T00:17:00.918Z",
+      "verdict": "caution",
+      "score": 97,
+      "fingerprint": "e087405246b9bad586576ba0f3e2ed67b285e4a561f00bad0e6164c31b4cc85b",
+      "files": [
+        {
+          "url": "https://remix-study-ai-3195.ai.studio/agents/agent-manifest.json",
+          "sha256": "6b43b396ba4708e5ffe9da06909bc2059e55b300f2434bc4181ca3a842d83bd6"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
     }
   ]
 }

@@ -64,6 +64,22 @@
       "actions": [],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-25T00:17:08.423Z",
+      "verdict": "caution",
+      "score": 97,
+      "fingerprint": "723315d0bf6828c6b941f56936de0a60412ac6f1dbaaf22750e110883fa361d1",
+      "files": [
+        {
+          "url": "https://study-ai-3195.ai.studio/agents/agent-manifest.json",
+          "sha256": "214ae982ff142c6525c8ea1640fea94df4c6e46bd958b01c5cb60a829f59c6fd"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
     }
   ]
 }
