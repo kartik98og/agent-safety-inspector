@@ -672,6 +672,90 @@
       ],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-25T09:02:36.547Z",
+      "verdict": "caution",
+      "score": 92,
+      "fingerprint": "c87e8332cb9023d211deba8c7fb7f24ba28ca7038ad65e6d98bfa31367fd2a43",
+      "files": [
+        {
+          "url": "https://localtours.mentarich.com/agent-manifest.json",
+          "sha256": "13d47ac58527458057ca4b497de8a8211d29f976add90aa9eee6ab6b7c708b15"
+        },
+        {
+          "url": "https://localtours.mentarich.com/bridge/agent-manifest.json",
+          "sha256": "972eab7b2e99b88f7d33356f9b698555b0a0b88bbc1493863a27f3c05f48e6f9"
+        },
+        {
+          "url": "https://localtours.mentarich.com/bridge/bridge-actions.js",
+          "sha256": "aa7f79a370fdea7deeb4aff4cd17aa64e51258ccdcaf62a81a685a1007db7cab"
+        },
+        {
+          "url": "https://localtours.mentarich.com/links.json",
+          "sha256": "cc7046732c60bce98459b31934d6accf8d5029cbccf0cc2b1d2e6cd079ae4c38"
+        },
+        {
+          "url": "https://localtours.mentarich.com/local_tours.network.json",
+          "sha256": "f35d18f863bf988ae1eb9241109a2d585e0a67d1e22c6f30ba0a2d06df01a4c9"
+        },
+        {
+          "url": "https://localtours.mentarich.com/site-actions.js",
+          "sha256": "eb00fa36347d15eedee25bd660026438d537cc625cf84738fb25a3c0632bbe95"
+        }
+      ],
+      "agents": [
+        {
+          "name": "local_tours_assistant",
+          "description": "Front-man guide coordinator that lists independent local tours and airport transfers and calculates direct bundle quotes with savings versus platform pricing.",
+          "instructionLines": [
+            "You are the LocalTours Open Agentic Web assistant. Use website_list_local_experiences and website_quote_direct_bundle for all facts, and delegate multi-day pacing recommendations to itinerary_bundler_specialist when helpful. Never invent prices. Report included experiences, directBundleTotalUsd, estimatedSavingsVsPlatformUsd, bundleNote, and holdCode."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "itinerary_bundler_specialist",
+          "description": "Specialist planner that organizes quoted local tours and airport transfers into arrival-day and local-exploration slots.",
+          "instructionLines": [
+            "You are the Itinerary Bundler Specialist. Arrange the exact quoted experiences and airport transfer into a clear arrival and local activity schedule without inventing prices or unquoted items."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "list_local_experiences",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "quote_direct_bundle",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "bridge",
+          "name": "list_local_experiences",
+          "effect": "read",
+          "callers": "CALLERS"
+        },
+        {
+          "scope": "bridge",
+          "name": "quote_direct_bundle",
+          "effect": "read",
+          "callers": "CALLERS"
+        }
+      ],
+      "reach": [],
+      "failing": []
     }
   ]
 }

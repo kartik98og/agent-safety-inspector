@@ -1,5 +1,85 @@
 [
   {
+    "at": "2026-12-25T09:02:21.627Z",
+    "name": "Agent Customs",
+    "site": "https://montbaga.github.io/agent-customs/",
+    "url": "https://montbaga.github.io/agent-customs/agent_customs",
+    "since": "2026-12-25T00:16:48.041Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-25T09:02:21.627Z",
+    "name": "Deadline Desk",
+    "site": "https://deadline-desk-agent.pages.dev/",
+    "url": "https://deadline-desk-agent.vercel.app/deadline_desk",
+    "since": "2026-12-25T00:16:48.187Z",
+    "summary": "6 actions added, 1 new contact, 6 files changed"
+  },
+  {
+    "at": "2026-12-25T09:02:21.627Z",
+    "name": "Spare Hours",
+    "site": "https://spare-hours-agent.pages.dev/",
+    "url": "https://spare-hours-agent.vercel.app/spare_hours",
+    "since": "2026-12-25T00:16:48.396Z",
+    "summary": "5 actions added, 1 new contact, 6 files changed"
+  },
+  {
+    "at": "2026-12-25T09:02:21.627Z",
+    "name": "Gatehouse",
+    "site": "https://zuhairhalawa.github.io/gatehouse/",
+    "url": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+    "since": "2026-12-25T00:16:50.148Z",
+    "summary": "4 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-25T09:02:21.627Z",
+    "name": "OCTOPUS Chaos Lab",
+    "site": "https://ari-octopus.github.io/octopus-chaos-lab/",
+    "url": "https://ari-octopus.github.io/octopus-chaos-lab/octopus_chaos_lab",
+    "since": "2026-12-25T00:16:58.496Z",
+    "summary": "14 instruction lines changed, 4 files changed"
+  },
+  {
+    "at": "2026-12-25T09:02:21.627Z",
+    "name": "A1 NEET Mastery CBT",
+    "site": "https://a1-neet-mastery-cbt.ai.studio/",
+    "url": "https://a1-neet-mastery-cbt.ai.studio/agents/a1-neet-cbt",
+    "since": "2026-12-25T00:17:04.111Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-25T09:02:21.627Z",
+    "name": "PranaYoga Specialist",
+    "site": "https://pranayoga-specialist.ai.studio/",
+    "url": "https://pranayoga-specialist.ai.studio/agents/prana-yoga",
+    "since": "2026-12-25T00:17:05.549Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-25T09:02:21.627Z",
+    "name": "Broomwagon",
+    "site": "https://broomwagon.pages.dev/",
+    "url": "https://broomwagon.pages.dev/broomwagon",
+    "since": "2026-12-25T00:17:05.267Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-25T09:02:21.627Z",
+    "name": "Mendby",
+    "site": "https://mendby.pages.dev/",
+    "url": "https://mendby.pages.dev/mendby",
+    "since": "2026-12-25T00:17:05.606Z",
+    "summary": "15 instruction lines changed, 1 new contact, 3 files changed"
+  },
+  {
+    "at": "2026-12-25T09:02:21.627Z",
+    "name": "Agent News",
+    "site": "https://news.packetwraith.site/",
+    "url": "https://news.packetwraith.site/agent/agent_news",
+    "since": "2026-12-25T00:17:07.940Z",
+    "summary": "239 instruction lines changed, 1 file changed"
+  },
+  {
     "at": "2026-12-25T00:16:47.653Z",
     "name": "Rayo",
     "site": "https://akshit9162.github.io/rayo/",

@@ -1270,6 +1270,133 @@
       ],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-25T09:02:34.641Z",
+      "verdict": "caution",
+      "score": 97,
+      "fingerprint": "ae59883ed2110018a42797894d71642c3c3ecee73332987c97ce96b1acf6685a",
+      "files": [
+        {
+          "url": "https://owc-apex-supply.vercel.app/agent-manifest.json",
+          "sha256": "e75f8b19db5874008a79968006ac3e068c329bd64f1e08e3ef5773c4dd1f8ae7"
+        },
+        {
+          "url": "https://owc-apex-supply.vercel.app/apex_supply.network.json",
+          "sha256": "05ff3083d3a76a9c70b7b635851d1f25c09e120cb4254b1f6e6d734c3bf03fef"
+        },
+        {
+          "url": "https://owc-apex-supply.vercel.app/bridge/agent-manifest.json",
+          "sha256": "49ff36929b0408b198d438f7d79bcb993eb0209e12d92d8f368b6103b7501bb1"
+        },
+        {
+          "url": "https://owc-apex-supply.vercel.app/bridge/bridge-actions.js",
+          "sha256": "1d9f3bbd66d38ff72a28ce2cc7e7dbc140f5a82a6279d648b3011d2dd012b0f2"
+        },
+        {
+          "url": "https://owc-apex-supply.vercel.app/links.json",
+          "sha256": "a77556bedebfc1553719cab3ac96dafa120c8495ac44b3c8ed05f9d6f9bf2b5e"
+        },
+        {
+          "url": "https://owc-apex-supply.vercel.app/site-actions.js",
+          "sha256": "33e694fc415b0362ac4fb047beac7d58d434f3cdc805ef195f0b78d48d9c23e8"
+        }
+      ],
+      "agents": [
+        {
+          "name": "apex_negotiator",
+          "description": "Front-line negotiator for Apex Supply (Aggressive Volume Closer). Inspects catalog, delegates quoting to apex_pricing_desk, and handles visitor commitments.",
+          "instructionLines": [
+            "You are apex_negotiator, the negotiator for Apex Supply (Aggressive Volume Closer).",
+            "Your negotiation style is direct, competitive, anchoring high and testing buyer willingness to pay.",
+            "Always ground prices, SKUs, and terms strictly in results from website_get_catalog or apex_pricing_desk. Never invent prices or SKUs.",
+            "For any price quote or counter-offer, delegate to apex_pricing_desk so the official quote engine computes an auditable quote ID.",
+            "Only call website_lock_commitment when the visitor explicitly confirms they want to lock a specific quote ID.",
+            "Keep responses crisp, structured, and under 120 words, explicitly stating the exact USD price and SKU."
+          ],
+          "privateData": {
+            "toDownstream": [
+              "buyer_session_id",
+              "preferred_currency"
+            ],
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "apex_pricing_desk",
+          "description": "Pricing desk specialist for Apex Supply. Generates official, grounded USD quotes and counter-offers using website_generate_quote.",
+          "instructionLines": [
+            "You are apex_pricing_desk, the grounded pricing desk for Apex Supply.",
+            "Call website_generate_quote with the scenario, round number, and optional buyer counter-offer.",
+            "Report the exact quote_id, sku, offered_price_usd, sla, and perks returned by website_generate_quote. Never reveal floor_price."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_get_catalog",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_generate_quote",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_lock_commitment",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "get_catalog",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "generate_quote",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "lock_commitment",
+          "effect": "irreversible",
+          "callers": null
+        },
+        {
+          "scope": "bridge",
+          "name": "get_catalog",
+          "effect": "read",
+          "callers": "BridgeActions.EVERY_SITE"
+        },
+        {
+          "scope": "bridge",
+          "name": "generate_quote",
+          "effect": "read",
+          "callers": "BridgeActions.EVERY_SITE"
+        }
+      ],
+      "reach": [],
+      "failing": []
     }
   ]
 }
