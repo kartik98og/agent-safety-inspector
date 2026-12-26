@@ -1,5 +1,85 @@
 [
   {
+    "at": "2026-12-26T18:53:09.830Z",
+    "name": "VeriWeb",
+    "site": "https://m1vj.github.io/agentic-proof-web/",
+    "url": "https://m1vj.github.io/agentic-proof-web/veriweb_verification",
+    "since": "2026-12-26T08:41:04.471Z",
+    "summary": "29 instruction lines changed, 2 files changed"
+  },
+  {
+    "at": "2026-12-26T18:53:09.830Z",
+    "name": "Mendby",
+    "site": "https://mendby.pages.dev/",
+    "url": "https://mendby.pages.dev/mendby",
+    "since": "2026-12-26T08:41:15.206Z",
+    "summary": "23 instruction lines changed, 2 files changed"
+  },
+  {
+    "at": "2026-12-26T18:53:09.830Z",
+    "name": "Collection Node: Art Institute of Chicago (unofficial)",
+    "site": "https://open-docent-aic.open-docent.workers.dev/",
+    "url": "https://open-docent-aic.open-docent.workers.dev/aic_collection",
+    "since": "2026-12-26T08:41:16.124Z",
+    "summary": "2 instruction lines changed, 2 files changed"
+  },
+  {
+    "at": "2026-12-26T18:53:09.830Z",
+    "name": "Collection Node: Cleveland Museum of Art (unofficial)",
+    "site": "https://open-docent-cma.open-docent.workers.dev/",
+    "url": "https://open-docent-cma.open-docent.workers.dev/cma_collection",
+    "since": "2026-12-26T08:41:16.069Z",
+    "summary": "2 instruction lines changed, 2 files changed"
+  },
+  {
+    "at": "2026-12-26T18:53:09.830Z",
+    "name": "Collection Node: The Met (unofficial)",
+    "site": "https://open-docent-met.open-docent.workers.dev/",
+    "url": "https://open-docent-met.open-docent.workers.dev/met_collection",
+    "since": "2026-12-26T08:41:16.180Z",
+    "summary": "2 instruction lines changed, 2 files changed"
+  },
+  {
+    "at": "2026-12-26T18:53:09.830Z",
+    "name": "Open Docent",
+    "site": "https://open-docent.open-docent.workers.dev/",
+    "url": "https://open-docent.open-docent.workers.dev/open_docent",
+    "since": "2026-12-26T08:41:16.004Z",
+    "summary": "2 files changed"
+  },
+  {
+    "at": "2026-12-26T18:53:09.830Z",
+    "name": "Benchmark Lens",
+    "site": "https://benchmark-lens-app.vercel.app/",
+    "url": "https://benchmark-lens-app.vercel.app/agents/benchmark_lens",
+    "since": "2026-12-26T08:41:16.450Z",
+    "summary": "11 instruction lines changed, 1 action added, 5 files changed"
+  },
+  {
+    "at": "2026-12-26T18:53:09.830Z",
+    "name": "ESSM Agentify Studio",
+    "site": "https://agentify.essm.cloud/",
+    "url": "https://agentify.essm.cloud/agentify_studio",
+    "since": "2026-12-26T08:41:17.763Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-26T18:53:09.830Z",
+    "name": "ApexLab Diagnostics (ESSM Showcase)",
+    "site": "https://lab.agentic.essm.cloud/",
+    "url": "https://lab.agentic.essm.cloud/diagnostic_lab",
+    "since": "2026-12-26T08:41:17.777Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-26T18:53:09.830Z",
+    "name": "MedPlus Community Pharmacy (ESSM Showcase)",
+    "site": "https://pharmacy.agentic.essm.cloud/",
+    "url": "https://pharmacy.agentic.essm.cloud/pharmacy_store",
+    "since": "2026-12-26T08:41:17.863Z",
+    "summary": "1 file changed"
+  },
+  {
     "at": "2026-12-26T08:40:59.091Z",
     "name": "Rayo",
     "site": "https://akshit9162.github.io/rayo/",
