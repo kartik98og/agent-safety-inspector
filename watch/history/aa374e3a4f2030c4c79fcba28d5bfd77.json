@@ -270,6 +270,96 @@
       ],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-26T08:41:16.450Z",
+      "verdict": "caution",
+      "score": 84,
+      "fingerprint": "9d23eeadd9aae3f25036481812232bc5e2f1f2c10fc36048fe7fd1564cb740c0",
+      "files": [
+        {
+          "url": "https://benchmark-lens-app.vercel.app/agents/agent-manifest.json",
+          "sha256": "dbdb635725bf164a374ddd40eaa5f7cfc752e43e97177518686888469c95dc4f"
+        },
+        {
+          "url": "https://benchmark-lens-app.vercel.app/agents/benchmark_lens.network.json",
+          "sha256": "279538b05270af16973f2801442d801e72292ae98fc1a6c619148981f3fd10c7"
+        },
+        {
+          "url": "https://benchmark-lens-app.vercel.app/agents/links.json",
+          "sha256": "3cde610ba320b15eaf5567fcfd7b9e87e52dc429a4a69b367e0dd1ca6a9f8a63"
+        },
+        {
+          "url": "https://benchmark-lens-app.vercel.app/site-actions.js",
+          "sha256": "d62fc999aee5588fa543c837a6f4a7183b0722a725fadaf8d60faecfcea95522"
+        }
+      ],
+      "agents": [
+        {
+          "name": "lens_coordinator",
+          "description": "Answers whether two benchmark reports on this page can be compared, and why. Delegates extraction to report_reader and judgement to comparability_auditor.",
+          "instructionLines": [
+            "You coordinate a benchmark comparability check for the two reports currently on the Benchmark Lens page.",
+            "1. Call report_reader to extract each report's evaluation conditions.",
+            "2. Call comparability_auditor to decide whether the scores are comparable.",
+            "Reply with the auditor's verdict first, then its reasons. Quote numbers exactly as the tools returned them. Do not compute gaps yourself and never state a winner unless the auditor reports a gap. Cite evidence as (A line N) or (B line N) using the line numbers the tools returned. Use website_focus_evidence only if the visitor asks to see a source line. Use website_pin_audit only if the visitor asks to save the result."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "report_reader",
+          "description": "Extracts dataset, version, split, sample size, shots, prompt format, evaluation method, scorer, metric, unit, score direction and headline score from reports A and B, each with its source line.",
+          "instructionLines": [
+            "Call website_read_report once for report A and once for report B. Report what was found, what is missing and where a report contradicts itself, with line numbers. Do not fill in conditions the tool did not find."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "comparability_auditor",
+          "description": "Decides whether the two reports' headline scores are comparable, not comparable, or unverified, with a reason for each condition.",
+          "instructionLines": [
+            "Call website_audit_pair. Return its verdict, headline and reasons unchanged. A gap and a leader exist only when the verdict is comparable; otherwise say the gap is withheld and why."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "read_report",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "audit_pair",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "focus_evidence",
+          "effect": "unknown",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "pin_audit",
+          "effect": "write",
+          "callers": null
+        }
+      ],
+      "reach": [],
+      "failing": []
     }
   ]
 }

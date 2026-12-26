@@ -1946,6 +1946,90 @@
       "source": "Open Agentic Web list",
       "site": "https://benchmark-lens-app.vercel.app/",
       "url": "https://benchmark-lens-app.vercel.app/agents/benchmark_lens"
+    },
+    {
+      "name": "SolScope Agentic",
+      "source": "Open Agentic Web list",
+      "site": "https://luemeng520-ops.github.io/solscope-agentic/",
+      "url": "https://luemeng520-ops.github.io/solscope-agentic/solscope_agentic"
+    },
+    {
+      "name": "YuiDeck",
+      "source": "Open Agentic Web list",
+      "site": "https://cherry7593.github.io/YuiDeck/",
+      "url": "https://cherry7593.github.io/YuiDeck/yui_deck"
+    },
+    {
+      "name": "RuleForge Web",
+      "source": "Open Agentic Web list",
+      "site": "https://vaquewei.github.io/ruleforge-web/",
+      "url": "https://vaquewei.github.io/ruleforge-web/ruleforge_studio"
+    },
+    {
+      "name": "TAPE",
+      "source": "Open Agentic Web list",
+      "site": "https://itsolaph.github.io/tape/",
+      "url": "https://itsolaph.github.io/tape/trace_doctor"
+    },
+    {
+      "name": "Kestrel Test Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://nihadmemmedli.github.io/kestrel-test-desk/",
+      "url": "https://nihadmemmedli.github.io/kestrel-test-desk/kestrel_test_desk"
+    },
+    {
+      "name": "OutageBench",
+      "source": "Open Agentic Web list",
+      "site": "https://outage-bench.pages.dev/",
+      "url": "https://outage-bench.pages.dev/outage_bench"
+    },
+    {
+      "name": "ExitDoor",
+      "source": "Open Agentic Web list",
+      "site": "https://romanfjose.github.io/exitdoor/",
+      "url": "https://romanfjose.github.io/exitdoor/exitdoor_desk"
+    },
+    {
+      "name": "ESSM Agentify Studio",
+      "source": "Open Agentic Web list",
+      "site": "https://agentify.essm.cloud/",
+      "url": "https://agentify.essm.cloud/agentify_studio"
+    },
+    {
+      "name": "ApexLab Diagnostics (ESSM Showcase)",
+      "source": "Open Agentic Web list",
+      "site": "https://lab.agentic.essm.cloud/",
+      "url": "https://lab.agentic.essm.cloud/diagnostic_lab"
+    },
+    {
+      "name": "MedPlus Community Pharmacy (ESSM Showcase)",
+      "source": "Open Agentic Web list",
+      "site": "https://pharmacy.agentic.essm.cloud/",
+      "url": "https://pharmacy.agentic.essm.cloud/pharmacy_store"
+    },
+    {
+      "name": "CareRoute",
+      "source": "Open Agentic Web list",
+      "site": "https://careroute-tau.vercel.app/",
+      "url": "https://careroute-tau.vercel.app/careroute_coordinator"
+    },
+    {
+      "name": "Riverbend Health Clinic (CareRoute)",
+      "source": "Open Agentic Web list",
+      "site": "https://riverbend-clinic.vercel.app/",
+      "url": "https://riverbend-clinic.vercel.app/riverbend_clinic"
+    },
+    {
+      "name": "Riverbend Rides (CareRoute)",
+      "source": "Open Agentic Web list",
+      "site": "https://riverbend-rides.vercel.app/",
+      "url": "https://riverbend-rides.vercel.app/riverbend_rides"
+    },
+    {
+      "name": "Riverbend Pharmacy (CareRoute)",
+      "source": "Open Agentic Web list",
+      "site": "https://riverbend-pharmacy.vercel.app/",
+      "url": "https://riverbend-pharmacy.vercel.app/riverbend_pharmacy"
     }
   ]
 }

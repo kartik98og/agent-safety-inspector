@@ -1,5 +1,85 @@
 [
   {
+    "at": "2026-12-26T08:40:59.091Z",
+    "name": "Rayo",
+    "site": "https://akshit9162.github.io/rayo/",
+    "url": "https://akshit9162.github.io/rayo/rayo",
+    "since": "2026-12-26T00:00:21.257Z",
+    "summary": "3 instruction lines changed, 1 new contact, 2 files changed"
+  },
+  {
+    "at": "2026-12-26T08:40:59.091Z",
+    "name": "Gatehouse",
+    "site": "https://zuhairhalawa.github.io/gatehouse/",
+    "url": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+    "since": "2026-12-26T00:00:22.615Z",
+    "summary": "6 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-26T08:40:59.091Z",
+    "name": "Guild Street",
+    "site": "https://guildstreet.site/",
+    "url": "https://guildstreet.site/guild_desk",
+    "since": "2026-12-26T00:00:28.532Z",
+    "summary": "4 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-26T08:40:59.091Z",
+    "name": "SciLab 12",
+    "site": "https://scilab-12-368646961693.asia-southeast1.run.app/",
+    "url": "https://scilab-12-368646961693.asia-southeast1.run.app/agents/scilab12",
+    "since": "2026-12-26T00:00:31.548Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-26T08:40:59.091Z",
+    "name": "LocalRig Studio",
+    "site": "https://localrig-studio.vercel.app/",
+    "url": "https://localrig-studio.vercel.app/localrig_studio",
+    "since": "2026-12-26T00:00:33.033Z",
+    "summary": "25 instruction lines changed, 1 action added, 2 new contacts, 3 files changed"
+  },
+  {
+    "at": "2026-12-26T08:40:59.091Z",
+    "name": "ModelSpec Atlas",
+    "site": "https://modelspec-atlas.vercel.app/",
+    "url": "https://modelspec-atlas.vercel.app/modelspec_atlas",
+    "since": "2026-12-26T00:00:33.061Z",
+    "summary": "3 instruction lines changed, 3 files changed"
+  },
+  {
+    "at": "2026-12-26T08:40:59.091Z",
+    "name": "Redwharf Couriers",
+    "site": "https://porden-courier.vercel.app/",
+    "url": "https://porden-courier.vercel.app/courier",
+    "since": "2026-12-26T00:00:38.427Z",
+    "summary": "4 instruction lines changed, 2 actions added, 2 files changed"
+  },
+  {
+    "at": "2026-12-26T08:40:59.091Z",
+    "name": "Wren & Ash",
+    "site": "https://porden-merchant.vercel.app/",
+    "url": "https://porden-merchant.vercel.app/merchant",
+    "since": "2026-12-26T00:00:38.307Z",
+    "summary": "4 instruction lines changed, 2 actions added, 2 files changed"
+  },
+  {
+    "at": "2026-12-26T08:40:59.091Z",
+    "name": "Mendby",
+    "site": "https://mendby.pages.dev/",
+    "url": "https://mendby.pages.dev/mendby",
+    "since": "2026-12-26T00:00:39.320Z",
+    "summary": "7 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-26T08:40:59.091Z",
+    "name": "Holovessel 络宇",
+    "site": "https://aphrogenes.com/holovessel/",
+    "url": "https://aphrogenes.com/holovessel/holovessel",
+    "since": "2026-12-26T00:00:26.626Z",
+    "summary": "2 files changed"
+  },
+  {
     "at": "2026-12-26T00:00:19.393Z",
     "name": "Hitokoto",
     "site": "https://promptbiblejp.github.io/hitokoto/",

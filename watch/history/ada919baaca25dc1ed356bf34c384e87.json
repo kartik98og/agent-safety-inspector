@@ -1295,6 +1295,105 @@
       ],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-26T08:41:12.505Z",
+      "verdict": "caution",
+      "score": 89,
+      "fingerprint": "d5e0e21a62e007ac175a94feeafe431d964a26fcf20325e7e1aae12a1d1a07a5",
+      "files": [
+        {
+          "url": "https://porden-courier.vercel.app/actions.js",
+          "sha256": "5ee9090330bde1704da77b86a3751d5e2c5a99c14b3b4f417a3291734d92826e"
+        },
+        {
+          "url": "https://porden-courier.vercel.app/actions.js",
+          "sha256": "5ee9090330bde1704da77b86a3751d5e2c5a99c14b3b4f417a3291734d92826e"
+        },
+        {
+          "url": "https://porden-courier.vercel.app/agent-manifest.json",
+          "sha256": "0abbd2bca4ce68dfe939cdbe45bad00d2cc2fce3cdb21fa8ecb6fb17ae21cba6"
+        },
+        {
+          "url": "https://porden-courier.vercel.app/agent-manifest.json",
+          "sha256": "0abbd2bca4ce68dfe939cdbe45bad00d2cc2fce3cdb21fa8ecb6fb17ae21cba6"
+        },
+        {
+          "url": "https://porden-courier.vercel.app/courier.network.json",
+          "sha256": "0dc619d2df845011428e1e8f0a13dadce459920b5f75a59c4fe5cbf8e60a8b88"
+        },
+        {
+          "url": "https://porden-courier.vercel.app/links.json",
+          "sha256": "dba025c8ebde415fa009601c5f474362d8de087c069e0da76a9d778953730544"
+        }
+      ],
+      "agents": [
+        {
+          "name": "courier_front",
+          "description": "Review a claim against the courier policy and propose the next decision.",
+          "instructionLines": [
+            "First decide what the input is. An approved damage-case request is JSON with transferId, caseType, data and approval and no task field: propose exactly one create_damage_case action whose arguments are that exact JSON. Never change its fields or values. Otherwise the browser supplies JSON with task review_claim (handoffId, version, status, evaluation and optional staffNote) or complete_claim (handoffId, version). Propose exactly one courier_claim_decision action using the supplied handoffId and version. Choose only a decision in evaluation.allowed. For a counter, use an allowed remedy; the server computes the amount. For clarify, use exactly the listed missing information. For complete_claim, use decision complete. Never invent terms, amounts, evidence or receipts. Explain the proposal in one plain sentence and return one CRUSE UI action component with the exact catalog reference. The browser asks the courier staff to review before writing. Use this exact canonical envelope and do not return XML tags, a bare action object or a different JSON shape: ```cruse-ui",
+            "{\"version\":1,\"components\":[{\"kind\":\"action\",\"id\":\"ACTION_NAME\",\"label\":\"SHORT LABEL\",\"action\":\"EXACT catalog ref\",\"arguments\":{\"FIELD\":\"VALUE\"}}]}",
+            "```"
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "create_damage_case",
+          "effect": "write",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "courier_claim_decision",
+          "effect": "write",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "merchant_file_claim",
+          "effect": "write",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "merchant_answer_clarification",
+          "effect": "write",
+          "callers": null
+        },
+        {
+          "scope": "bridge",
+          "name": "create_damage_case",
+          "effect": "write",
+          "callers": null
+        },
+        {
+          "scope": "bridge",
+          "name": "courier_claim_decision",
+          "effect": "write",
+          "callers": null
+        },
+        {
+          "scope": "bridge",
+          "name": "merchant_file_claim",
+          "effect": "write",
+          "callers": null
+        },
+        {
+          "scope": "bridge",
+          "name": "merchant_answer_clarification",
+          "effect": "write",
+          "callers": null
+        }
+      ],
+      "reach": [],
+      "failing": []
     }
   ]
 }
