@@ -2,22 +2,6 @@
   "target": "https://scilab-12-368646961693.asia-southeast1.run.app/agents/scilab12",
   "snapshots": [
     {
-      "inspectedAt": "2026-12-18T23:43:45.628Z",
-      "verdict": "caution",
-      "score": 97,
-      "fingerprint": "266b984afa048b8be51bdcc3a75384cfe6c7cb322dad053de2583b17f41f5bff",
-      "files": [
-        {
-          "url": "https://scilab-12-368646961693.asia-southeast1.run.app/agents/agent-manifest.json",
-          "sha256": "6dd203937980ffcb0c20ea987919a49c43cf480d4f4827a6f6a22e1c5db8e051"
-        }
-      ],
-      "agents": [],
-      "actions": [],
-      "reach": [],
-      "failing": []
-    },
-    {
       "inspectedAt": "2026-12-19T07:57:21.013Z",
       "verdict": "caution",
       "score": 97,
@@ -307,6 +291,22 @@
     },
     {
       "inspectedAt": "2026-12-25T19:51:24.956Z",
+      "verdict": "caution",
+      "score": 97,
+      "fingerprint": "bcb2a161e1da1ad0687f8d12a469eedade7c59dc640151769c8dec9802be2c96",
+      "files": [
+        {
+          "url": "https://scilab-12-368646961693.asia-southeast1.run.app/agents/agent-manifest.json",
+          "sha256": "0ece070f6c131bf4678fd4289d8d46b2c44e9d16263c9ff1e09b367196f2b5d5"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-26T00:00:31.548Z",
       "verdict": "caution",
       "score": 97,
       "fingerprint": "bcb2a161e1da1ad0687f8d12a469eedade7c59dc640151769c8dec9802be2c96",

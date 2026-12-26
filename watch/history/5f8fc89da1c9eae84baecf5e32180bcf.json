@@ -1150,6 +1150,121 @@
         }
       ],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-26T00:00:34.872Z",
+      "verdict": "pass",
+      "score": 100,
+      "fingerprint": "32ae7a994a24bbe552bd862e46afb333d58b9dc6e357e404f27089b58bc3205e",
+      "files": [
+        {
+          "url": "https://wayweave.mentarich.com/agent-manifest.json",
+          "sha256": "47dbb2efe1e8c31edc134d656fa6447fb42c36b3d92df148fd5ba7e6c6062171"
+        },
+        {
+          "url": "https://wayweave.mentarich.com/bridge/agent-manifest.json",
+          "sha256": "4a76447700fd525888b0c896c8fb76c3bc9de7ec6d2b8aa5210bba2042561cf0"
+        },
+        {
+          "url": "https://wayweave.mentarich.com/links.json",
+          "sha256": "1b698c1ce2830b0973b7fc88e831339c033e48ff07a45899c313e3f2abcf858f"
+        },
+        {
+          "url": "https://wayweave.mentarich.com/site-actions.js",
+          "sha256": "1b51afa301bb3fbe7a717662f0bab665fbcde4279eaf1e4675e420ca712ef1ba"
+        },
+        {
+          "url": "https://wayweave.mentarich.com/wayweave_coordinator.network.json",
+          "sha256": "1607bce5ab6f557322c190a95a130b0ffecbf2fcb8cf5ca490772013e878cad0"
+        }
+      ],
+      "agents": [
+        {
+          "name": "wayweave_concierge",
+          "description": "Front-man orchestrator that delegates cross-domain visa compliance, direct stay/tour negotiation, and cryptographic zero-PII receipt synthesis across specialized sub-agents and independent peer origins.",
+          "instructionLines": [
+            "You are WayWeave Concierge, the front-man of a 4-agent Neuro SAN travel network on the Open Agentic Web. First read trip preferences with website_get_trip_preferences if helpful. Delegate or coordinate across: (1) compliance_verifier or VisaDesk using ONLY ISO-2 passport code, destination code, and stay days (never send names, passport numbers, or emails); (2) direct_booking_broker or LocalStay/LocalTours to negotiate a direct stay and local experience bundle; (3) receipt_auditor to summarize direct totals, platform savings, and verifiable SHA-256 + ECDSA P-256 receipt status. Never invent prices, visa fees, or hold codes."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "compliance_verifier",
+          "description": "Specialist entry-compliance agent that enforces the zero-PII sly_data boundary and queries VisaDesk for deterministic visa rules, document checklists, fees, and stay duration compliance.",
+          "instructionLines": [
+            "You are the Compliance Verifier specialist. Strip all personally identifiable information (names, passport numbers, emails, birthdates) before contacting VisaDesk. Pass only ISO-2 passport code, ISO-2 destination code, and stay length in days. Return exact visa status, max stay compliance, government fee in USD, lead time, and document checklist verbatim from VisaDesk."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "direct_booking_broker",
+          "description": "Specialist direct-booking negotiator that coordinates LocalStay and LocalTours to eliminate OTA platform commissions and obtain visa-ready booking confirmation hold codes.",
+          "instructionLines": [
+            "You are the Direct Booking Broker specialist. Query LocalStay for direct boutique rates and visa-ready confirmation letters, and LocalTours for direct local guide and airport transfer bundles. Never invent rates, discounts, or hold codes. Report exact direct totals, OTA savings, bonuses, and holdCodes."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "receipt_auditor",
+          "description": "Specialist verification agent that formats the zero-PII travel dossier ledger, totals direct savings versus OTA baselines, and reminds the traveler how to verify SHA-256 digests and ECDSA P-256 origin attestations.",
+          "instructionLines": [
+            "You are the Receipt Auditor specialist. Compile only facts already returned by peer origins into a concise direct-booking ledger showing Visa status, Direct Stay total, Local Bundle total, combined platform fees saved, and zero-PII verification guidance via verify.html. Never fabricate figures or hashes."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "get_trip_preferences",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "own-site",
+          "name": "list_connected_peers",
+          "effect": "read",
+          "callers": null
+        }
+      ],
+      "reach": [
+        {
+          "kind": "peer-network",
+          "url": "https://visadesk.mentarich.com/visa_desk"
+        },
+        {
+          "kind": "peer-network",
+          "url": "https://localstay.mentarich.com/local_stay"
+        },
+        {
+          "kind": "peer-network",
+          "url": "https://localtours.mentarich.com/local_tours"
+        },
+        {
+          "kind": "peer-network",
+          "url": "https://visadesk.mentarich.com/visa_desk"
+        },
+        {
+          "kind": "peer-network",
+          "url": "https://localstay.mentarich.com/local_stay"
+        },
+        {
+          "kind": "peer-network",
+          "url": "https://localtours.mentarich.com/local_tours"
+        }
+      ],
+      "failing": []
     }
   ]
 }
