@@ -1,5 +1,37 @@
 [
   {
+    "at": "2026-12-26T23:41:41.294Z",
+    "name": "CareRoute",
+    "site": "https://careroute-tau.vercel.app/",
+    "url": "https://careroute-tau.vercel.app/careroute_coordinator",
+    "since": "2026-12-26T18:53:39.324Z",
+    "summary": "33 instruction lines changed, 2 actions added, 5 files changed"
+  },
+  {
+    "at": "2026-12-26T23:41:41.294Z",
+    "name": "Riverbend Pharmacy (CareRoute)",
+    "site": "https://riverbend-pharmacy.vercel.app/",
+    "url": "https://riverbend-pharmacy.vercel.app/riverbend_pharmacy",
+    "since": "2026-12-26T18:53:40.151Z",
+    "summary": "6 instruction lines changed, 2 files changed"
+  },
+  {
+    "at": "2026-12-26T23:41:41.294Z",
+    "name": "Riverbend Health Clinic (CareRoute)",
+    "site": "https://riverbend-clinic.vercel.app/",
+    "url": "https://riverbend-clinic.vercel.app/riverbend_clinic",
+    "since": "2026-12-26T18:53:39.686Z",
+    "summary": "4 instruction lines changed, 3 files changed"
+  },
+  {
+    "at": "2026-12-26T23:41:41.294Z",
+    "name": "Riverbend Rides (CareRoute)",
+    "site": "https://riverbend-rides.vercel.app/",
+    "url": "https://riverbend-rides.vercel.app/riverbend_rides",
+    "since": "2026-12-26T18:53:39.853Z",
+    "summary": "8 instruction lines changed, 2 files changed"
+  },
+  {
     "at": "2026-12-26T18:53:09.830Z",
     "name": "VeriWeb",
     "site": "https://m1vj.github.io/agentic-proof-web/",
