@@ -1,5 +1,69 @@
 [
   {
+    "at": "2026-12-27T18:53:13.114Z",
+    "name": "Retrofit",
+    "site": "https://retrofit.thecreativetoken.com/",
+    "url": "https://retrofit.thecreativetoken.com/retrofit_guide",
+    "since": "2026-12-27T08:51:33.003Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-27T18:53:13.114Z",
+    "name": "Holovessel 络宇",
+    "site": "https://aphrogenes.com/holovessel/",
+    "url": "https://aphrogenes.com/holovessel/holovessel",
+    "since": "2026-12-27T08:51:41.214Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-27T18:53:13.114Z",
+    "name": "Mendby",
+    "site": "https://mendby.pages.dev/",
+    "url": "https://mendby.pages.dev/mendby",
+    "since": "2026-12-27T08:51:53.112Z",
+    "summary": "17 instruction lines changed, 3 files changed"
+  },
+  {
+    "at": "2026-12-27T18:53:13.114Z",
+    "name": "AgentCosign: Demo Dock Store",
+    "site": "https://agentcosign-store.first-call.workers.dev/",
+    "url": "https://agentcosign-store.first-call.workers.dev/dock_store",
+    "since": "2026-12-27T08:51:56.251Z",
+    "summary": "1 instruction line changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-27T18:53:13.114Z",
+    "name": "Adaeze Beauty Studio (Shopfront Kit demo)",
+    "site": "https://shopfront-salon.netlify.app/",
+    "url": "https://shopfront-salon.netlify.app/adaeze_beauty_studio",
+    "since": "2026-12-27T08:51:58.253Z",
+    "summary": "6 instruction lines changed, 4 files changed"
+  },
+  {
+    "at": "2026-12-27T18:53:13.114Z",
+    "name": "Mama Tola Kitchen (Shopfront Kit demo)",
+    "site": "https://shopfront-caterer.netlify.app/",
+    "url": "https://shopfront-caterer.netlify.app/mama_tola_kitchen",
+    "since": "2026-12-27T08:51:58.615Z",
+    "summary": "6 instruction lines changed, 4 files changed"
+  },
+  {
+    "at": "2026-12-27T18:53:13.114Z",
+    "name": "Sew Fine Tailoring (Shopfront Kit demo)",
+    "site": "https://shopfront-tailor.netlify.app/",
+    "url": "https://shopfront-tailor.netlify.app/sew_fine_tailoring",
+    "since": "2026-12-27T08:51:58.412Z",
+    "summary": "6 instruction lines changed, 4 files changed"
+  },
+  {
+    "at": "2026-12-27T18:53:13.114Z",
+    "name": "Faint Signal",
+    "site": "https://faint-signal.vercel.app/",
+    "url": "https://faint-signal.vercel.app/faint_signal",
+    "since": "2026-12-27T08:51:58.611Z",
+    "summary": "6 instruction lines changed, 1 action added, 4 files changed"
+  },
+  {
     "at": "2026-12-27T08:51:31.083Z",
     "name": "Gatehouse",
     "site": "https://zuhairhalawa.github.io/gatehouse/",
