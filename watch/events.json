@@ -1,5 +1,93 @@
 [
   {
+    "at": "2026-12-27T23:56:57.808Z",
+    "name": "Little Oven Pizza (Cognizant example)",
+    "site": null,
+    "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/marrow_point_pizza_agentified/little_oven_pizza",
+    "since": "2026-12-27T18:53:13.929Z",
+    "summary": "5 actions removed, 6 files changed"
+  },
+  {
+    "at": "2026-12-27T23:56:57.808Z",
+    "name": "Marrow Point Harbor Tours (Cognizant example)",
+    "site": null,
+    "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/harbor_tours_agentified/marrow_point_harbor_tours",
+    "since": "2026-12-27T18:53:13.933Z",
+    "summary": "11 actions removed, 4 files changed"
+  },
+  {
+    "at": "2026-12-27T23:56:57.808Z",
+    "name": "Tidewhistle Guesthouse (Cognizant example)",
+    "site": null,
+    "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/guesthouse_agentified/tidewhistle_guesthouse",
+    "since": "2026-12-27T18:53:13.840Z",
+    "summary": "4 actions removed, 3 files changed"
+  },
+  {
+    "at": "2026-12-27T23:56:57.808Z",
+    "name": "Ankommen arrival desk",
+    "site": "https://ankommen-desk.pages.dev/",
+    "url": "https://ankommen-desk.pages.dev/arrival_desk",
+    "since": "2026-12-27T18:53:17.928Z",
+    "summary": "6 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-27T23:56:57.808Z",
+    "name": "Ankommen registration guide",
+    "site": "https://ankommen-registration.pages.dev/",
+    "url": "https://ankommen-registration.pages.dev/registration_desk",
+    "since": "2026-12-27T18:53:18.002Z",
+    "summary": "3 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-27T23:56:57.808Z",
+    "name": "Ankommen health insurance guide",
+    "site": "https://ankommen-insurance.pages.dev/",
+    "url": "https://ankommen-insurance.pages.dev/insurance_desk",
+    "since": "2026-12-27T18:53:18.126Z",
+    "summary": "3 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-27T23:56:57.808Z",
+    "name": "Ankommen bank account guide",
+    "site": "https://ankommen-bank.pages.dev/",
+    "url": "https://ankommen-bank.pages.dev/bank_desk",
+    "since": "2026-12-27T18:53:18.200Z",
+    "summary": "3 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-27T23:56:57.808Z",
+    "name": "Ankommen residence permit guide",
+    "site": "https://ankommen-permit.pages.dev/",
+    "url": "https://ankommen-permit.pages.dev/permit_desk",
+    "since": "2026-12-27T18:53:18.161Z",
+    "summary": "3 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-27T23:56:57.808Z",
+    "name": "YourOwnAuto",
+    "site": "https://youownauto.vercel.app/",
+    "url": "https://youownauto.vercel.app/carproof_concierge",
+    "since": "2026-12-27T18:53:31.760Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-27T23:56:57.808Z",
+    "name": "Before You Pay",
+    "site": "https://check-before-you-pay.vercel.app/",
+    "url": "https://check-before-you-pay.vercel.app/before_you_pay",
+    "since": "2026-12-27T18:53:39.249Z",
+    "summary": "2 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-27T23:56:57.808Z",
+    "name": "Open Docent",
+    "site": "https://open-docent.open-docent.workers.dev/",
+    "url": "https://open-docent.open-docent.workers.dev/open_docent",
+    "since": "2026-12-27T18:53:39.962Z",
+    "summary": "1 file changed"
+  },
+  {
     "at": "2026-12-27T18:53:13.114Z",
     "name": "Retrofit",
     "site": "https://retrofit.thecreativetoken.com/",
