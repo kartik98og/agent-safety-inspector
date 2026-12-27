@@ -2030,6 +2030,144 @@
       "source": "Open Agentic Web list",
       "site": "https://riverbend-pharmacy.vercel.app/",
       "url": "https://riverbend-pharmacy.vercel.app/riverbend_pharmacy"
+    },
+    {
+      "name": "Whisper Office Suite",
+      "source": "Open Agentic Web list",
+      "site": "https://patrickkellyyoung-ai.github.io/whisper-office-agentic/",
+      "url": "https://patrickkellyyoung-ai.github.io/whisper-office-agentic/whisper_office"
+    },
+    {
+      "name": "AgentCosign: Demo Dock Store",
+      "source": "Open Agentic Web list",
+      "site": "https://agentcosign-store.first-call.workers.dev/",
+      "url": "https://agentcosign-store.first-call.workers.dev/dock_store"
+    },
+    {
+      "name": "AgentCosign: Buyer Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://agentcosign-buyer.first-call.workers.dev/",
+      "url": "https://agentcosign-buyer.first-call.workers.dev/buyer_desk"
+    },
+    {
+      "name": "TrialBridge",
+      "source": "Open Agentic Web list",
+      "site": "https://jacksterling22.github.io/trialbridge/",
+      "url": "https://jacksterling22.github.io/trialbridge/trialbridge"
+    },
+    {
+      "name": "OpenLabel Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://wildanhabibie.github.io/openlabel-desk/",
+      "url": "https://wildanhabibie.github.io/openlabel-desk/openlabel_desk"
+    },
+    {
+      "name": "Credence",
+      "source": "Open Agentic Web list",
+      "site": "https://credence.davidpacheco.me/",
+      "url": "https://credence.davidpacheco.me/credence"
+    },
+    {
+      "name": "HelioSite Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://mhc313.github.io/heliosite-desk/",
+      "url": "https://mhc313.github.io/heliosite-desk/heliosite_desk"
+    },
+    {
+      "name": "BountyMesh",
+      "source": "Open Agentic Web list",
+      "site": "https://saafacac222-dotcom.github.io/bountymesh-agentic-web/",
+      "url": "https://saafacac222-dotcom.github.io/bountymesh-agentic-web/bountymesh"
+    },
+    {
+      "name": "BioLab 12",
+      "source": "Open Agentic Web list",
+      "site": "https://biolab-12.ai.studio/",
+      "url": "https://biolab-12.ai.studio/agents/biolab12"
+    },
+    {
+      "name": "Sillage",
+      "source": "Open Agentic Web list",
+      "site": "https://sillage-fragrance-finder.netlify.app/",
+      "url": "https://sillage-fragrance-finder.netlify.app/sillage_advisor"
+    },
+    {
+      "name": "Rights Desk Nigeria",
+      "source": "Open Agentic Web list",
+      "site": "https://emart29.github.io/rights-desk/",
+      "url": "https://emart29.github.io/rights-desk/rights_desk"
+    },
+    {
+      "name": "Adaeze Beauty Studio (Shopfront Kit demo)",
+      "source": "Open Agentic Web list",
+      "site": "https://shopfront-salon.netlify.app/",
+      "url": "https://shopfront-salon.netlify.app/adaeze_beauty_studio"
+    },
+    {
+      "name": "Mama Tola Kitchen (Shopfront Kit demo)",
+      "source": "Open Agentic Web list",
+      "site": "https://shopfront-caterer.netlify.app/",
+      "url": "https://shopfront-caterer.netlify.app/mama_tola_kitchen"
+    },
+    {
+      "name": "Sew Fine Tailoring (Shopfront Kit demo)",
+      "source": "Open Agentic Web list",
+      "site": "https://shopfront-tailor.netlify.app/",
+      "url": "https://shopfront-tailor.netlify.app/sew_fine_tailoring"
+    },
+    {
+      "name": "ShopAtlas",
+      "source": "Open Agentic Web list",
+      "site": "https://shopatlas.usesitemirror.com/",
+      "url": "https://shopatlas.usesitemirror.com/shopatlas_advisor"
+    },
+    {
+      "name": "StackGuard",
+      "source": "Open Agentic Web list",
+      "site": "https://stackguard.usesitemirror.com/",
+      "url": "https://stackguard.usesitemirror.com/stackguard_auditor"
+    },
+    {
+      "name": "Asli ya Nakli?",
+      "source": "Open Agentic Web list",
+      "site": "https://mrityunjay1199.github.io/asli-ya-nakli-web/",
+      "url": "https://mrityunjay1199.github.io/asli-ya-nakli-web/asli_ya_nakli"
+    },
+    {
+      "name": "StackTrim",
+      "source": "Open Agentic Web list",
+      "site": "https://ttth001.github.io/stacktrim/",
+      "url": "https://ttth001.github.io/stacktrim/stacktrim_desk"
+    },
+    {
+      "name": "RigForge Open",
+      "source": "Open Agentic Web list",
+      "site": "https://zuhalsicimkaradavut.com/rigforge-open/",
+      "url": "https://zuhalsicimkaradavut.com/rigforge-open/rigforge_architect"
+    },
+    {
+      "name": "FinTruth Peer",
+      "source": "Open Agentic Web list",
+      "site": "https://fintruth-peer.vercel.app/",
+      "url": "https://fintruth-peer.vercel.app/fintruth_peer"
+    },
+    {
+      "name": "LedgerPeer Diligence Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://ledgerpeer-desk.vercel.app/",
+      "url": "https://ledgerpeer-desk.vercel.app/ledgerpeer_desk"
+    },
+    {
+      "name": "Faint Signal",
+      "source": "Open Agentic Web list",
+      "site": "https://faint-signal.vercel.app/",
+      "url": "https://faint-signal.vercel.app/faint_signal"
+    },
+    {
+      "name": "EUComplianceMesh (EUFlow XRechnung 3.0.2 × CRAGuard ENISA 24h)",
+      "source": "Open Agentic Web list",
+      "site": "https://ngrey9.github.io/eu-compliance-agentic-web/invoice-node/",
+      "url": "https://ngrey9.github.io/eu-compliance-agentic-web/invoice-node/networks/invoice_compliance"
     }
   ]
 }

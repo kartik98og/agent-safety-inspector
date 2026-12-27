@@ -1,5 +1,37 @@
 [
   {
+    "at": "2026-12-27T08:51:31.083Z",
+    "name": "Gatehouse",
+    "site": "https://zuhairhalawa.github.io/gatehouse/",
+    "url": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+    "since": "2026-12-26T23:41:45.968Z",
+    "summary": "2 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-27T08:51:31.083Z",
+    "name": "A1 NEET Mastery CBT",
+    "site": "https://a1-neet-mastery-cbt.ai.studio/",
+    "url": "https://a1-neet-mastery-cbt.ai.studio/agents/a1-neet-cbt",
+    "since": "2026-12-26T23:42:00.540Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-27T08:51:31.083Z",
+    "name": "PranaYoga Specialist",
+    "site": "https://pranayoga-specialist.ai.studio/",
+    "url": "https://pranayoga-specialist.ai.studio/agents/prana-yoga",
+    "since": "2026-12-26T23:42:01.951Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-27T08:51:31.083Z",
+    "name": "Study AI",
+    "site": "https://study-ai-3195.ai.studio/",
+    "url": "https://study-ai-3195.ai.studio/agents/study-ai",
+    "since": "2026-12-26T23:42:02.763Z",
+    "summary": "1 file changed"
+  },
+  {
     "at": "2026-12-26T23:41:41.294Z",
     "name": "CareRoute",
     "site": "https://careroute-tau.vercel.app/",
