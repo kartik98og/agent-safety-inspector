@@ -2168,6 +2168,42 @@
       "source": "Open Agentic Web list",
       "site": "https://ngrey9.github.io/eu-compliance-agentic-web/invoice-node/",
       "url": "https://ngrey9.github.io/eu-compliance-agentic-web/invoice-node/networks/invoice_compliance"
+    },
+    {
+      "name": "RiskRCA",
+      "source": "Open Agentic Web list",
+      "site": "https://riskrca-open.vercel.app/",
+      "url": "https://riskrca-open.vercel.app/riskrca"
+    },
+    {
+      "name": "TableProof",
+      "source": "Open Agentic Web list",
+      "site": "https://viveking21.github.io/tableproof/",
+      "url": "https://viveking21.github.io/tableproof/tableproof"
+    },
+    {
+      "name": "ClearRent",
+      "source": "Open Agentic Web list",
+      "site": "https://clearrent-hub-oaw.satinfable128.chatgpt.site/",
+      "url": "https://clearrent-hub-oaw.satinfable128.chatgpt.site/clearrent_hub"
+    },
+    {
+      "name": "LocalRig",
+      "source": "Open Agentic Web list",
+      "site": "https://su1less.github.io/localrig-agentic-web/",
+      "url": "https://su1less.github.io/localrig-agentic-web/localrig"
+    },
+    {
+      "name": "SQL-Guard Agentic Hub",
+      "source": "Open Agentic Web list",
+      "site": "https://kubatbekovuson57-cmd.github.io/agentic-sql-guard/",
+      "url": "https://kubatbekovuson57-cmd.github.io/agentic-sql-guard/sql_guard"
+    },
+    {
+      "name": "Still Open",
+      "source": "Open Agentic Web list",
+      "site": "https://still-open-als.pages.dev/",
+      "url": "https://still-open-als.pages.dev/still_open"
     }
   ]
 }
