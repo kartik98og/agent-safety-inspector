@@ -1,5 +1,61 @@
 [
   {
+    "at": "2026-12-28T09:51:10.032Z",
+    "name": "Tidewhistle Guesthouse (Cognizant example)",
+    "site": null,
+    "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/guesthouse_agentified/tidewhistle_guesthouse",
+    "since": "2026-12-27T23:56:58.601Z",
+    "summary": "4 actions added, 2 new contacts, 3 files changed"
+  },
+  {
+    "at": "2026-12-28T09:51:10.032Z",
+    "name": "Marrow Point Harbor Tours (Cognizant example)",
+    "site": null,
+    "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/harbor_tours_agentified/marrow_point_harbor_tours",
+    "since": "2026-12-27T23:56:58.358Z",
+    "summary": "11 actions added, 2 new contacts, 4 files changed"
+  },
+  {
+    "at": "2026-12-28T09:51:10.032Z",
+    "name": "Little Oven Pizza (Cognizant example)",
+    "site": null,
+    "url": "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/examples/marrow_point_pizza_agentified/little_oven_pizza",
+    "since": "2026-12-27T23:56:57.905Z",
+    "summary": "5 actions added, 2 new contacts, 6 files changed"
+  },
+  {
+    "at": "2026-12-28T09:51:10.032Z",
+    "name": "OpenRFQ Procurement Desk",
+    "site": "https://lab-buyer.komalvardhan.com/",
+    "url": "https://lab-buyer.komalvardhan.com/procurement_desk",
+    "since": "2026-12-27T23:57:00.574Z",
+    "summary": "2 actions added, 4 files changed"
+  },
+  {
+    "at": "2026-12-28T09:51:10.032Z",
+    "name": "Gatehouse",
+    "site": "https://zuhairhalawa.github.io/gatehouse/",
+    "url": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+    "since": "2026-12-27T23:57:02.354Z",
+    "summary": "4 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2026-12-28T09:51:10.032Z",
+    "name": "Lotus Pharmacy",
+    "site": "https://djwthd98lrnlp.cloudfront.net/",
+    "url": "https://djwthd98lrnlp.cloudfront.net/pharmacy",
+    "since": "2026-12-27T23:57:10.880Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-28T09:51:10.032Z",
+    "name": "Cutline",
+    "site": "https://creator-studio-pi-three.vercel.app/",
+    "url": "https://creator-studio-pi-three.vercel.app/cutline_studio",
+    "since": "2026-12-27T23:57:22.273Z",
+    "summary": "1 file changed"
+  },
+  {
     "at": "2026-12-27T23:56:57.808Z",
     "name": "Little Oven Pizza (Cognizant example)",
     "site": null,

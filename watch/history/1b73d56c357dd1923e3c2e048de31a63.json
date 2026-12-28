@@ -272,6 +272,22 @@
       "actions": [],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-28T09:51:24.155Z",
+      "verdict": "caution",
+      "score": 97,
+      "fingerprint": "6b67adf3bc5a49dc43a3460ccd56370e9bbc5470041b023ce0f2fef3484c448f",
+      "files": [
+        {
+          "url": "https://a1-neet-mastery-cbt.ai.studio/agents/agent-manifest.json",
+          "sha256": "bdf1ed71cfff23f8965aa583714730ea7af0bcfddf1eeb88940bceb18f15ef9d"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
     }
   ]
 }
