@@ -72,6 +72,78 @@
         }
       ],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-29T21:15:03.300Z",
+      "verdict": "caution",
+      "score": 92,
+      "fingerprint": "57e4ea35defe582da5216bb2a7f28422a3af8b7a2535ac7f661b5222324ff5e1",
+      "files": [
+        {
+          "url": "https://material-rescue-production.up.railway.app/agent-manifest.json",
+          "sha256": "2c602095f180f4e9f6abc5a284465528cef6ca881d1c7ec6e64b500ed795b9a8"
+        },
+        {
+          "url": "https://material-rescue-production.up.railway.app/buyer_rescue.network.json",
+          "sha256": "18f8c91be3dd5ceeff27b90da8c94fe80dabe1f72a80ac154ac90b7cdcd6eea9"
+        },
+        {
+          "url": "https://material-rescue-production.up.railway.app/js/buyer/site-actions.js",
+          "sha256": "9f010f0e976de0cb559de5dc122bfd929a4629af9468d725bb688f973bd1b69c"
+        },
+        {
+          "url": "https://material-rescue-production.up.railway.app/links.json",
+          "sha256": "428cce5c07ab47817704102e8765d9b3200fa17d0b8b343643bd40a0691b6d6a"
+        }
+      ],
+      "agents": [
+        {
+          "name": "buyer_coordinator",
+          "description": "Coordinates shortage lookup across permitted peer supplier networks without exposing Buyer private state.",
+          "instructionLines": [
+            "You coordinate the Material Rescue Buyer agent for Lan's bakery.",
+            "Only contact peer supplier networks after explicit user permission.",
+            "Send only minimum RFQ fields; never share Buyer on-hand stock, price cap, or internal audit state.",
+            "Facts come only from tool and peer results. Never invent quotes, lots, COA statuses, or PO numbers."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_get_shortage_plan",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "get_shortage_plan",
+          "effect": "read",
+          "callers": "[]"
+        }
+      ],
+      "reach": [
+        {
+          "kind": "peer-network",
+          "url": "https://proactive-grace-production-c43ce65e.up.railway.app/seller_a_supply"
+        },
+        {
+          "kind": "peer-network",
+          "url": "https://loving-transformation-production-b939f100.up.railway.app/seller_b_supply"
+        },
+        {
+          "kind": "peer-network",
+          "url": "https://pretty-embrace-production-73b66dba.up.railway.app/seller_c_supply"
+        }
+      ],
+      "failing": []
     }
   ]
 }

@@ -1,5 +1,45 @@
 [
   {
+    "at": "2026-12-29T21:14:30.673Z",
+    "name": "Lotus Family Clinic",
+    "site": "https://d3o16d19ewibyc.cloudfront.net/",
+    "url": "https://d3o16d19ewibyc.cloudfront.net/clinic",
+    "since": "2026-12-29T09:39:23.838Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-29T21:14:30.673Z",
+    "name": "Lotus Pharmacy",
+    "site": "https://djwthd98lrnlp.cloudfront.net/",
+    "url": "https://djwthd98lrnlp.cloudfront.net/pharmacy",
+    "since": "2026-12-29T09:39:23.810Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-29T21:14:30.673Z",
+    "name": "Cutline",
+    "site": "https://creator-studio-pi-three.vercel.app/",
+    "url": "https://creator-studio-pi-three.vercel.app/cutline_studio",
+    "since": "2026-12-29T09:39:30.241Z",
+    "summary": "2 instruction lines changed, 2 actions added, 1 new contact, 3 files changed"
+  },
+  {
+    "at": "2026-12-29T21:14:30.673Z",
+    "name": "Patok Co-op Private Vault",
+    "site": "https://patok-coop.faizzz.web.id/",
+    "url": "https://patok-coop.faizzz.web.id/patok_coop",
+    "since": "2026-12-29T09:39:37.602Z",
+    "summary": "2 files changed"
+  },
+  {
+    "at": "2026-12-29T21:14:30.673Z",
+    "name": "Patok (EU Importer Screening Desk)",
+    "site": "https://patok.faizzz.web.id/",
+    "url": "https://patok.faizzz.web.id/patok_importer",
+    "since": "2026-12-29T09:39:37.800Z",
+    "summary": "2 files changed"
+  },
+  {
     "at": "2026-12-29T09:39:16.375Z",
     "name": "Gatehouse",
     "site": "https://zuhairhalawa.github.io/gatehouse/",
