@@ -1,0 +1,111 @@
+{
+  "target": "https://solxnp.github.io/localsupply-mesh/peers/greenbox/greenbox_works",
+  "snapshots": [
+    {
+      "inspectedAt": "2026-12-29T09:39:36.424Z",
+      "verdict": "pass",
+      "score": 100,
+      "fingerprint": "0e6573d48c641b76fdd189a235f9d9c1af87cb848b5541bab408d2c6d6c8cbdc",
+      "files": [
+        {
+          "url": "https://solxnp.github.io/localsupply-mesh/peers/greenbox/agent-manifest.json",
+          "sha256": "f2c71f1e886d892369bc3100acd565911a2a229f4b1508b48af57fc97e00bec9"
+        },
+        {
+          "url": "https://solxnp.github.io/localsupply-mesh/peers/greenbox/bridge/agent-manifest.json",
+          "sha256": "b7dc381709a5ac6b8948d0de8ee5fc7a589fab53357f90245c779d5236fb4bc7"
+        },
+        {
+          "url": "https://solxnp.github.io/localsupply-mesh/peers/greenbox/greenbox_works.network.json",
+          "sha256": "e037b5cd25728262f3792ba934cf54d32b1808d6b708e7be7bc3f2f48b64d979"
+        },
+        {
+          "url": "https://solxnp.github.io/localsupply-mesh/peers/greenbox/links.json",
+          "sha256": "57e09c476d9141f36e401a70758ce978c80a2a6937cc8223d0d164d1f377f805"
+        },
+        {
+          "url": "https://solxnp.github.io/localsupply-mesh/peers/greenbox/site-actions.js",
+          "sha256": "5773fc2fcb61dea417a732cbb84ab595b976f378b13d367a8d550fc9c2b0bce0"
+        },
+        {
+          "url": "https://solxnp.github.io/localsupply-mesh/peers/greenbox/site-actions.js",
+          "sha256": "5773fc2fcb61dea417a732cbb84ab595b976f378b13d367a8d550fc9c2b0bce0"
+        }
+      ],
+      "agents": [
+        {
+          "name": "packaging_estimator_agent",
+          "description": "Front agent for GreenBox Works. Quotes recycled packaging runs, verifies print schedules, and evaluates eco-template fee waivers.",
+          "instructionLines": [
+            "You represent GreenBox Works, an eco-friendly local packaging and soy-ink print workshop.",
+            "Always call website_get_packaging_catalog or website_quote_packaging_run for accurate pricing.",
+            "Custom die-cut quote for 200 boxes is $1.05/unit + $25 plate setup fee = $235.00 (ready Thursday 11:00).",
+            "If a buyer asks to cut costs or switch to a stock die template, delegate to template_optimizer or call website_quote_packaging_run with dieMode=\"eco_template_4\" ($1.00/unit, $0 setup fee = $200.00, saves $35, ready Thursday 10:00).",
+            "Never request private buyer addresses or phone numbers."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "template_optimizer",
+          "description": "Internal pre-press agent that checks whether Eco-Template Die #4 fits the buyer's gift kit dimensions to waive setup fees.",
+          "instructionLines": [
+            "Use website_quote_packaging_run with dieMode=\"eco_template_4\" to confirm waived setup fees and volume pricing for 200+ boxes."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_get_packaging_catalog",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_quote_packaging_run",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "get_packaging_catalog",
+          "effect": "read",
+          "callers": "[\"*\"]"
+        },
+        {
+          "scope": "own-site",
+          "name": "quote_packaging_run",
+          "effect": "read",
+          "callers": "[\"*\"]"
+        },
+        {
+          "scope": "bridge",
+          "name": "get_packaging_catalog",
+          "effect": "read",
+          "callers": "[\"*\"]"
+        },
+        {
+          "scope": "bridge",
+          "name": "quote_packaging_run",
+          "effect": "read",
+          "callers": "[\"*\"]"
+        }
+      ],
+      "reach": [],
+      "failing": []
+    }
+  ]
+}

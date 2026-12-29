@@ -79,6 +79,85 @@
       ],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-29T09:39:35.219Z",
+      "verdict": "pass",
+      "score": 100,
+      "fingerprint": "2fb71668780e8096911ae3fce2f2e10e5eb748262be585231ce7cd548b471f9d",
+      "files": [
+        {
+          "url": "https://viveking21.github.io/tableproof/agent-manifest.json",
+          "sha256": "21e2bdacea1e958a12d030b11d00c436c2dc682f96450a2e871fbec7bc97e4af"
+        },
+        {
+          "url": "https://viveking21.github.io/tableproof/bridge/agent-manifest.json",
+          "sha256": "a0eec36a3232490ba69d1aec01f0faf8db8764797ecef2df8a0402c4205aeb6d"
+        },
+        {
+          "url": "https://viveking21.github.io/tableproof/bridge/bridge-actions.js",
+          "sha256": "c398869fc6efb35ae6442dec26b01eef5110b9ad414cc8a5922ca3fb97fe4d45"
+        },
+        {
+          "url": "https://viveking21.github.io/tableproof/links.json",
+          "sha256": "88308ef7d10060188e2493c5096ba23ab37d800f482aa3b182ce643139a62b4a"
+        },
+        {
+          "url": "https://viveking21.github.io/tableproof/site-actions.js",
+          "sha256": "c87227f56f81b78f0cdfc1d6346b0774ccafe59d63f9eef7b7181722b6f92457"
+        },
+        {
+          "url": "https://viveking21.github.io/tableproof/tableproof.network.json",
+          "sha256": "66d0b89978448b8b65544ada39d35c280241c0d20ccaaa2014510afb58c2b553"
+        }
+      ],
+      "agents": [
+        {
+          "name": "table_reviewer",
+          "description": "Review table extraction issues without sharing the source document, or check a supplied line total.",
+          "instructionLines": [
+            "Help a reviewer reconcile a selectable-text PDF with an editable table. For the current page always call website_review_counts first and again after edits. Report one-based positions, reasons and how many rows had arithmetic checks. A user can click an issue to see the original row. Never infer absent values or imply that a clean flag count proves accuracy. Explain that edits are saved only in the downloaded workbook and its review log. For caller-supplied non-sensitive example numbers use website_check_line with decimal strings and report whether the line matched. A peer has only this public arithmetic tool, never a local file. If a tool fails, say what could not be verified. Never ask for document text, identifying data or credentials. You cannot edit, download or send a file."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_review_counts",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_check_line",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "review_counts",
+          "effect": "read",
+          "callers": null
+        },
+        {
+          "scope": "bridge",
+          "name": "check_line",
+          "effect": "read",
+          "callers": "['*']"
+        }
+      ],
+      "reach": [],
+      "failing": []
     }
   ]
 }
