@@ -1,5 +1,53 @@
 [
   {
+    "at": "2026-12-30T23:45:03.291Z",
+    "name": "Lotus Family Clinic",
+    "site": "https://d3o16d19ewibyc.cloudfront.net/",
+    "url": "https://d3o16d19ewibyc.cloudfront.net/clinic",
+    "since": "2026-12-30T09:22:53.258Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-30T23:45:03.291Z",
+    "name": "Lotus Pharmacy",
+    "site": "https://djwthd98lrnlp.cloudfront.net/",
+    "url": "https://djwthd98lrnlp.cloudfront.net/pharmacy",
+    "since": "2026-12-30T09:22:53.239Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-30T23:45:03.291Z",
+    "name": "Firm Offer",
+    "site": "https://firm-offer.pages.dev/",
+    "url": "https://firm-offer.pages.dev/firm_offer_desk",
+    "since": "2026-12-30T09:22:57.249Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-30T23:45:03.291Z",
+    "name": "Neuramance Verify",
+    "site": "https://verify.neuramance.com/",
+    "url": "https://verify.neuramance.com/neuramance_verify",
+    "since": "2026-12-30T09:23:09.557Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-30T23:45:03.291Z",
+    "name": "PortDesk",
+    "site": "https://keyrook-labs.github.io/portdesk/",
+    "url": "https://keyrook-labs.github.io/portdesk/portdesk",
+    "since": "2026-12-30T09:23:12.499Z",
+    "summary": "1 action added, 2 files changed"
+  },
+  {
+    "at": "2026-12-30T23:45:03.291Z",
+    "name": "PoorBoyAI — PB on the Open Agentic Web",
+    "site": "https://poorboyai.com/agents/",
+    "url": "https://poorboyai.com/agents/poorboyai",
+    "since": "2026-12-30T09:23:14.092Z",
+    "summary": "20 instruction lines changed, 1 file changed"
+  },
+  {
     "at": "2026-12-30T09:22:42.509Z",
     "name": "Gatehouse",
     "site": "https://zuhairhalawa.github.io/gatehouse/",

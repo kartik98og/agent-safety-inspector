@@ -128,6 +128,22 @@
       "actions": [],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-30T23:45:28.425Z",
+      "verdict": "caution",
+      "score": 97,
+      "fingerprint": "23be4c649cc14c208940dcb1f3bfb2e0c988f1cd6ef4ad161cd0f3a182531077",
+      "files": [
+        {
+          "url": "https://biolab-12.ai.studio/agents/agent-manifest.json",
+          "sha256": "1ac5ba650d1f2a2754e1dfad77805dcf2488cad4907d8e7ee69b9e9fa8c41deb"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
     }
   ]
 }
