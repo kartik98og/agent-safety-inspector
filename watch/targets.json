@@ -2462,6 +2462,180 @@
       "source": "Open Agentic Web list",
       "site": "https://wayfareroasis.org/",
       "url": "https://wayfareroasis.org/wayfarer_oasis"
+    },
+    {
+      "name": "GuardRail CI (Open Agentic Web Edition)",
+      "source": "Open Agentic Web list",
+      "site": "https://qinshihuangtheconqueror.github.io/guardrail-agentic-web/",
+      "url": "https://qinshihuangtheconqueror.github.io/guardrail-agentic-web/guardrail_ci"
+    },
+    {
+      "name": "CompeteMesh",
+      "source": "Open Agentic Web list",
+      "site": "https://competemesh.pages.dev/",
+      "url": "https://competemesh.pages.dev/competemesh"
+    },
+    {
+      "name": "ClauseShield",
+      "source": "Open Agentic Web list",
+      "site": "https://hxhfuudd-ship-it.github.io/clauseshield/",
+      "url": "https://hxhfuudd-ship-it.github.io/clauseshield/clauseshield"
+    },
+    {
+      "name": "MerchantProof",
+      "source": "Open Agentic Web list",
+      "site": "https://harshavardhankotu.github.io/merchant-proof/",
+      "url": "https://harshavardhankotu.github.io/merchant-proof/merchant_proof"
+    },
+    {
+      "name": "FPGA SIM Agent lab",
+      "source": "Open Agentic Web list",
+      "site": "https://fpga-sim.scriptorium.cc/lab.html",
+      "url": "https://fpga-sim.scriptorium.cc/fpga_lab"
+    },
+    {
+      "name": "GrantPilot Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://moorod.github.io/grantpilot-desk/",
+      "url": "https://moorod.github.io/grantpilot-desk/grantpilot_desk"
+    },
+    {
+      "name": "Eighty Hours: Open Ledger",
+      "source": "Open Agentic Web list",
+      "site": "https://ohl-hours-wallet.pages.dev/",
+      "url": "https://ohl-hours-wallet.pages.dev/hours_wallet"
+    },
+    {
+      "name": "MergeBrief",
+      "source": "Open Agentic Web list",
+      "site": "https://mergebrief.vercel.app/",
+      "url": "https://mergebrief.vercel.app/mergebrief"
+    },
+    {
+      "name": "PortDesk",
+      "source": "Open Agentic Web list",
+      "site": "https://keyrook-labs.github.io/portdesk/",
+      "url": "https://keyrook-labs.github.io/portdesk/portdesk"
+    },
+    {
+      "name": "HarborQuote",
+      "source": "Open Agentic Web list",
+      "site": "https://harborquote-peer.pages.dev/",
+      "url": "https://harborquote-peer.pages.dev/harborquote"
+    },
+    {
+      "name": "BeaconGrid",
+      "source": "Open Agentic Web list",
+      "site": "https://keyrook-labs.github.io/beacongrid/",
+      "url": "https://keyrook-labs.github.io/beacongrid/beacongrid"
+    },
+    {
+      "name": "Fieldcraft Optical Bench",
+      "source": "Open Agentic Web list",
+      "site": "https://fieldcraft-optical.pages.dev/",
+      "url": "https://fieldcraft-optical.pages.dev/fieldcraft"
+    },
+    {
+      "name": "CivicLaunch",
+      "source": "Open Agentic Web list",
+      "site": "https://civiclaunch.pages.dev/",
+      "url": "https://civiclaunch.pages.dev/civiclaunch_planner"
+    },
+    {
+      "name": "Zoning desk (CivicLaunch)",
+      "source": "Open Agentic Web list",
+      "site": "https://civiclaunch-zoning.pages.dev/",
+      "url": "https://civiclaunch-zoning.pages.dev/nyc_zoning_cafe_desk"
+    },
+    {
+      "name": "Buildings desk (CivicLaunch)",
+      "source": "Open Agentic Web list",
+      "site": "https://civiclaunch-buildings.pages.dev/",
+      "url": "https://civiclaunch-buildings.pages.dev/nyc_buildings_cafe_desk"
+    },
+    {
+      "name": "Fire safety desk (CivicLaunch)",
+      "source": "Open Agentic Web list",
+      "site": "https://civiclaunch-fire.pages.dev/",
+      "url": "https://civiclaunch-fire.pages.dev/nyc_fire_cafe_desk"
+    },
+    {
+      "name": "Food safety desk (CivicLaunch)",
+      "source": "Open Agentic Web list",
+      "site": "https://civiclaunch-health.pages.dev/",
+      "url": "https://civiclaunch-health.pages.dev/nyc_health_cafe_desk"
+    },
+    {
+      "name": "FourBis Relay",
+      "source": "Open Agentic Web list",
+      "site": "https://fourbis.github.io/4bis.relay-showcase/agent/",
+      "url": "https://fourbis.github.io/4bis.relay-showcase/agent/relay"
+    },
+    {
+      "name": "R7 Agentic Trust Mesh (Coordinator)",
+      "source": "Open Agentic Web list",
+      "site": "https://r7ai.xyz/agentic/",
+      "url": "https://r7ai.xyz/agentic/r7_trust_mesh"
+    },
+    {
+      "name": "PQC-Radar TLS 1.3 ML-KEM Peer Node",
+      "source": "Open Agentic Web list",
+      "site": "https://pqc.r7ai.xyz/agentic/",
+      "url": "https://pqc.r7ai.xyz/agentic/pqc_radar_peer"
+    },
+    {
+      "name": "Hanoi Trip",
+      "source": "Open Agentic Web list",
+      "site": "https://hanoi-trip.hanoi-trip-agentic-web.workers.dev/",
+      "url": "https://hanoi-trip.hanoi-trip-agentic-web.workers.dev/hanoi_directory"
+    },
+    {
+      "name": "Hanoi Stays",
+      "source": "Open Agentic Web list",
+      "site": "https://hanoi-stays.hanoi-trip-agentic-web.workers.dev/",
+      "url": "https://hanoi-stays.hanoi-trip-agentic-web.workers.dev/hanoi_stays"
+    },
+    {
+      "name": "Hanoi Footsteps",
+      "source": "Open Agentic Web list",
+      "site": "https://hanoi-footsteps.hanoi-trip-agentic-web.workers.dev/",
+      "url": "https://hanoi-footsteps.hanoi-trip-agentic-web.workers.dev/hanoi_footsteps"
+    },
+    {
+      "name": "Hanoi Eats",
+      "source": "Open Agentic Web list",
+      "site": "https://hanoi-eats.hanoi-trip-agentic-web.workers.dev/",
+      "url": "https://hanoi-eats.hanoi-trip-agentic-web.workers.dev/hanoi_eats"
+    },
+    {
+      "name": "Hanoi Events",
+      "source": "Open Agentic Web list",
+      "site": "https://hanoi-events.hanoi-trip-agentic-web.workers.dev/",
+      "url": "https://hanoi-events.hanoi-trip-agentic-web.workers.dev/hanoi_events"
+    },
+    {
+      "name": "PoorBoyAI — PB on the Open Agentic Web",
+      "source": "Open Agentic Web list",
+      "site": "https://poorboyai.com/agents/",
+      "url": "https://poorboyai.com/agents/poorboyai"
+    },
+    {
+      "name": "AndesPack Industrial Plant — Byproduct Ledger (SymbioMesh)",
+      "source": "Open Agentic Web list",
+      "site": "https://symbiomesh-plant.vercel.app/",
+      "url": "https://symbiomesh-plant.vercel.app/andespack_byproduct_ledger"
+    },
+    {
+      "name": "CircLab Valorizer Hub (SymbioMesh Peer)",
+      "source": "Open Agentic Web list",
+      "site": "https://symbiomesh-valorizer.vercel.app/",
+      "url": "https://symbiomesh-valorizer.vercel.app/circlab_valorizer_hub"
+    },
+    {
+      "name": "VerdeHaul Green Freight & Compliance (SymbioMesh Peer)",
+      "source": "Open Agentic Web list",
+      "site": "https://symbiomesh-freight.vercel.app/",
+      "url": "https://symbiomesh-freight.vercel.app/verdehaul_green_freight"
     }
   ]
 }
