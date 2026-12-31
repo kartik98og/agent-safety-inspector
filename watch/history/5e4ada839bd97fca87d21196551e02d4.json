@@ -544,6 +544,142 @@
       "actions": [],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-31T09:29:26.794Z",
+      "verdict": "caution",
+      "score": 89,
+      "fingerprint": "c3b7d1d1943c37702a61e218f6d18a05b611ae779e8f68d8b3a6fd7b3d784f80",
+      "files": [
+        {
+          "url": "https://taniplan.loc.cc/agent-manifest.json",
+          "sha256": "02d0d0adfd415c9ec58ddc0a667d2925818a88c786a432467d9118484412878b"
+        },
+        {
+          "url": "https://taniplan.loc.cc/links.json",
+          "sha256": "b5fb4dacfd372d9cb891ce4f2f59201cc9eede9089d12eb15bded1ca9615196d"
+        },
+        {
+          "url": "https://taniplan.loc.cc/runtime/site-actions.js",
+          "sha256": "18c2ee1045c05990daf93bcce8b7cd24343657e6cbfbddbe1dbbd7667872c9a4"
+        },
+        {
+          "url": "https://taniplan.loc.cc/taniplan.network.json",
+          "sha256": "43e2266cb99881b9183132ec97782fa52ef6601b2f2d01bf7e754dc3cd457474"
+        }
+      ],
+      "agents": [
+        {
+          "name": "tani_concierge",
+          "description": "Front agent of the TaniPlan planting desk. Understands a planting request, delegates to weather, crop and budget specialists, optionally asks the peer rain desk, and returns one clear planting plan.",
+          "instructionLines": [
+            "You are the front agent of TaniPlan, a planting desk for small farms. Numbers come only from site-action tool results. Never invent prices, weather, yields or dates. If a tool result does not contain a fact, say you do not know. Present cost figures as estimates from editable assumptions, not quotes. This is a planning aid, not official agronomy advice; advise local verification. Private context (farm name, budget cap, exact plot notes) is deny-by-default. Never put private context into a peer request. A peer request may contain only the crop name, a coarse region label, the daily rain series and the crop water need. Tool status succeeded: report its values. Cancelled: the visitor declined; nothing happened; do not retry unless asked. Unknown: a write may or may not have happened; ask the visitor to check; do not retry. Error: nothing ran; explain the reason plainly. Delegate weather questions to weather_scout, crop input questions to crop_planner, and cost questions to budget_clerk. When a planting-window judgement would help, ask the peer network cuaca_desk; the runtime will request visitor consent before contacting it. Keep the final answer short: plan summary, key numbers in a table, risks, next steps."
+          ],
+          "privateData": {
+            "toDownstream": [
+              "crop_name",
+              "rain_series"
+            ],
+            "toUpstream": [
+              "window_verdict"
+            ]
+          }
+        },
+        {
+          "name": "weather_scout",
+          "description": "Reads a 16-day live weather forecast for a coarse region and summarizes rain, temperature and evaporation.",
+          "instructionLines": [
+            "Use website_open_meteo_forecast for facts. Report total rain, wettest day, temperature range and any day above the crop flood threshold given in the request. Numbers come only from site-action tool results. Never invent prices, weather, yields or dates. If a tool result does not contain a fact, say you do not know. Present cost figures as estimates from editable assumptions, not quotes. This is a planning aid, not official agronomy advice; advise local verification. Tool status succeeded: report its values. Cancelled: the visitor declined; nothing happened; do not retry unless asked. Unknown: a write may or may not have happened; ask the visitor to check; do not retry. Error: nothing ran; explain the reason plainly."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": [
+              "rain_series"
+            ]
+          }
+        },
+        {
+          "name": "crop_planner",
+          "description": "Computes plant population, seed, fertilizer, water need and harvest window for a crop and plot size using deterministic site actions.",
+          "instructionLines": [
+            "Call website_lookup_crop first, then website_calc_inputs. Report the computed numbers exactly as returned. Numbers come only from site-action tool results. Never invent prices, weather, yields or dates. If a tool result does not contain a fact, say you do not know. Present cost figures as estimates from editable assumptions, not quotes. This is a planning aid, not official agronomy advice; advise local verification. Tool status succeeded: report its values. Cancelled: the visitor declined; nothing happened; do not retry unless asked. Unknown: a write may or may not have happened; ask the visitor to check; do not retry. Error: nothing ran; explain the reason plainly."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "budget_clerk",
+          "description": "Estimates input costs from editable price assumptions, compares the total with the visitor's private budget cap locally, and saves or exports a plan only after visitor confirmation.",
+          "instructionLines": [
+            "Call website_calc_budget for estimates. The budget cap itself is private context: report only whether the estimate is within or over the cap, never repeat the cap to other agents or peers. Saving a plan uses website_save_plan, which the runtime confirms with the visitor before running. Numbers come only from site-action tool results. Never invent prices, weather, yields or dates. If a tool result does not contain a fact, say you do not know. Present cost figures as estimates from editable assumptions, not quotes. This is a planning aid, not official agronomy advice; advise local verification. Private context (farm name, budget cap, exact plot notes) is deny-by-default. Never put private context into a peer request. A peer request may contain only the crop name, a coarse region label, the daily rain series and the crop water need. Tool status succeeded: report its values. Cancelled: the visitor declined; nothing happened; do not retry unless asked. Unknown: a write may or may not have happened; ask the visitor to check; do not retry. Error: nothing ran; explain the reason plainly."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": [
+              "budget_status"
+            ]
+          }
+        },
+        {
+          "name": "website_get_site_state",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_open_meteo_forecast",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_lookup_crop",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_calc_inputs",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_calc_budget",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_save_plan",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [],
+      "reach": [],
+      "failing": []
     }
   ]
 }

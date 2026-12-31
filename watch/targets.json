@@ -2636,6 +2636,222 @@
       "source": "Open Agentic Web list",
       "site": "https://symbiomesh-freight.vercel.app/",
       "url": "https://symbiomesh-freight.vercel.app/verdehaul_green_freight"
+    },
+    {
+      "name": "QueryGuard",
+      "source": "Open Agentic Web list",
+      "site": "https://nachont.github.io/queryguard-agentic/",
+      "url": "https://nachont.github.io/queryguard-agentic/queryguard"
+    },
+    {
+      "name": "Louver",
+      "source": "Open Agentic Web list",
+      "site": "https://louver.davidpacheco.me/",
+      "url": "https://louver.davidpacheco.me/louver"
+    },
+    {
+      "name": "The Understudy (&then)",
+      "source": "Open Agentic Web list",
+      "site": "https://the-understudy-nyc.pages.dev/",
+      "url": "https://the-understudy-nyc.pages.dev/the_understudy"
+    },
+    {
+      "name": "Ninety Minutes (&then)",
+      "source": "Open Agentic Web list",
+      "site": "https://ninety-minutes-nyc.pages.dev/",
+      "url": "https://ninety-minutes-nyc.pages.dev/ninety_minutes"
+    },
+    {
+      "name": "Still Serving (&then)",
+      "source": "Open Agentic Web list",
+      "site": "https://still-serving-nyc.pages.dev/",
+      "url": "https://still-serving-nyc.pages.dev/still_serving"
+    },
+    {
+      "name": "Spine, Tack & Crumb",
+      "source": "Open Agentic Web list",
+      "site": "https://spine-tack-crumb-nyc.pages.dev/",
+      "url": "https://spine-tack-crumb-nyc.pages.dev/spine_tack_crumb"
+    },
+    {
+      "name": "Slow Shuffle",
+      "source": "Open Agentic Web list",
+      "site": "https://slow-shuffle-nyc.pages.dev/",
+      "url": "https://slow-shuffle-nyc.pages.dev/slow_shuffle"
+    },
+    {
+      "name": "Brief Desk (Open Brief)",
+      "source": "Open Agentic Web list",
+      "site": "https://openbrief-desk.vercel.app/",
+      "url": "https://openbrief-desk.vercel.app/brief_desk"
+    },
+    {
+      "name": "ZELVORAQ AI Front Door",
+      "source": "Open Agentic Web list",
+      "site": "https://agent.zelvoraq.com/",
+      "url": "https://agent.zelvoraq.com/zelvoraq"
+    },
+    {
+      "name": "Vision Blood (Lakeside Hospital)",
+      "source": "Open Agentic Web list",
+      "site": "https://vision-blood-lakeside.vercel.app/",
+      "url": "https://vision-blood-lakeside.vercel.app/lakeside_blood"
+    },
+    {
+      "name": "VeriMesh Procurement Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://andrewyghub.github.io/verimesh-agentic-web/",
+      "url": "https://andrewyghub.github.io/verimesh-agentic-web/verimesh_desk"
+    },
+    {
+      "name": "NordGrid Green Compute Exchange (VeriMesh)",
+      "source": "Open Agentic Web list",
+      "site": "https://andrewyghub.github.io/verimesh-agentic-web/nordgrid/",
+      "url": "https://andrewyghub.github.io/verimesh-agentic-web/nordgrid/nordgrid_compute"
+    },
+    {
+      "name": "HeliosGrid Reserve & EcoAudit (VeriMesh)",
+      "source": "Open Agentic Web list",
+      "site": "https://andrewyghub.github.io/verimesh-agentic-web/helios/",
+      "url": "https://andrewyghub.github.io/verimesh-agentic-web/helios/helios_ecoaudit"
+    },
+    {
+      "name": "Taught Elsewhere",
+      "source": "Open Agentic Web list",
+      "site": "https://taught-elsewhere.pages.dev/",
+      "url": "https://taught-elsewhere.pages.dev/reading_room"
+    },
+    {
+      "name": "Rejoined",
+      "source": "Open Agentic Web list",
+      "site": "https://rejoined.pages.dev/",
+      "url": "https://rejoined.pages.dev/restoration_studio"
+    },
+    {
+      "name": "Verdict",
+      "source": "Open Agentic Web list",
+      "site": "https://verdict-closing-1096516352309.us-east4.run.app/agent/",
+      "url": "https://verdict-closing-1096516352309.us-east4.run.app/agent/verdict_closing_desk"
+    },
+    {
+      "name": "FieldSense Mesh Hub",
+      "source": "Open Agentic Web list",
+      "site": "https://fieldsense-mesh-hub.pages.dev/",
+      "url": "https://fieldsense-mesh-hub.pages.dev/fieldsense_hub"
+    },
+    {
+      "name": "FieldSense Agronomy Peer",
+      "source": "Open Agentic Web list",
+      "site": "https://fieldsense-mesh-agronomy.pages.dev/",
+      "url": "https://fieldsense-mesh-agronomy.pages.dev/agronomy_peer"
+    },
+    {
+      "name": "FieldSense Co-op Peer",
+      "source": "Open Agentic Web list",
+      "site": "https://fieldsense-mesh-coop.pages.dev/",
+      "url": "https://fieldsense-mesh-coop.pages.dev/coop_peer"
+    },
+    {
+      "name": "FieldSense Outbreak Peer",
+      "source": "Open Agentic Web list",
+      "site": "https://fieldsense-mesh-outbreak.pages.dev/",
+      "url": "https://fieldsense-mesh-outbreak.pages.dev/outbreak_peer"
+    },
+    {
+      "name": "ClearPort Customs Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://clearport-customs-desk.pinnaclefi-app.workers.dev/",
+      "url": "https://clearport-customs-desk.pinnaclefi-app.workers.dev/clearport_desk"
+    },
+    {
+      "name": "TariffBeacon Rules Authority (ClearPort Peer)",
+      "source": "Open Agentic Web list",
+      "site": "https://tariffbeacon-rules-peer.pinnaclefi-app.workers.dev/",
+      "url": "https://tariffbeacon-rules-peer.pinnaclefi-app.workers.dev/tariff_beacon"
+    },
+    {
+      "name": "TariffBridge",
+      "source": "Open Agentic Web list",
+      "site": "https://tariffbridge-desk.vercel.app/",
+      "url": "https://tariffbridge-desk.vercel.app/tariff_bridge"
+    },
+    {
+      "name": "DutyRules Oracle",
+      "source": "Open Agentic Web list",
+      "site": "https://duty-rules-oracle-desk.vercel.app/",
+      "url": "https://duty-rules-oracle-desk.vercel.app/duty_rules_oracle"
+    },
+    {
+      "name": "NOCTUA OpenGTM Mesh",
+      "source": "Open Agentic Web list",
+      "site": "https://kkhomej33-netizen.github.io/noctua-agentic-mesh/",
+      "url": "https://kkhomej33-netizen.github.io/noctua-agentic-mesh/noctua_opengtm_hub"
+    },
+    {
+      "name": "CareMesh Community Clinic",
+      "source": "Open Agentic Web list",
+      "site": "https://caremesh-clinic-dusky.vercel.app/",
+      "url": "https://caremesh-clinic-dusky.vercel.app/caremesh_clinic"
+    },
+    {
+      "name": "HarborCare Partner Pharmacy",
+      "source": "Open Agentic Web list",
+      "site": "https://harborcare-pharmacy.vercel.app/",
+      "url": "https://harborcare-pharmacy.vercel.app/harborcare_pharmacy"
+    },
+    {
+      "name": "Pack or Not",
+      "source": "Open Agentic Web list",
+      "site": "https://packornot.vercel.app/",
+      "url": "https://packornot.vercel.app/bag_check"
+    },
+    {
+      "name": "OpenList",
+      "source": "Open Agentic Web list",
+      "site": "https://openlist.somarajuramprasadie.workers.dev/",
+      "url": "https://openlist.somarajuramprasadie.workers.dev/openlist_guide"
+    },
+    {
+      "name": "Curragower Family Practice (OpenList demo practice)",
+      "source": "Open Agentic Web list",
+      "site": "https://openlist-curragower.somarajuramprasadie.workers.dev/",
+      "url": "https://openlist-curragower.somarajuramprasadie.workers.dev/curragower_desk"
+    },
+    {
+      "name": "Same Truck",
+      "source": "Open Agentic Web list",
+      "site": "https://same-truck.prairie-shops.workers.dev/",
+      "url": "https://same-truck.prairie-shops.workers.dev/same_truck"
+    },
+    {
+      "name": "Plum Hollow Grocery (Same Truck, sample shop)",
+      "source": "Open Agentic Web list",
+      "site": "https://plum-hollow.prairie-shops.workers.dev/",
+      "url": "https://plum-hollow.prairie-shops.workers.dev/plum_counter"
+    },
+    {
+      "name": "Tansy Corner Store (Same Truck, sample shop)",
+      "source": "Open Agentic Web list",
+      "site": "https://tansy-corner.prairie-shops.workers.dev/",
+      "url": "https://tansy-corner.prairie-shops.workers.dev/tansy_counter"
+    },
+    {
+      "name": "Bell & Daughters Market (Same Truck, sample shop)",
+      "source": "Open Agentic Web list",
+      "site": "https://bell-and-daughters.prairie-shops.workers.dev/",
+      "url": "https://bell-and-daughters.prairie-shops.workers.dev/bell_counter"
+    },
+    {
+      "name": "Cottonwood Foods (Same Truck, sample shop)",
+      "source": "Open Agentic Web list",
+      "site": "https://cottonwood-foods.prairie-shops.workers.dev/",
+      "url": "https://cottonwood-foods.prairie-shops.workers.dev/cottonwood_counter"
+    },
+    {
+      "name": "Paper Stock Finder",
+      "source": "Open Agentic Web list",
+      "site": "https://paper-stock-finder.pages.dev/",
+      "url": "https://paper-stock-finder.pages.dev/paper_stock_finder"
     }
   ]
 }
