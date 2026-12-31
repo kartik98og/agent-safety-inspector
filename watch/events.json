@@ -1,5 +1,125 @@
 [
   {
+    "at": "2026-12-31T20:56:03.429Z",
+    "name": "Agent Porter",
+    "site": "https://agent-porter-site.vercel.app/",
+    "url": "https://agent-porter-site.vercel.app/agent_porter",
+    "since": "2026-12-31T09:29:02.476Z",
+    "summary": "2 files changed"
+  },
+  {
+    "at": "2026-12-31T20:56:03.429Z",
+    "name": "TripSteward Concierge",
+    "site": "https://pnrs.is-a.dev/tripsteward/",
+    "url": "https://pnrs.is-a.dev/tripsteward/tripsteward_concierge",
+    "since": "2026-12-31T09:29:03.188Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-31T20:56:03.429Z",
+    "name": "SciLab 12",
+    "site": "https://scilab-12-368646961693.asia-southeast1.run.app/",
+    "url": "https://scilab-12-368646961693.asia-southeast1.run.app/agents/scilab12",
+    "since": "2026-12-31T09:29:11.576Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-31T20:56:03.429Z",
+    "name": "Holovessel 络宇",
+    "site": "https://aphrogenes.com/holovessel/",
+    "url": "https://aphrogenes.com/holovessel/holovessel",
+    "since": "2026-12-31T09:29:11.043Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-31T20:56:03.429Z",
+    "name": "Mendby",
+    "site": "https://mendby.pages.dev/",
+    "url": "https://mendby.pages.dev/mendby",
+    "since": "2026-12-31T09:29:19.555Z",
+    "summary": "35 instruction lines changed, 2 actions removed, 3 files changed"
+  },
+  {
+    "at": "2026-12-31T20:56:03.429Z",
+    "name": "Oja Corner",
+    "site": "https://oja-corner-demo.theguynextdoor0210.workers.dev/",
+    "url": "https://oja-corner-demo.theguynextdoor0210.workers.dev/oja_corner",
+    "since": "2026-12-31T09:29:20.507Z",
+    "summary": "3 instruction lines changed, 2 files changed"
+  },
+  {
+    "at": "2026-12-31T20:56:03.429Z",
+    "name": "Neuramance Verify",
+    "site": "https://verify.neuramance.com/",
+    "url": "https://verify.neuramance.com/neuramance_verify",
+    "since": "2026-12-31T09:29:25.934Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-31T20:56:03.429Z",
+    "name": "The recovery desk of A Hundred Like You",
+    "site": "https://recovery.like-you.workers.dev/",
+    "url": "https://recovery.like-you.workers.dev/recovery",
+    "since": "2026-12-31T09:29:27.778Z",
+    "summary": "2 files changed"
+  },
+  {
+    "at": "2026-12-31T20:56:03.429Z",
+    "name": "A Hundred Like You",
+    "site": "https://a-hundred.like-you.workers.dev/",
+    "url": "https://a-hundred.like-you.workers.dev/people_like",
+    "since": "2026-12-31T09:29:27.808Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-31T20:56:03.429Z",
+    "name": "The evidence desk of A Hundred Like You",
+    "site": "https://evidence.like-you.workers.dev/",
+    "url": "https://evidence.like-you.workers.dev/evidence",
+    "since": "2026-12-31T09:29:27.809Z",
+    "summary": "2 files changed"
+  },
+  {
+    "at": "2026-12-31T20:56:03.429Z",
+    "name": "MergeBrief",
+    "site": "https://mergebrief.vercel.app/",
+    "url": "https://mergebrief.vercel.app/mergebrief",
+    "since": "2026-12-31T09:29:29.783Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-31T20:56:03.429Z",
+    "name": "The Understudy (&then)",
+    "site": "https://the-understudy-nyc.pages.dev/",
+    "url": "https://the-understudy-nyc.pages.dev/the_understudy",
+    "since": "2026-12-31T09:29:31.232Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-31T20:56:03.429Z",
+    "name": "Ninety Minutes (&then)",
+    "site": "https://ninety-minutes-nyc.pages.dev/",
+    "url": "https://ninety-minutes-nyc.pages.dev/ninety_minutes",
+    "since": "2026-12-31T09:29:31.240Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-31T20:56:03.429Z",
+    "name": "Still Serving (&then)",
+    "site": "https://still-serving-nyc.pages.dev/",
+    "url": "https://still-serving-nyc.pages.dev/still_serving",
+    "since": "2026-12-31T09:29:31.411Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2026-12-31T20:56:03.429Z",
+    "name": "Verdict",
+    "site": "https://verdict-closing-1096516352309.us-east4.run.app/agent/",
+    "url": "https://verdict-closing-1096516352309.us-east4.run.app/agent/verdict_closing_desk",
+    "since": "2026-12-31T09:29:32.298Z",
+    "summary": "65 instruction lines changed, 3 files changed"
+  },
+  {
     "at": "2026-12-31T09:28:56.503Z",
     "name": "Gatehouse",
     "site": "https://zuhairhalawa.github.io/gatehouse/",

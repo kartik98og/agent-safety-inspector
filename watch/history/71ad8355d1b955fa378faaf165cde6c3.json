@@ -96,6 +96,22 @@
       "actions": [],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-31T20:56:28.344Z",
+      "verdict": "caution",
+      "score": 89,
+      "fingerprint": "9ed4379a35f15a0dbe84bbf64b5435d18259f3639a6f327f3602ffea4061bda6",
+      "files": [
+        {
+          "url": "https://kubatbekovuson57-cmd.github.io/agentic-sql-guard/agent-manifest.json",
+          "sha256": "fd5a4a50121a7188930b6aa7b27ec6237935ea368083193f9ffa1c2069794431"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
     }
   ]
 }

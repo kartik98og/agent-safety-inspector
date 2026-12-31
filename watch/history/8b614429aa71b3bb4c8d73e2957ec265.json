@@ -2,22 +2,6 @@
   "target": "https://study-ai-3195.ai.studio/agents/study-ai",
   "snapshots": [
     {
-      "inspectedAt": "2026-12-24T00:24:34.888Z",
-      "verdict": "caution",
-      "score": 97,
-      "fingerprint": "723315d0bf6828c6b941f56936de0a60412ac6f1dbaaf22750e110883fa361d1",
-      "files": [
-        {
-          "url": "https://study-ai-3195.ai.studio/agents/agent-manifest.json",
-          "sha256": "214ae982ff142c6525c8ea1640fea94df4c6e46bd958b01c5cb60a829f59c6fd"
-        }
-      ],
-      "agents": [],
-      "actions": [],
-      "reach": [],
-      "failing": []
-    },
-    {
       "inspectedAt": "2026-12-24T08:54:25.538Z",
       "verdict": "caution",
       "score": 97,
@@ -307,6 +291,22 @@
     },
     {
       "inspectedAt": "2026-12-31T09:29:18.287Z",
+      "verdict": "caution",
+      "score": 97,
+      "fingerprint": "41d7135ac79a57b26d0cf0469769ad7b9bad06b35143defe55054bd1a1957286",
+      "files": [
+        {
+          "url": "https://study-ai-3195.ai.studio/agents/agent-manifest.json",
+          "sha256": "e85554b3b804c58b9249aa6dbf9fb9ecda97f27ca9a1102a996e704d59298a65"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
+    },
+    {
+      "inspectedAt": "2026-12-31T20:56:23.168Z",
       "verdict": "caution",
       "score": 97,
       "fingerprint": "41d7135ac79a57b26d0cf0469769ad7b9bad06b35143defe55054bd1a1957286",
