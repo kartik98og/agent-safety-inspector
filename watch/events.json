@@ -1,5 +1,301 @@
 [
   {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "Brief Desk",
+    "site": "https://agenticsystemcore.com/desk/",
+    "url": "https://agenticsystemcore.com/desk/brief_desk",
+    "since": "2027-01-01T09:49:19.820Z",
+    "summary": "1 instruction line changed, 5 new contacts, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "Rayo",
+    "site": "https://akshit9162.github.io/rayo/",
+    "url": "https://akshit9162.github.io/rayo/rayo",
+    "since": "2027-01-01T09:49:19.706Z",
+    "summary": "3 instruction lines changed, 1 new contact, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "NetTriage",
+    "site": "https://nettriage.nettriage.workers.dev/",
+    "url": "https://nettriage.nettriage.workers.dev/net_triage",
+    "since": "2027-01-01T09:49:20.447Z",
+    "summary": "15 instruction lines changed, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "Holovessel 络宇",
+    "site": "https://aphrogenes.com/holovessel/",
+    "url": "https://aphrogenes.com/holovessel/holovessel",
+    "since": "2027-01-01T09:49:23.169Z",
+    "summary": "1 action added, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "ColdRelay Desk",
+    "site": "https://coldrelay-desk.pages.dev/",
+    "url": "https://coldrelay-desk.pages.dev/coldrelay_desk",
+    "since": "2027-01-01T09:49:22.864Z",
+    "summary": "5 instruction lines changed, 1 new contact, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "RightsMesh Desk",
+    "site": "https://rightsmesh-desk.vercel.app/",
+    "url": "https://rightsmesh-desk.vercel.app/rightsmesh_desk",
+    "since": "2027-01-01T09:49:23.197Z",
+    "summary": "3 instruction lines changed, 1 action added, 3 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "StatuteClock",
+    "site": "https://statuteclock-peer.vercel.app/",
+    "url": "https://statuteclock-peer.vercel.app/statute_clock",
+    "since": "2027-01-01T09:49:23.195Z",
+    "summary": "9 instruction lines changed, 1 action added, 2 new contacts, 4 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "Memory Court",
+    "site": "https://aaaa255.github.io/memory-court/",
+    "url": "https://aaaa255.github.io/memory-court/memory_court",
+    "since": "2027-01-01T09:49:25.191Z",
+    "summary": "13 instruction lines changed, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "Flight Rights Desk + Second Opinion Lab",
+    "site": "https://leesm9840.github.io/flight-rights-desk/",
+    "url": "https://leesm9840.github.io/flight-rights-desk/flight_rights_desk",
+    "since": "2027-01-01T09:49:28.195Z",
+    "summary": "2 instruction lines changed, 1 new contact, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "Universal Socket (萬用插座)",
+    "site": "https://2738777-ai.github.io/agentic-trust-hub/",
+    "url": "https://2738777-ai.github.io/agentic-trust-hub/trust_hub",
+    "since": "2027-01-01T09:49:29.384Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "Mendby",
+    "site": "https://mendby.pages.dev/",
+    "url": "https://mendby.pages.dev/mendby",
+    "since": "2027-01-01T09:49:29.600Z",
+    "summary": "2 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "Collection Node: Art Institute of Chicago (unofficial)",
+    "site": "https://open-docent-aic.open-docent.workers.dev/",
+    "url": "https://open-docent-aic.open-docent.workers.dev/aic_collection",
+    "since": "2027-01-01T09:49:30.270Z",
+    "summary": "1 instruction line changed, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "Agent News",
+    "site": "https://news.packetwraith.site/",
+    "url": "https://news.packetwraith.site/agent/agent_news",
+    "since": "2027-01-01T09:49:32.235Z",
+    "summary": "4 instruction lines changed, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "Open Docent",
+    "site": "https://open-docent.open-docent.workers.dev/",
+    "url": "https://open-docent.open-docent.workers.dev/open_docent",
+    "since": "2027-01-01T09:49:30.317Z",
+    "summary": "5 instruction lines changed, 2 actions added, 1 new contact, 3 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "Collection Node: Cleveland Museum of Art (unofficial)",
+    "site": "https://open-docent-cma.open-docent.workers.dev/",
+    "url": "https://open-docent-cma.open-docent.workers.dev/cma_collection",
+    "since": "2027-01-01T09:49:30.287Z",
+    "summary": "1 instruction line changed, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "Collection Node: The Met (unofficial)",
+    "site": "https://open-docent-met.open-docent.workers.dev/",
+    "url": "https://open-docent-met.open-docent.workers.dev/met_collection",
+    "since": "2027-01-01T09:49:30.462Z",
+    "summary": "1 instruction line changed, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "Credence",
+    "site": "https://credence.davidpacheco.me/",
+    "url": "https://credence.davidpacheco.me/credence",
+    "since": "2027-01-01T09:49:31.411Z",
+    "summary": "7 instruction lines changed, 3 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "ShopAtlas",
+    "site": "https://shopatlas.usesitemirror.com/",
+    "url": "https://shopatlas.usesitemirror.com/shopatlas_advisor",
+    "since": "2027-01-01T09:49:31.980Z",
+    "summary": "3 instruction lines changed, 3 new contacts, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "StackGuard",
+    "site": "https://stackguard.usesitemirror.com/",
+    "url": "https://stackguard.usesitemirror.com/stackguard_auditor",
+    "since": "2027-01-01T09:49:31.997Z",
+    "summary": "3 instruction lines changed, 3 new contacts, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "Leave Word",
+    "site": "https://leaveword.pages.dev/",
+    "url": "https://leaveword.pages.dev/leave_word",
+    "since": "2027-01-01T09:49:33.079Z",
+    "summary": "5 instruction lines changed, 1 action added, 4 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "Ask the House",
+    "site": "https://ask-the-house.vercel.app/",
+    "url": "https://ask-the-house.vercel.app/confessing_house",
+    "since": "2027-01-01T09:49:33.559Z",
+    "summary": "30 instruction lines changed, 1 new contact, 3 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "A Hundred Like You",
+    "site": "https://a-hundred.like-you.workers.dev/",
+    "url": "https://a-hundred.like-you.workers.dev/people_like",
+    "since": "2027-01-01T09:49:33.808Z",
+    "summary": "2 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "Wayfarer Oasis",
+    "site": "https://wayfareroasis.org/",
+    "url": "https://wayfareroasis.org/wayfarer_oasis",
+    "since": "2027-01-01T09:49:34.256Z",
+    "summary": "2 instruction lines changed, 1 new contact, 4 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "MerchantProof",
+    "site": "https://harshavardhankotu.github.io/merchant-proof/",
+    "url": "https://harshavardhankotu.github.io/merchant-proof/merchant_proof",
+    "since": "2027-01-01T09:49:34.279Z",
+    "summary": "2 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "Eighty Hours: Open Ledger",
+    "site": "https://ohl-hours-wallet.pages.dev/",
+    "url": "https://ohl-hours-wallet.pages.dev/hours_wallet",
+    "since": "2027-01-01T09:49:34.269Z",
+    "summary": "12 instruction lines changed, 1 new contact, 5 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "Hanoi Stays",
+    "site": "https://hanoi-stays.hanoi-trip-agentic-web.workers.dev/",
+    "url": "https://hanoi-stays.hanoi-trip-agentic-web.workers.dev/hanoi_stays",
+    "since": "2027-01-01T09:49:35.038Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "Hanoi Footsteps",
+    "site": "https://hanoi-footsteps.hanoi-trip-agentic-web.workers.dev/",
+    "url": "https://hanoi-footsteps.hanoi-trip-agentic-web.workers.dev/hanoi_footsteps",
+    "since": "2027-01-01T09:49:35.039Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "AndesPack Industrial Plant — Byproduct Ledger (SymbioMesh)",
+    "site": "https://symbiomesh-plant.vercel.app/",
+    "url": "https://symbiomesh-plant.vercel.app/andespack_byproduct_ledger",
+    "since": "2027-01-01T09:49:35.198Z",
+    "summary": "13 instruction lines changed, 8 new contacts, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "CircLab Valorizer Hub (SymbioMesh Peer)",
+    "site": "https://symbiomesh-valorizer.vercel.app/",
+    "url": "https://symbiomesh-valorizer.vercel.app/circlab_valorizer_hub",
+    "since": "2027-01-01T09:49:35.131Z",
+    "summary": "15 instruction lines changed, 5 new contacts, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "VerdeHaul Green Freight & Compliance (SymbioMesh Peer)",
+    "site": "https://symbiomesh-freight.vercel.app/",
+    "url": "https://symbiomesh-freight.vercel.app/verdehaul_green_freight",
+    "since": "2027-01-01T09:49:35.142Z",
+    "summary": "13 instruction lines changed, 5 new contacts, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "The Understudy (&then)",
+    "site": "https://the-understudy-nyc.pages.dev/",
+    "url": "https://the-understudy-nyc.pages.dev/the_understudy",
+    "since": "2027-01-01T09:49:35.409Z",
+    "summary": "1 instruction line changed, 3 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "Ninety Minutes (&then)",
+    "site": "https://ninety-minutes-nyc.pages.dev/",
+    "url": "https://ninety-minutes-nyc.pages.dev/ninety_minutes",
+    "since": "2027-01-01T09:49:35.340Z",
+    "summary": "1 instruction line changed, 3 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "Still Serving (&then)",
+    "site": "https://still-serving-nyc.pages.dev/",
+    "url": "https://still-serving-nyc.pages.dev/still_serving",
+    "since": "2027-01-01T09:49:35.340Z",
+    "summary": "1 instruction line changed, 3 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "Brief Desk (Open Brief)",
+    "site": "https://openbrief-desk.vercel.app/",
+    "url": "https://openbrief-desk.vercel.app/brief_desk",
+    "since": "2027-01-01T09:49:35.473Z",
+    "summary": "8 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "Louver",
+    "site": "https://louver.davidpacheco.me/",
+    "url": "https://louver.davidpacheco.me/louver",
+    "since": "2027-01-01T09:49:35.221Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "AblePath — Worker Sovereign Vault",
+    "site": "https://ablepath-vault.pages.dev/",
+    "url": "https://ablepath-vault.pages.dev/ablepath_vault",
+    "since": "2027-01-01T09:49:37.201Z",
+    "summary": "2 instruction lines changed, 1 new contact, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T21:21:16.910Z",
+    "name": "Verdict",
+    "site": "https://verdict-closing-1096516352309.us-east4.run.app/agent/",
+    "url": "https://verdict-closing-1096516352309.us-east4.run.app/agent/verdict_closing_desk",
+    "since": "2027-01-01T09:49:35.771Z",
+    "summary": "16 instruction lines changed, 3 files changed"
+  },
+  {
     "at": "2027-01-01T09:49:18.626Z",
     "name": "Gatehouse",
     "site": "https://zuhairhalawa.github.io/gatehouse/",

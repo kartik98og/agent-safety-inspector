@@ -128,6 +128,22 @@
       "actions": [],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2027-01-01T21:21:46.141Z",
+      "verdict": "caution",
+      "score": 94,
+      "fingerprint": "b774d88f26d060a787b5d4a84e9b4c61f744745864b31e0ec8cc14a15491c0d8",
+      "files": [
+        {
+          "url": "https://riskrca-open.vercel.app/agent-manifest.json",
+          "sha256": "d31db5a734e52e296a939e0420279a831f8083576ed9d872a23438b06ffbbc77"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
     }
   ]
 }

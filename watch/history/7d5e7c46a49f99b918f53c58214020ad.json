@@ -2,22 +2,6 @@
   "target": "https://pranayoga-specialist.ai.studio/agents/prana-yoga",
   "snapshots": [
     {
-      "inspectedAt": "2026-12-24T19:59:57.477Z",
-      "verdict": "caution",
-      "score": 97,
-      "fingerprint": "c3a4e17e6dff8d8f09781bb4046cbfbe0df816fbff4a9a1b66ce5af54b39a458",
-      "files": [
-        {
-          "url": "https://pranayoga-specialist.ai.studio/agents/agent-manifest.json",
-          "sha256": "46edccd6c7e0a09352a497d52576aa3a36bf0d7927cdc80115244090e410a9d7"
-        }
-      ],
-      "agents": [],
-      "actions": [],
-      "reach": [],
-      "failing": []
-    },
-    {
       "inspectedAt": "2026-12-25T00:17:05.549Z",
       "verdict": "caution",
       "score": 97,
@@ -307,6 +291,22 @@
     },
     {
       "inspectedAt": "2027-01-01T09:49:29.018Z",
+      "verdict": "caution",
+      "score": 97,
+      "fingerprint": "47056f2885e3f94d470e52a7380cf41ca1a9c341e94744eefbabf8dff1b211ea",
+      "files": [
+        {
+          "url": "https://pranayoga-specialist.ai.studio/agents/agent-manifest.json",
+          "sha256": "058e1c1d7e4dcba3fe2741e21dc581c79ba87ef8a2972783b2cc99c832e83e0f"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
+    },
+    {
+      "inspectedAt": "2027-01-01T21:21:38.869Z",
       "verdict": "caution",
       "score": 97,
       "fingerprint": "47056f2885e3f94d470e52a7380cf41ca1a9c341e94744eefbabf8dff1b211ea",

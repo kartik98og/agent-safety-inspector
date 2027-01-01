@@ -2,22 +2,6 @@
   "target": "https://hydrogrid-agentic-desk.vercel.app/hydrogrid",
   "snapshots": [
     {
-      "inspectedAt": "2026-12-24T19:59:42.277Z",
-      "verdict": "caution",
-      "score": 94,
-      "fingerprint": "aa22e001ee0259834a3d8a8c81b4921a60241fa69959daa12abe1099cb02b919",
-      "files": [
-        {
-          "url": "https://hydrogrid-agentic-desk.vercel.app/agent-manifest.json",
-          "sha256": "3623e59ac6ff422e04eb02bfd1190ded322dfc8e0aeccc97fbb0091853743851"
-        }
-      ],
-      "agents": [],
-      "actions": [],
-      "reach": [],
-      "failing": []
-    },
-    {
       "inspectedAt": "2026-12-25T00:16:54.991Z",
       "verdict": "caution",
       "score": 94,
@@ -314,6 +298,22 @@
         {
           "url": "https://hydrogrid-agentic-desk.vercel.app/agent-manifest.json",
           "sha256": "f1b816852c43dc4eed45422414f8d118de2385cfe4727a320522acf14a98b284"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
+    },
+    {
+      "inspectedAt": "2027-01-01T21:21:26.677Z",
+      "verdict": "caution",
+      "score": 94,
+      "fingerprint": "19d1b67427b93f8743bd8c8dcfe62fb3047987aa220f20147e610e320faa6cdb",
+      "files": [
+        {
+          "url": "https://hydrogrid-agentic-desk.vercel.app/agent-manifest.json",
+          "sha256": "818bf7a516f8cac30aadfaef7b74df5265edac1f7f3303cca4b1e3f764749ff9"
         }
       ],
       "agents": [],
