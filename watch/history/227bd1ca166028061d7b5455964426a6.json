@@ -1,0 +1,21 @@
+{
+  "target": "https://mathlab-12-368646961693.asia-southeast1.run.app/agents/mathlab12",
+  "snapshots": [
+    {
+      "inspectedAt": "2027-01-01T09:49:36.924Z",
+      "verdict": "caution",
+      "score": 97,
+      "fingerprint": "dedf59ac8a33f121c7230b7a80cad31a078d3a3cdcc57aea092b32107b9f5b59",
+      "files": [
+        {
+          "url": "https://mathlab-12-368646961693.asia-southeast1.run.app/agents/agent-manifest.json",
+          "sha256": "9006397519c1bdb84b9148a11bbc55e3cf08f156aed30fe956d6583348a72418"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
+    }
+  ]
+}

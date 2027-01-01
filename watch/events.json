@@ -1,5 +1,237 @@
 [
   {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "Gatehouse",
+    "site": "https://zuhairhalawa.github.io/gatehouse/",
+    "url": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+    "since": "2026-12-31T20:56:06.903Z",
+    "summary": "14 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "Counterparty Check",
+    "site": "https://foxapis.com/agentic/",
+    "url": "https://foxapis.com/agentic/counterparty_check",
+    "since": "2026-12-31T20:56:10.020Z",
+    "summary": "1 instruction line changed, 1 action added, 7 files changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "TripSteward Concierge",
+    "site": "https://pnrs.is-a.dev/tripsteward/",
+    "url": "https://pnrs.is-a.dev/tripsteward/tripsteward_concierge",
+    "since": "2026-12-31T20:56:09.508Z",
+    "summary": "7 instruction lines changed, 3 files changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "Holovessel 络宇",
+    "site": "https://aphrogenes.com/holovessel/",
+    "url": "https://aphrogenes.com/holovessel/holovessel",
+    "since": "2026-12-31T20:56:12.269Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "Glassbox",
+    "site": "https://glassbox.kittenlabs.dev/",
+    "url": "https://glassbox.kittenlabs.dev/glassbox_auditor",
+    "since": "2026-12-31T20:56:21.316Z",
+    "summary": "3 instruction lines changed, 1 action added, 3 new contacts, 4 files changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "Universal Socket (萬用插座)",
+    "site": "https://2738777-ai.github.io/agentic-trust-hub/",
+    "url": "https://2738777-ai.github.io/agentic-trust-hub/trust_hub",
+    "since": "2026-12-31T20:56:23.647Z",
+    "summary": "2 instruction lines changed, 4 actions added, 1 new contact, 5 files changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "Mendby",
+    "site": "https://mendby.pages.dev/",
+    "url": "https://mendby.pages.dev/mendby",
+    "since": "2026-12-31T20:56:23.923Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "Broomwagon",
+    "site": "https://broomwagon.pages.dev/",
+    "url": "https://broomwagon.pages.dev/broomwagon",
+    "since": "2026-12-31T20:56:23.626Z",
+    "summary": "15 instruction lines changed, 1 new contact, 3 files changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "SameDayDesk Agentic Conformance Network",
+    "site": "https://samedaydesk-agentic-conformance-network-production.up.railway.app/",
+    "url": "https://samedaydesk-agentic-conformance-network-production.up.railway.app/samedaydesk_conformance",
+    "since": "2026-12-31T20:56:25.128Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "Credence",
+    "site": "https://credence.davidpacheco.me/",
+    "url": "https://credence.davidpacheco.me/credence",
+    "since": "2026-12-31T20:56:27.223Z",
+    "summary": "2 instruction lines changed, 2 actions added, 4 new contacts, 4 files changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "Faint Signal",
+    "site": "https://faint-signal.vercel.app/",
+    "url": "https://faint-signal.vercel.app/faint_signal",
+    "since": "2026-12-31T20:56:28.356Z",
+    "summary": "3 instruction lines changed, 2 new contacts, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "The evidence desk of A Hundred Like You",
+    "site": "https://evidence.like-you.workers.dev/",
+    "url": "https://evidence.like-you.workers.dev/evidence",
+    "since": "2026-12-31T20:56:31.130Z",
+    "summary": "4 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "The recovery desk of A Hundred Like You",
+    "site": "https://recovery.like-you.workers.dev/",
+    "url": "https://recovery.like-you.workers.dev/recovery",
+    "since": "2026-12-31T20:56:31.111Z",
+    "summary": "4 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "PortDesk",
+    "site": "https://keyrook-labs.github.io/portdesk/",
+    "url": "https://keyrook-labs.github.io/portdesk/portdesk",
+    "since": "2026-12-31T20:56:32.555Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "CircLab Valorizer Hub (SymbioMesh Peer)",
+    "site": "https://symbiomesh-valorizer.vercel.app/",
+    "url": "https://symbiomesh-valorizer.vercel.app/circlab_valorizer_hub",
+    "since": "2026-12-31T20:56:33.621Z",
+    "summary": "2 instruction lines changed, 2 new contacts, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "VerdeHaul Green Freight & Compliance (SymbioMesh Peer)",
+    "site": "https://symbiomesh-freight.vercel.app/",
+    "url": "https://symbiomesh-freight.vercel.app/verdehaul_green_freight",
+    "since": "2026-12-31T20:56:33.774Z",
+    "summary": "2 instruction lines changed, 2 new contacts, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "AndesPack Industrial Plant — Byproduct Ledger (SymbioMesh)",
+    "site": "https://symbiomesh-plant.vercel.app/",
+    "url": "https://symbiomesh-plant.vercel.app/andespack_byproduct_ledger",
+    "since": "2026-12-31T20:56:33.490Z",
+    "summary": "13 instruction lines changed, 4 new contacts, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "Louver",
+    "site": "https://louver.davidpacheco.me/",
+    "url": "https://louver.davidpacheco.me/louver",
+    "since": "2026-12-31T20:56:33.976Z",
+    "summary": "2 instruction lines changed, 2 actions added, 4 new contacts, 4 files changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "Still Serving (&then)",
+    "site": "https://still-serving-nyc.pages.dev/",
+    "url": "https://still-serving-nyc.pages.dev/still_serving",
+    "since": "2026-12-31T20:56:34.109Z",
+    "summary": "21 instruction lines changed, 3 files changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "Ninety Minutes (&then)",
+    "site": "https://ninety-minutes-nyc.pages.dev/",
+    "url": "https://ninety-minutes-nyc.pages.dev/ninety_minutes",
+    "since": "2026-12-31T20:56:34.093Z",
+    "summary": "21 instruction lines changed, 3 files changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "The Understudy (&then)",
+    "site": "https://the-understudy-nyc.pages.dev/",
+    "url": "https://the-understudy-nyc.pages.dev/the_understudy",
+    "since": "2026-12-31T20:56:33.769Z",
+    "summary": "21 instruction lines changed, 3 files changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "Brief Desk (Open Brief)",
+    "site": "https://openbrief-desk.vercel.app/",
+    "url": "https://openbrief-desk.vercel.app/brief_desk",
+    "since": "2026-12-31T20:56:34.415Z",
+    "summary": "9 instruction lines changed, 1 new contact, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "Vision Blood (Lakeside Hospital)",
+    "site": "https://vision-blood-lakeside.vercel.app/",
+    "url": "https://vision-blood-lakeside.vercel.app/lakeside_blood",
+    "since": "2026-12-31T20:56:34.746Z",
+    "summary": "7 instruction lines changed, 1 new contact, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "Verdict",
+    "site": "https://verdict-closing-1096516352309.us-east4.run.app/agent/",
+    "url": "https://verdict-closing-1096516352309.us-east4.run.app/agent/verdict_closing_desk",
+    "since": "2026-12-31T20:56:35.025Z",
+    "summary": "19 instruction lines changed, 3 files changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "Same Truck",
+    "site": "https://same-truck.prairie-shops.workers.dev/",
+    "url": "https://same-truck.prairie-shops.workers.dev/same_truck",
+    "since": "2026-12-31T20:56:36.039Z",
+    "summary": "5 instruction lines changed, 1 action added, 1 new contact, 3 files changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "Bell & Daughters Market (Same Truck, sample shop)",
+    "site": "https://bell-and-daughters.prairie-shops.workers.dev/",
+    "url": "https://bell-and-daughters.prairie-shops.workers.dev/bell_counter",
+    "since": "2026-12-31T20:56:36.386Z",
+    "summary": "27 instruction lines changed, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "Tansy Corner Store (Same Truck, sample shop)",
+    "site": "https://tansy-corner.prairie-shops.workers.dev/",
+    "url": "https://tansy-corner.prairie-shops.workers.dev/tansy_counter",
+    "since": "2026-12-31T20:56:36.584Z",
+    "summary": "27 instruction lines changed, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "Plum Hollow Grocery (Same Truck, sample shop)",
+    "site": "https://plum-hollow.prairie-shops.workers.dev/",
+    "url": "https://plum-hollow.prairie-shops.workers.dev/plum_counter",
+    "since": "2026-12-31T20:56:36.052Z",
+    "summary": "27 instruction lines changed, 2 files changed"
+  },
+  {
+    "at": "2027-01-01T09:49:18.626Z",
+    "name": "Cottonwood Foods (Same Truck, sample shop)",
+    "site": "https://cottonwood-foods.prairie-shops.workers.dev/",
+    "url": "https://cottonwood-foods.prairie-shops.workers.dev/cottonwood_counter",
+    "since": "2026-12-31T20:56:36.268Z",
+    "summary": "27 instruction lines changed, 2 files changed"
+  },
+  {
     "at": "2026-12-31T20:56:03.429Z",
     "name": "Agent Porter",
     "site": "https://agent-porter-site.vercel.app/",

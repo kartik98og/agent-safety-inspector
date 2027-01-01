@@ -1,0 +1,21 @@
+{
+  "target": "https://chemformula-12-368646961693.asia-southeast1.run.app/agents/chemformula12",
+  "snapshots": [
+    {
+      "inspectedAt": "2027-01-01T09:49:36.934Z",
+      "verdict": "caution",
+      "score": 97,
+      "fingerprint": "6703e4302776dd8ebfbe0c684225fa95ef435a5171c61548c8c401c17dc49804",
+      "files": [
+        {
+          "url": "https://chemformula-12-368646961693.asia-southeast1.run.app/agents/agent-manifest.json",
+          "sha256": "e2da8b9760124ff441b9c46d85584cd98e37c4dc5e14495687047240d5352ef7"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
+    }
+  ]
+}

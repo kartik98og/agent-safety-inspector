@@ -2852,6 +2852,84 @@
       "source": "Open Agentic Web list",
       "site": "https://paper-stock-finder.pages.dev/",
       "url": "https://paper-stock-finder.pages.dev/paper_stock_finder"
+    },
+    {
+      "name": "ReproWeb Agent",
+      "source": "Open Agentic Web list",
+      "site": "https://reproweb-agent.vercel.app/",
+      "url": "https://reproweb-agent.vercel.app/reproweb"
+    },
+    {
+      "name": "ReproWeb Remediation Advisor (Federated Peer)",
+      "source": "Open Agentic Web list",
+      "site": "https://reproweb-agent.vercel.app/peers/remediation-advisor/agent-manifest.json",
+      "url": "https://reproweb-agent.vercel.app/peers/remediation-advisor/remediation"
+    },
+    {
+      "name": "LandedDesk",
+      "source": "Open Agentic Web list",
+      "site": "https://ccfuture-lhy.github.io/landed-desk/",
+      "url": "https://ccfuture-lhy.github.io/landed-desk/landed_desk"
+    },
+    {
+      "name": "TariffPulse",
+      "source": "Open Agentic Web list",
+      "site": "https://ccfuture-lhy.github.io/tariff-pulse/",
+      "url": "https://ccfuture-lhy.github.io/tariff-pulse/tariff_pulse"
+    },
+    {
+      "name": "SubShield Desk",
+      "source": "Open Agentic Web list",
+      "site": "https://liren1011.github.io/subshield-desk/",
+      "url": "https://liren1011.github.io/subshield-desk/subshield_desk"
+    },
+    {
+      "name": "Paper & Pipeline Verifier",
+      "source": "Open Agentic Web list",
+      "site": "https://agentic-paper-verifier.pages.dev/",
+      "url": "https://agentic-paper-verifier.pages.dev/paper_verifier"
+    },
+    {
+      "name": "Methods Critic",
+      "source": "Open Agentic Web list",
+      "site": "https://apv-methods-critic.pages.dev/",
+      "url": "https://apv-methods-critic.pages.dev/methods_critic"
+    },
+    {
+      "name": "MathLab 12",
+      "source": "Open Agentic Web list",
+      "site": "https://mathlab-12-368646961693.asia-southeast1.run.app/",
+      "url": "https://mathlab-12-368646961693.asia-southeast1.run.app/agents/mathlab12"
+    },
+    {
+      "name": "ChemFormula 12",
+      "source": "Open Agentic Web list",
+      "site": "https://chemformula-12-368646961693.asia-southeast1.run.app/",
+      "url": "https://chemformula-12-368646961693.asia-southeast1.run.app/agents/chemformula12"
+    },
+    {
+      "name": "AblePath — Worker Sovereign Vault",
+      "source": "Open Agentic Web list",
+      "site": "https://ablepath-vault.pages.dev/",
+      "url": "https://ablepath-vault.pages.dev/ablepath_vault"
+    },
+    {
+      "name": "AblePath — Open-AT Disabled-Maker Commons",
+      "source": "Open Agentic Web list",
+      "site": "https://ablepath-commons.pages.dev/",
+      "url": "https://ablepath-commons.pages.dev/ablepath_commons"
+    },
+    {
+      "name": "amaphupho dream assistant",
+      "source": "Open Agentic Web list",
+      "site": "https://agentic.amaphupho.co.za/",
+      "url": "https://agentic.amaphupho.co.za/agentic/amaphupho"
+    },
+    {
+      "name": "amaphupho dream symbol dictionary",
+      "source": "Open Agentic Web list",
+      "site": "https://agentic-dictionary.amaphupho.co.za/",
+      "url": "https://agentic-dictionary.amaphupho.co.za/dream_symbol_lexicon"
     }
   ]
 }
