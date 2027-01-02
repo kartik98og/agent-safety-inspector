@@ -32,6 +32,22 @@
       "actions": [],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2027-01-02T09:12:35.007Z",
+      "verdict": "caution",
+      "score": 89,
+      "fingerprint": "f345df38f70ec838edb35bc68751cf9d38760b33b9f2d0f38fa60bc2873abc70",
+      "files": [
+        {
+          "url": "https://reproweb-agent.vercel.app/peers/remediation-advisor/agent-manifest.json",
+          "sha256": "29f5d56d2bcb7e8f0f7b3e1abe195f4402f97fd1a7dce2c8e7c00a7ec83eb453"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
     }
   ]
 }

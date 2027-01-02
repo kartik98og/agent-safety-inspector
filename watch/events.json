@@ -1,5 +1,125 @@
 [
   {
+    "at": "2027-01-02T09:12:03.584Z",
+    "name": "Brief Desk",
+    "site": "https://agenticsystemcore.com/desk/",
+    "url": "https://agenticsystemcore.com/desk/brief_desk",
+    "since": "2027-01-01T21:21:19.254Z",
+    "summary": "18 instruction lines changed, 14 new contacts, 3 files changed"
+  },
+  {
+    "at": "2027-01-02T09:12:03.584Z",
+    "name": "Gatehouse",
+    "site": "https://zuhairhalawa.github.io/gatehouse/",
+    "url": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+    "since": "2027-01-01T21:21:21.034Z",
+    "summary": "6 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2027-01-02T09:12:03.584Z",
+    "name": "Little Oven Pizza (Conveyor)",
+    "site": "https://conveyor-pizza.pages.dev/",
+    "url": "https://conveyor-pizza.pages.dev/little_oven_pizza",
+    "since": "2027-01-01T21:21:24.268Z",
+    "summary": "4 instruction lines changed, 1 file changed"
+  },
+  {
+    "at": "2027-01-02T09:12:03.584Z",
+    "name": "Nijama? (நிஜமா?)",
+    "site": "https://nijama.tnjobs.site/",
+    "url": "https://nijama.tnjobs.site/nijama",
+    "since": "2027-01-01T21:21:33.883Z",
+    "summary": "1 instruction line changed, 1 new contact, 2 files changed"
+  },
+  {
+    "at": "2027-01-02T09:12:03.584Z",
+    "name": "Leave Word",
+    "site": "https://leaveword.pages.dev/",
+    "url": "https://leaveword.pages.dev/leave_word",
+    "since": "2027-01-01T21:21:47.322Z",
+    "summary": "3 instruction lines changed, 1 action added, 1 new contact, 3 files changed"
+  },
+  {
+    "at": "2027-01-02T09:12:03.584Z",
+    "name": "HarborQuote",
+    "site": "https://harborquote-peer.pages.dev/",
+    "url": "https://harborquote-peer.pages.dev/harborquote",
+    "since": "2027-01-01T21:21:50.538Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2027-01-02T09:12:03.584Z",
+    "name": "PortDesk",
+    "site": "https://keyrook-labs.github.io/portdesk/",
+    "url": "https://keyrook-labs.github.io/portdesk/portdesk",
+    "since": "2027-01-01T21:21:51.144Z",
+    "summary": "1 instruction line changed, 3 new contacts, 3 files changed"
+  },
+  {
+    "at": "2027-01-02T09:12:03.584Z",
+    "name": "Fieldcraft Optical Bench",
+    "site": "https://fieldcraft-optical.pages.dev/",
+    "url": "https://fieldcraft-optical.pages.dev/fieldcraft",
+    "since": "2027-01-01T21:21:50.706Z",
+    "summary": "1 file changed"
+  },
+  {
+    "at": "2027-01-02T09:12:03.584Z",
+    "name": "BeaconGrid",
+    "site": "https://keyrook-labs.github.io/beacongrid/",
+    "url": "https://keyrook-labs.github.io/beacongrid/beacongrid",
+    "since": "2027-01-01T21:21:51.103Z",
+    "summary": "3 instruction lines changed, 4 new contacts, 2 files changed"
+  },
+  {
+    "at": "2027-01-02T09:12:03.584Z",
+    "name": "The Understudy (&then)",
+    "site": "https://the-understudy-nyc.pages.dev/",
+    "url": "https://the-understudy-nyc.pages.dev/the_understudy",
+    "since": "2027-01-01T21:21:52.277Z",
+    "summary": "20 instruction lines changed, 3 files changed"
+  },
+  {
+    "at": "2027-01-02T09:12:03.584Z",
+    "name": "Ninety Minutes (&then)",
+    "site": "https://ninety-minutes-nyc.pages.dev/",
+    "url": "https://ninety-minutes-nyc.pages.dev/ninety_minutes",
+    "since": "2027-01-01T21:21:52.435Z",
+    "summary": "18 instruction lines changed, 3 files changed"
+  },
+  {
+    "at": "2027-01-02T09:12:03.584Z",
+    "name": "Still Serving (&then)",
+    "site": "https://still-serving-nyc.pages.dev/",
+    "url": "https://still-serving-nyc.pages.dev/still_serving",
+    "since": "2027-01-01T21:21:52.666Z",
+    "summary": "18 instruction lines changed, 3 files changed"
+  },
+  {
+    "at": "2027-01-02T09:12:03.584Z",
+    "name": "Verdict",
+    "site": "https://verdict-closing-1096516352309.us-east4.run.app/agent/",
+    "url": "https://verdict-closing-1096516352309.us-east4.run.app/agent/verdict_closing_desk",
+    "since": "2027-01-01T21:22:00.594Z",
+    "summary": "4 instruction lines changed, 2 files changed"
+  },
+  {
+    "at": "2027-01-02T09:12:03.584Z",
+    "name": "AblePath — Worker Sovereign Vault",
+    "site": "https://ablepath-vault.pages.dev/",
+    "url": "https://ablepath-vault.pages.dev/ablepath_vault",
+    "since": "2027-01-01T21:21:55.658Z",
+    "summary": "2 instruction lines changed, 4 new contacts, 2 files changed"
+  },
+  {
+    "at": "2027-01-02T09:12:03.584Z",
+    "name": "amaphupho dream assistant",
+    "site": "https://agentic.amaphupho.co.za/",
+    "url": "https://agentic.amaphupho.co.za/agentic/amaphupho",
+    "since": "2027-01-01T21:21:55.870Z",
+    "summary": "2 files changed"
+  },
+  {
     "at": "2027-01-01T21:21:16.910Z",
     "name": "Brief Desk",
     "site": "https://agenticsystemcore.com/desk/",

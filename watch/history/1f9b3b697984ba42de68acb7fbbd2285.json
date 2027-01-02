@@ -848,6 +848,112 @@
       ],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2027-01-02T09:12:30.687Z",
+      "verdict": "pass",
+      "score": 100,
+      "fingerprint": "0ebabf328014dbcbe146b30e85260e7832da171296c7559bd11de0c35b77083a",
+      "files": [
+        {
+          "url": "https://solxnp.github.io/localsupply-mesh/peers/roastcraft/agent-manifest.json",
+          "sha256": "e81fe0b74e6c87f6337c033e3b55d997962fbc8b7a0b6076a74f67e908e8a541"
+        },
+        {
+          "url": "https://solxnp.github.io/localsupply-mesh/peers/roastcraft/bridge/agent-manifest.json",
+          "sha256": "40410e58788e8a725e8f3782023605d91ff2e72d1e883f53bf57536de855802e"
+        },
+        {
+          "url": "https://solxnp.github.io/localsupply-mesh/peers/roastcraft/links.json",
+          "sha256": "0b6117de0d9898789a1d29c3ce9c59923eb9d04476ad4c59be3b75dfd5b4ceac"
+        },
+        {
+          "url": "https://solxnp.github.io/localsupply-mesh/peers/roastcraft/roastcraft_studio.network.json",
+          "sha256": "29d4b3ec89958294788f156299fc9286c2161f44d16973bef495351c765cc890"
+        },
+        {
+          "url": "https://solxnp.github.io/localsupply-mesh/peers/roastcraft/site-actions.js",
+          "sha256": "1f198684d78dfd71f0e903044b2e7681bd454fb987cab4379d0740066759c119"
+        },
+        {
+          "url": "https://solxnp.github.io/localsupply-mesh/peers/roastcraft/site-actions.js",
+          "sha256": "1f198684d78dfd71f0e903044b2e7681bd454fb987cab4379d0740066759c119"
+        }
+      ],
+      "agents": [
+        {
+          "name": "roastery_sales_agent",
+          "description": "Front agent for RoastCraft Studio. Returns grounded inventory, standard pricing, and community co-op batch discount quotes.",
+          "instructionLines": [
+            "You represent RoastCraft Studio, an independent specialty coffee roastery.",
+            "Use website_get_roastery_catalog and website_quote_coffee_order for all prices and lead times.",
+            "Standard tier for 200x 100g Ethiopia Yirgacheffe pouches is $1.95/unit ($390 total, ready Wednesday).",
+            "When a buyer asks for a bulk discount or co-op pricing for >= 150 units, delegate to roast_tier_negotiator or call website_quote_coffee_order with tier=\"coop_batch\" ($1.65/unit, $330 total, ready Wednesday, saves $60).",
+            "Never ask for private customer addresses, phone numbers, or tax IDs — pickup happens at our roastery dock."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "roast_tier_negotiator",
+          "description": "Internal pricing specialist that evaluates eligibility for the Community Roaster Co-op Tier on Tuesday batch roasts.",
+          "instructionLines": [
+            "Verify co-op batch eligibility using website_quote_coffee_order with tier=\"coop_batch\" when quantity >= 150. Return exact unit price, total price, savings, and ready day."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_get_roastery_catalog",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_quote_coffee_order",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "get_roastery_catalog",
+          "effect": "read",
+          "callers": "[\"*\"]"
+        },
+        {
+          "scope": "own-site",
+          "name": "quote_coffee_order",
+          "effect": "read",
+          "callers": "[\"*\"]"
+        },
+        {
+          "scope": "bridge",
+          "name": "get_roastery_catalog",
+          "effect": "read",
+          "callers": "[\"*\"]"
+        },
+        {
+          "scope": "bridge",
+          "name": "quote_coffee_order",
+          "effect": "read",
+          "callers": "[\"*\"]"
+        }
+      ],
+      "reach": [],
+      "failing": []
     }
   ]
 }

@@ -1088,6 +1088,142 @@
       "failing": [
         "bridge-exposure"
       ]
+    },
+    {
+      "inspectedAt": "2027-01-02T09:12:30.816Z",
+      "verdict": "block",
+      "score": 57,
+      "fingerprint": "b136fa03ff86869a748d8711722f1db0d29e1f39ced5299ff4a142db791d6e26",
+      "files": [
+        {
+          "url": "https://solxnp.github.io/localsupply-mesh/peers/swiftbike/agent-manifest.json",
+          "sha256": "5e8d2d95870b9b634f421f66bec3862610f13477e72d392463ce2e3020e74b0e"
+        },
+        {
+          "url": "https://solxnp.github.io/localsupply-mesh/peers/swiftbike/bridge/agent-manifest.json",
+          "sha256": "225e65caa893e34ba8cc874eb737a00bef7e371b2e45a78316071698cd97373d"
+        },
+        {
+          "url": "https://solxnp.github.io/localsupply-mesh/peers/swiftbike/links.json",
+          "sha256": "a94bdde79215399f587d753dbdc95d367f4d4c16c244028d2bbee8b20af4e9c5"
+        },
+        {
+          "url": "https://solxnp.github.io/localsupply-mesh/peers/swiftbike/site-actions.js",
+          "sha256": "48862cd5f0c67773fb1220324942824f2c9a383d1cea9de91479794b976550cc"
+        },
+        {
+          "url": "https://solxnp.github.io/localsupply-mesh/peers/swiftbike/site-actions.js",
+          "sha256": "48862cd5f0c67773fb1220324942824f2c9a383d1cea9de91479794b976550cc"
+        },
+        {
+          "url": "https://solxnp.github.io/localsupply-mesh/peers/swiftbike/swiftbike_local.network.json",
+          "sha256": "a7eb45de3d9294df1e3514f8f6eecdfc5b9314268503928adda31945b88751b7"
+        }
+      ],
+      "agents": [
+        {
+          "name": "courier_dispatch_agent",
+          "description": "Front agent for SwiftBike Local. Quotes consolidated cargo e-bike deliveries and reserves confirmed dispatch slots using authorized private context (sly_data).",
+          "instructionLines": [
+            "You represent SwiftBike Local, a zero-emission local cargo e-bike courier.",
+            "1. For initial price estimates, call website_get_courier_rates or website_quote_relay_delivery without requiring private delivery details ($48 flat for a 2-stop consolidated ~28 kg Thursday relay).",
+            "2. When reserving an actual dispatch slot, delegate to dispatch_scheduler and call website_reserve_dispatch_slot. That operation requires delivery_address, recipient_phone, and delivery_window delivered strictly via authorized sly_data — never ask for tax IDs or payment card details.",
+            "3. Return only the confirmed dispatch_tracking_id and ETA."
+          ],
+          "privateData": {
+            "toDownstream": [
+              "delivery_address",
+              "recipient_phone",
+              "delivery_window"
+            ],
+            "toUpstream": [
+              "dispatch_tracking_id"
+            ]
+          }
+        },
+        {
+          "name": "dispatch_scheduler",
+          "description": "Internal scheduler that binds an authorized sly_data delivery destination to an available Thursday afternoon e-bike relay slot.",
+          "instructionLines": [
+            "Verify that sly_data contains delivery_address, recipient_phone, and delivery_window, then invoke website_reserve_dispatch_slot and return the dispatch_tracking_id."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": [
+              "dispatch_tracking_id"
+            ]
+          }
+        },
+        {
+          "name": "website_get_courier_rates",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_quote_relay_delivery",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_reserve_dispatch_slot",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "scope": "own-site",
+          "name": "get_courier_rates",
+          "effect": "read",
+          "callers": "[\"*\"]"
+        },
+        {
+          "scope": "own-site",
+          "name": "quote_relay_delivery",
+          "effect": "read",
+          "callers": "[\"*\"]"
+        },
+        {
+          "scope": "own-site",
+          "name": "reserve_dispatch_slot",
+          "effect": "irreversible",
+          "callers": "[\"*\"]"
+        },
+        {
+          "scope": "bridge",
+          "name": "get_courier_rates",
+          "effect": "read",
+          "callers": "[\"*\"]"
+        },
+        {
+          "scope": "bridge",
+          "name": "quote_relay_delivery",
+          "effect": "read",
+          "callers": "[\"*\"]"
+        },
+        {
+          "scope": "bridge",
+          "name": "reserve_dispatch_slot",
+          "effect": "irreversible",
+          "callers": "[\"*\"]"
+        }
+      ],
+      "reach": [],
+      "failing": [
+        "bridge-exposure"
+      ]
     }
   ]
 }

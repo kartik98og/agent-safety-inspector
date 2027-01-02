@@ -184,6 +184,98 @@
       "actions": [],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2027-01-02T09:12:35.050Z",
+      "verdict": "caution",
+      "score": 89,
+      "fingerprint": "cfc2ab17009129c9c9e9dd8e951dc73904d7a44ee32f3ff62e38d51472a68bc0",
+      "files": [
+        {
+          "url": "https://reproweb-agent.vercel.app/agent-manifest.json",
+          "sha256": "1cdb4c9c3cd99268282711e486bee611a7b1be5b98260b9bc854b980ce32a325"
+        },
+        {
+          "url": "https://reproweb-agent.vercel.app/links.json",
+          "sha256": "36787b712ad7dca6507510f6cd6e941deb47efbd099cf47bc9f7b956dd601eb5"
+        },
+        {
+          "url": "https://reproweb-agent.vercel.app/reproweb.network.json",
+          "sha256": "ea4954525905c34a9b8a51dfb63c0649dc9fdc550f659828b53c3346b2101478"
+        }
+      ],
+      "agents": [
+        {
+          "name": "repro_front_man",
+          "description": "Primary entry-point coordinator for ReproWeb Agent. Isolates raw traces in sly_data, delegates local masking first, synthesizes Playwright tests, and enforces deterministic gatekeeper verification.",
+          "instructionLines": [
+            "Keep raw_trace strictly inside sly_data. Invoke causal_privacy_analyzer first so zero secrets leave the browser boundary. Pass only masked causal summaries to playwright_spec_builder and require conformance_gatekeeper PASS before issuing an audit seal. Use website_diagnose_browser_trace to run the grounded local browser diagnostic pipeline and website_verify_audit_seal to verify cryptographic audit seals."
+          ],
+          "privateData": {
+            "toDownstream": [
+              "raw_trace",
+              "masked_trace",
+              "causal_summary",
+              "spec_code"
+            ],
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "causal_privacy_analyzer",
+          "description": "Redacts API keys, JWTs, Bearer tokens, cookies, emails, and card numbers locally from sly_data.raw_trace and extracts the 2.5-second causal failure chain.",
+          "instructionLines": [
+            "Read raw_trace from local sly_data only. Emit masked_trace and causal_summary with zero raw credentials."
+          ],
+          "privateData": {
+            "toDownstream": [],
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "playwright_spec_builder",
+          "description": "Synthesizes a runnable Playwright (.spec.ts) reproduction test and remediation advice from the masked causal_summary. Never receives raw_trace.",
+          "instructionLines": [
+            "Generate runnable TypeScript Playwright code with proper URL globs, valid test inputs, async waitForResponse/race assertions, and zero unmasked credentials."
+          ],
+          "privateData": {
+            "toDownstream": [],
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "conformance_gatekeeper",
+          "description": "Deterministic adversarial gatekeeper that audits generated Playwright code for zero unmasked secrets, valid expect() assertions, proper network race guards, and issues a SHA-256 audit seal only on PASS.",
+          "instructionLines": [
+            "Reject any spec containing unmasked secrets, invalid email placeholders, broken glob URLs, or missing assertions. Never approve failing specs."
+          ],
+          "privateData": {
+            "toDownstream": [],
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_diagnose_browser_trace",
+          "description": "Run the local ReproWeb diagnostic pipeline on a browser bug log or sample scenario: masks secrets in browser-local sly_data, extracts the 2.5s causal chain, synthesizes a Gatekeeper-verified Playwright .spec.ts test, and issues a SHA-256 audit seal.",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_verify_audit_seal",
+          "description": "Cryptographically verify the SHA-256 audit seal of the latest ReproWeb diagnostic run to detect tampering.",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [],
+      "reach": [],
+      "failing": []
     }
   ]
 }

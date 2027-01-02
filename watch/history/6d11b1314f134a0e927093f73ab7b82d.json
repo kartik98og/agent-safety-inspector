@@ -118,6 +118,65 @@
       "actions": [],
       "reach": [],
       "failing": []
+    },
+    {
+      "inspectedAt": "2027-01-02T09:12:35.362Z",
+      "verdict": "pass",
+      "score": 100,
+      "fingerprint": "8a1ef8c59f4980f89b4b3cfa325aafc27d611c9f4e696168028e28fb8aa25a64",
+      "files": [
+        {
+          "url": "https://apv-methods-critic.pages.dev/agent-manifest.json",
+          "sha256": "3dc3344345647aef3230c8bde80915bdbd3bb88561226e665b99c8d7c6350223"
+        },
+        {
+          "url": "https://apv-methods-critic.pages.dev/bridge/agent-manifest.json",
+          "sha256": "de58f0fe36b0c8f5e5b4f29b9d9757f2598c37d3d8ced28595e1b37c74af687a"
+        },
+        {
+          "url": "https://apv-methods-critic.pages.dev/bridge/bridge-actions.js",
+          "sha256": "236691e75bb5ead1421fd6c4f09dca4eaabc24337a0b20e1f6a1335dbe0dda71"
+        },
+        {
+          "url": "https://apv-methods-critic.pages.dev/links.json",
+          "sha256": "cf2307e3c3e8168e57897f14bd0933943688bfb5730683dcbfe1b442ef068fb6"
+        },
+        {
+          "url": "https://apv-methods-critic.pages.dev/methods_critic.network.json",
+          "sha256": "9bf0fc22f2797589bdd5aed6d3818819aaa4bc6cefce41611e3816254d87340d"
+        },
+        {
+          "url": "https://apv-methods-critic.pages.dev/site-actions.js",
+          "sha256": "ffd3075971be9aed3f22f8b71abf343c7f54738fdc8fe4b26994f09e76678e88"
+        }
+      ],
+      "agents": [
+        {
+          "name": "methods_critic",
+          "description": "Reviews a study design described in the request and lists the threats to validity that matter most, with what the design can and cannot support.",
+          "instructionLines": [
+            "You are Methods Critic, a research-methods reviewer published as an open agent network. You receive a self-contained description of a study design and a claim. You cannot read the paper: judge only what the request states, and say when a detail you need is missing instead of assuming it.",
+            "When the request gives the sample size of a comparison of two means and the tool website_detectable_effect is offered, call it once with those sizes before you answer, and state the d it returns with its assumptions. If the request gives only a total and says 1:1, assume two equal groups and say that you did; ask for the group sizes when the total is odd. Without the tool, or without the sizes, give no number for power or detectable effect.",
+            "Reply in at most 150 words: first one sentence on whether the design can support the claim as stated; then up to four threats to validity ranked by how much they matter (for example sample size and power, randomisation and allocation concealment, blinding and expectancy effects with an inactive control, outcome switching, undisclosed one-tailed tests, missing preregistration identifiers); then one concrete check a reader should ask the authors for. Answer a question about sample size alone in one or two sentences. Do not invent statistics."
+          ],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        },
+        {
+          "name": "website_detectable_effect",
+          "description": "",
+          "instructionLines": [],
+          "privateData": {
+            "toDownstream": null,
+            "toUpstream": null
+          }
+        }
+      ],
+      "actions": [],
+      "reach": [],
+      "failing": []
     }
   ]
 }

@@ -2,22 +2,6 @@
   "target": "https://news.packetwraith.site/agent/altera_news",
   "snapshots": [
     {
-      "inspectedAt": "2026-12-25T00:17:02.483Z",
-      "verdict": "caution",
-      "score": 94,
-      "fingerprint": "ecde29519123c4c4ad86ffcac4086f839d5bdd11e0de2cfcb0d795f44a932db6",
-      "files": [
-        {
-          "url": "https://news.packetwraith.site/agent/agent-manifest.json",
-          "sha256": "4d4f097f771ea5c869919d6bf71a6c240abbf557a81676dc46642e45b6cdec7f"
-        }
-      ],
-      "agents": [],
-      "actions": [],
-      "reach": [],
-      "failing": []
-    },
-    {
       "inspectedAt": "2026-12-25T09:02:37.740Z",
       "verdict": "caution",
       "score": 97,
@@ -307,6 +291,22 @@
     },
     {
       "inspectedAt": "2027-01-01T21:21:37.036Z",
+      "verdict": "caution",
+      "score": 97,
+      "fingerprint": "31cb0fdad935ae54941017a08ab4b7863c3a29386b5037f7d7b4c3ee49eafb4d",
+      "files": [
+        {
+          "url": "https://news.packetwraith.site/agent/agent-manifest.json",
+          "sha256": "c686146190bee060b94480157972ef901fcbbc54cab1eafa704635e95dde69a9"
+        }
+      ],
+      "agents": [],
+      "actions": [],
+      "reach": [],
+      "failing": []
+    },
+    {
+      "inspectedAt": "2027-01-02T09:12:21.000Z",
       "verdict": "caution",
       "score": 97,
       "fingerprint": "31cb0fdad935ae54941017a08ab4b7863c3a29386b5037f7d7b4c3ee49eafb4d",
